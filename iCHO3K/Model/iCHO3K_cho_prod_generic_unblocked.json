@@ -37606,6 +37606,28 @@
 }
 },
 {
+"id":"PDHm",
+"name":"Pyruvate dehydrogenase",
+"metabolites":{
+"accoa_m":1,
+"co2_m":1,
+"coa_m":-1,
+"nad_m":-1,
+"nadh_m":1,
+"pyr_m":-1
+},
+"lower_bound":0.0,
+"upper_bound":1000.0,
+"gene_reaction_rule":"100773493 and (100689437 or 113833384) and 100750352 and (100774853 or 100772790) and 100774878",
+"subsystem":"GLYCOLYSIS/GLUCONEOGENESIS",
+"annotation":{
+"confidence_score":"4.0",
+"kcat_b":"nan",
+"kcat_f":"25000000.0",
+"molwt":"29000.000"
+}
+},
+{
 "id":"PEPCK",
 "name":"Phosphoenolpyruvate carboxykinase (GTP)",
 "metabolites":{
@@ -201134,6 +201156,26 @@
 },
 {
 "id":"100689468",
+"name":""
+},
+{
+"id":"100774878",
+"name":""
+},
+{
+"id":"100772790",
+"name":""
+},
+{
+"id":"100750352",
+"name":""
+},
+{
+"id":"100773493",
+"name":""
+},
+{
+"id":"100774853",
 "name":""
 },
 {

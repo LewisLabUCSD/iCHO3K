@@ -29,8 +29,8 @@
 
 **Model provided in this repository**
 > **Note:** The model files distributed in `iCHO3K/Model/` correspond to an **unblocked** version of the full iCHO3K network. In this version, blocked reactions have been removed and boundary reactions have been configured to support context-specific model generation with tools such as **mCADRE**.  
-> The unblocked iCHO3K model contains **8,370 reactions, 4,695 metabolites, and 2,929 genes**.  
-> To generate the **full** iCHO3K model, follow the steps in [Create iCHO3K Model](#create-icho3k-model).
+> The unblocked iCHO3K model contains **8,369 reactions, 4,695 metabolites, and 2,934 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
+> To reproduce the full and unblocked models, run the [build notebook](Python/Model_builder.ipynb) from the `Python/` directory through the unblocked export cell.
 
 If you use this repository or the iCHO3K model, please see **Citing** below.
 
@@ -261,7 +261,7 @@ except KeyError:
 atp_loop_reactions = [
     'SCP22x','TMNDNCCOAtx','OCCOAtx','r0391','BiGGRxn67','r2247','r2280',
     'r2246','r2279','r2245','r2305','r2317','r2335','HMR_0293','HMR_7741',
-    'r0509','r1453','HMR_4343','ACONTm','PDHm','r0426','r0383','r0555',
+    'r0509','r1453','HMR_4343','ACONTm','r0426','r0383','r0555',
     'r1393','NICRNS','GAUGE-R00648','GAUGE-R03326','GapFill-R08726','RE2915M',
     'HMR_3288','HMR_1325','HMR_7599','r1431','r1433','RE2439C','r0791',
     'r1450','GAUGE-R00270','GAUGE-R02285','GAUGE-R04283','GAUGE-R06127','GAUGE-R06128',
