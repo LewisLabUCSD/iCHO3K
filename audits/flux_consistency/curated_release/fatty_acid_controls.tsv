@@ -1,0 +1,24 @@
+medium	target	assay_flux_cap	maximum
+inorganic	EX_h2o2_e		0
+inorganic	ACACT9p		0
+glucose_10	ACOAD183n3m		0
+glucose_10	ACACT183n3m		0
+glucose_10	C16_3_demand_m	1000	0
+glucose_10	ACOAD183n3p		0
+glucose_10	ACACT183n3p		0
+glucose_10	C16_3_demand_x	1000	0
+glucose_10_and_extracellular_ALA_1	ACOAD183n3m		1
+glucose_10_and_extracellular_ALA_1	ACACT183n3m		1
+glucose_10_and_extracellular_ALA_1	C16_3_demand_m	1000	1
+glucose_10_and_extracellular_ALA_1	ACOAD183n3p		0
+glucose_10_and_extracellular_ALA_1	ACACT183n3p		0
+glucose_10_and_extracellular_ALA_1	C16_3_demand_x	1000	0
+glucose_10_and_direct_peroxisomal_ALA_1	ACOAD183n3m		0
+glucose_10_and_direct_peroxisomal_ALA_1	ACACT183n3m		0
+glucose_10_and_direct_peroxisomal_ALA_1	C16_3_demand_m	1000	0
+glucose_10_and_direct_peroxisomal_ALA_1	ACOAD183n3p		1
+glucose_10_and_direct_peroxisomal_ALA_1	ACACT183n3p		1
+glucose_10_and_direct_peroxisomal_ALA_1	C16_3_demand_x	1000	1
+extracellular_hexacosanoate_1	HMR_3057	1	1
+extracellular_hexacosanoate_1	ACACT9p	1	1
+extracellular_hexacosanoate_1	EX_h2o2_e	1	1

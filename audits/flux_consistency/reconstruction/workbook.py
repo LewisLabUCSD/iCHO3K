@@ -1,6 +1,6 @@
 """Read the iCHO3K source workbook into sparse stoichiometry without editing it."""
 
-import ast
+import csv
 import json
 import re
 from collections import Counter
@@ -15,7 +15,7 @@ from scipy.sparse import coo_matrix
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 BOOK = ROOT / "iCHO3K/Dataset/iCHO3K.xlsx"
-NOTEBOOK = ROOT / "Python/Model_builder.ipynb"
+EXCLUSIONS = ROOT / "iCHO3K/Dataset/build_exclusions.tsv"
 RELEASE = ROOT / "iCHO3K/Model/iCHO3K_cho_generic_unblocked.json"
 
 
@@ -46,18 +46,12 @@ def stoichiometry(equation):
 def pruning_groups():
     names = {"glucloop_reactions", "tca_affecting_reactions", "atp_loop_reactions"}
     groups = {}
-    for cell in json.loads(NOTEBOOK.read_text())["cells"]:
-        source = "".join(cell["source"])
-        if cell["cell_type"] != "code" or not any(n + " = [" in source for n in names):
-            continue
-        for node in ast.parse(source).body:
-            if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name):
-                name = node.targets[0].id
-                if name in names:
-                    for rid in ast.literal_eval(node.value):
-                        if rid in groups:
-                            raise ValueError(f"Reaction on multiple removal lists: {rid}")
-                        groups[rid] = name
+    with EXCLUSIONS.open() as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            rid = row["reaction_id"]
+            if rid in groups:
+                raise ValueError(f"Reaction on multiple removal lists: {rid}")
+            groups[rid] = row["builder_list"]
     assert set(groups.values()) == names
     return groups
 

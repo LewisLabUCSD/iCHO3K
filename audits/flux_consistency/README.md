@@ -1,5 +1,7 @@
 # iCHO3K flux and biological consistency audit
 
+The [combined curation and validation report](curated_release/README.md) describes the current rebuilt models. It includes the disposition of every historical builder exclusion, the measured-culture comparison, and the remaining peroxide-yield and IDH3 flux limitations.
+
 The [section 2.1 exclusion review](excluded_reactions/README.md) tests all 127 historical removals against the subsequent omega-family-curated reconstruction on `codex_curation`. It includes reaction-level biological evidence, single and combined add-backs, and a prototype of the peroxide repair.
 
 **Review target** · The full 11,004-reaction source workbook and both released unblocked models at commit `65b6e10fada06bf106e55c2485a0f16a32639c7b`, including restored mitochondrial pyruvate dehydrogenase. The generic and producer releases each have 8,369 reactions, 4,695 metabolites and 2,934 genes. Their stoichiometry, bounds and gene rules agree. Their native biomass objectives differ. All perturbations below were performed in memory. The audit added reports, data tables and analysis scripts only.

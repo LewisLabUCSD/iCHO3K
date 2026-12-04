@@ -1,5 +1,7 @@
 # Should the section 2.1 reactions be restored?
 
+This report records the pre-curation review on commit `74ce1d3`. Check out that revision to rerun its add-back experiments against the original workbook and releases. The [combined curation and validation](../curated_release/README.md) and [current build exclusions](../../../iCHO3K/Dataset/build_exclusions.tsv) describe the subsequent implementation.
+
 The review covers all 127 unique exclusions in the builder on `codex_curation`, after the omega-family curation. There are nine entries on the glucose list, three on the TCA list and 115 on the ATP list. Each remains present in the 10,997-reaction source workbook. Each is absent from both 8,349-reaction releases. PDHm is already present in both releases and is outside these lists. All interventions in this review were simulated in memory. [Searchable 127-reaction review](reaction_review.html) · [Tabular decisions and results](reaction_review.tsv) · [Builder notebook](../../../Python/Model_builder.ipynb) · [Source workbook](../../../iCHO3K/Dataset/iCHO3K.xlsx)
 
 ## Reading the decision table

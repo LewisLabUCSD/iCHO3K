@@ -1,0 +1,97 @@
+objective	cell_line	batch	interval	observed_net_growth_h	previous_status	previous_maximum_h	curated_status	curated_maximum_h
+generic	WT	U1	P0 to P2	0.034670390416558304	infeasible		infeasible	
+generic	WT	U1	P2 to P4	0.03278062118952783	optimal	0.01807261947	optimal	0.02586180074
+generic	WT	U1	P4 to P6	0.016358716703023954	optimal	0.001368359493	optimal	0.005771710536
+generic	WT	U1	P6 to P8	-0.0011652145731862922	infeasible		optimal	0.0001100891788
+generic	WT	U1	P8 to P12	-0.0075676192345677275	infeasible		infeasible	
+generic	WT	U1	P12 to P14	-0.008399429943897717	infeasible		infeasible	
+generic	WT	U2	P0 to P2	0.03650816079097704	infeasible		infeasible	
+generic	WT	U2	P2 to P4	0.033990046589398894	optimal	0.02108003761	optimal	0.02759724237
+generic	WT	U2	P4 to P6	0.018176950468208428	optimal	0.01439697061	optimal	0.01697080614
+generic	WT	U2	P6 to P8	-0.002883176801149812	infeasible		infeasible	
+generic	WT	U2	P8 to P12	-0.00512402707184688	infeasible		infeasible	
+generic	WT	U2	P12 to P14	0.0010439622392108812	infeasible		infeasible	
+generic	WT	U3	P0 to P2	0.03601395792194038	infeasible		infeasible	
+generic	WT	U3	P2 to P4	0.035978739841978656	optimal	0.03207453433	optimal	0.03788429192
+generic	WT	U3	P4 to P6	0.01611849093438101	optimal	0.002730021763	optimal	0.006442836168
+generic	WT	U3	P6 to P8	-0.0014290594396330842	infeasible		infeasible	
+generic	WT	U3	P8 to P12	-0.012792832225737566	infeasible		infeasible	
+generic	WT	U3	P12 to P14	0.0014179279485093928	infeasible		infeasible	
+generic	ZeLa	U4	P0 to P2	0.03194602306128404	infeasible		infeasible	
+generic	ZeLa	U4	P2 to P4	0.036151474706364185	optimal	0.03634599302	optimal	0.04032421022
+generic	ZeLa	U4	P4 to P6	0.012617780920061862	optimal	0.01013618675	optimal	0.01305539481
+generic	ZeLa	U4	P6 to P8	0.004391621551131743	infeasible		infeasible	
+generic	ZeLa	U4	P8 to P12	-0.005448551614042427	infeasible		infeasible	
+generic	ZeLa	U4	P12 to P14	0.0018961221632617274	infeasible		infeasible	
+generic	ZeLa	U5	P0 to P2	0.03465754637187661	optimal	0.05400760671	optimal	0.05792957916
+generic	ZeLa	U5	P2 to P4	0.03634059690486983	optimal	0.00203675625	optimal	0.008812041575
+generic	ZeLa	U5	P4 to P6	0.014699091773065814	optimal	0.01350826921	optimal	0.01588227761
+generic	ZeLa	U5	P6 to P8	0.007192980153562901	infeasible		infeasible	
+generic	ZeLa	U5	P8 to P12	-0.0013506574153353324	infeasible		infeasible	
+generic	ZeLa	U5	P12 to P14	0.0018049216799819543	infeasible		infeasible	
+generic	ZeLa	U6	P0 to P2	0.03857293418595174	optimal	0.0246774753	optimal	0.0246774753
+generic	ZeLa	U6	P2 to P4	0.031590486533636726	optimal	0.04490244363	optimal	0.04490244363
+generic	ZeLa	U6	P4 to P6	0.014713581054016853	optimal	0.0001515193985	optimal	0.004834987516
+generic	ZeLa	U6	P6 to P8	0.003155581802251778	infeasible		infeasible	
+generic	ZeLa	U6	P8 to P12	-0.009144529538809218	infeasible		infeasible	
+generic	ZeLa	U6	P12 to P14	0.0014906305373095518	infeasible		infeasible	
+generic	ZeLa	U7	P0 to P2	0.036350210065094826	infeasible		infeasible	
+generic	ZeLa	U7	P2 to P4	0.03514420417641855	optimal	0.04589209295	optimal	0.04652265311
+generic	ZeLa	U7	P4 to P6	0.013577413497102097	optimal	0.008457984575	optimal	0.01136330849
+generic	ZeLa	U7	P6 to P8	0.005471437305050242	infeasible		infeasible	
+generic	ZeLa	U7	P8 to P12	-0.007275411608379042	infeasible		infeasible	
+generic	ZeLa	U7	P12 to P14	0.0019140439132189593	infeasible		infeasible	
+generic	ZeLa	U8	P0 to P2	0.03509821565744508	infeasible		infeasible	
+generic	ZeLa	U8	P2 to P4	0.03665450181291928	optimal	0.04445584769	optimal	0.04445584769
+generic	ZeLa	U8	P4 to P6	0.020921091667455156	optimal	0.01520929601	optimal	0.01863411184
+generic	ZeLa	U8	P6 to P8	0.007367623359865697	infeasible		infeasible	
+generic	ZeLa	U8	P8 to P12	-0.005893943651412606	infeasible		infeasible	
+generic	ZeLa	U8	P12 to P14	-0.016512517654935988	infeasible		infeasible	
+producer	WT	U1	P0 to P2	0.034670390416558304	infeasible		infeasible	
+producer	WT	U1	P2 to P4	0.03278062118952783	optimal	0.01886670983	optimal	0.02637547285
+producer	WT	U1	P4 to P6	0.016358716703023954	optimal	0.001428483654	optimal	0.005886349371
+producer	WT	U1	P6 to P8	-0.0011652145731862922	infeasible		optimal	0.0001123917653
+producer	WT	U1	P8 to P12	-0.0075676192345677275	infeasible		infeasible	
+producer	WT	U1	P12 to P14	-0.008399429943897717	infeasible		infeasible	
+producer	WT	U2	P0 to P2	0.03650816079097704	infeasible		infeasible	
+producer	WT	U2	P2 to P4	0.033990046589398894	optimal	0.02200627051	optimal	0.02814538416
+producer	WT	U2	P4 to P6	0.018176950468208428	optimal	0.0150415532	optimal	0.01732883541
+producer	WT	U2	P6 to P8	-0.002883176801149812	infeasible		infeasible	
+producer	WT	U2	P8 to P12	-0.00512402707184688	infeasible		infeasible	
+producer	WT	U2	P12 to P14	0.0010439622392108812	infeasible		infeasible	
+producer	WT	U3	P0 to P2	0.03601395792194038	infeasible		infeasible	
+producer	WT	U3	P2 to P4	0.035978739841978656	optimal	0.03348385293	optimal	0.03863675708
+producer	WT	U3	P4 to P6	0.01611849093438101	optimal	0.002849975817	optimal	0.006570805031
+producer	WT	U3	P6 to P8	-0.0014290594396330842	infeasible		infeasible	
+producer	WT	U3	P8 to P12	-0.012792832225737566	infeasible		infeasible	
+producer	WT	U3	P12 to P14	0.0014179279485093928	infeasible		infeasible	
+producer	ZeLa	U4	P0 to P2	0.03194602306128404	infeasible		infeasible	
+producer	ZeLa	U4	P2 to P4	0.036151474706364185	optimal	0.03794299465	optimal	0.04071818673
+producer	ZeLa	U4	P4 to P6	0.012617780920061862	optimal	0.01057797568	optimal	0.01333056094
+producer	ZeLa	U4	P6 to P8	0.004391621551131743	infeasible		infeasible	
+producer	ZeLa	U4	P8 to P12	-0.005448551614042427	infeasible		infeasible	
+producer	ZeLa	U4	P12 to P14	0.0018961221632617274	infeasible		infeasible	
+producer	ZeLa	U5	P0 to P2	0.03465754637187661	optimal	0.05530328716	optimal	0.05691806831
+producer	ZeLa	U5	P2 to P4	0.03634059690486983	optimal	0.002126249005	optimal	0.008987068056
+producer	ZeLa	U5	P4 to P6	0.014699091773065814	optimal	0.01410141701	optimal	0.01619955962
+producer	ZeLa	U5	P6 to P8	0.007192980153562901	infeasible		infeasible	
+producer	ZeLa	U5	P8 to P12	-0.0013506574153353324	infeasible		infeasible	
+producer	ZeLa	U5	P12 to P14	0.0018049216799819543	infeasible		infeasible	
+producer	ZeLa	U6	P0 to P2	0.03857293418595174	optimal	0.02355936387	optimal	0.02355936387
+producer	ZeLa	U6	P2 to P4	0.031590486533636726	optimal	0.04411840015	optimal	0.04411840015
+producer	ZeLa	U6	P4 to P6	0.014713581054016853	optimal	0.0001581031728	optimal	0.004929852915
+producer	ZeLa	U6	P6 to P8	0.003155581802251778	infeasible		infeasible	
+producer	ZeLa	U6	P8 to P12	-0.009144529538809218	infeasible		infeasible	
+producer	ZeLa	U6	P12 to P14	0.0014906305373095518	infeasible		infeasible	
+producer	ZeLa	U7	P0 to P2	0.036350210065094826	infeasible		infeasible	
+producer	ZeLa	U7	P2 to P4	0.03514420417641855	optimal	0.04592504225	optimal	0.04592504225
+producer	ZeLa	U7	P4 to P6	0.013577413497102097	optimal	0.008831663394	optimal	0.01160767998
+producer	ZeLa	U7	P6 to P8	0.005471437305050242	infeasible		infeasible	
+producer	ZeLa	U7	P8 to P12	-0.007275411608379042	infeasible		infeasible	
+producer	ZeLa	U7	P12 to P14	0.0019140439132189593	infeasible		infeasible	
+producer	ZeLa	U8	P0 to P2	0.03509821565744508	infeasible		infeasible	
+producer	ZeLa	U8	P2 to P4	0.03665450181291928	optimal	0.04371466617	optimal	0.04371466617
+producer	ZeLa	U8	P4 to P6	0.020921091667455156	optimal	0.01587713586	optimal	0.01900422619
+producer	ZeLa	U8	P6 to P8	0.007367623359865697	infeasible		infeasible	
+producer	ZeLa	U8	P8 to P12	-0.005893943651412606	infeasible		infeasible	
+producer	ZeLa	U8	P12 to P14	-0.016512517654935988	infeasible		infeasible	

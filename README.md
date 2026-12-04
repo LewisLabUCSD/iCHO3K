@@ -29,10 +29,16 @@
 
 **Model provided in this repository**
 > **Note:** The model files distributed in `iCHO3K/Model/` correspond to an **unblocked** version of the full iCHO3K network. In this version, blocked reactions have been removed and boundary reactions have been configured to support context-specific model generation with tools such as **mCADRE**.  
-> Each unblocked iCHO3K model contains **8,349 reactions, 4,683 metabolites, and 2,934 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
+> Each unblocked iCHO3K model contains **8,411 reactions, 4,722 metabolites, and 2,953 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
 > To reproduce the full and unblocked models, run the [build notebook](Python/Model_builder.ipynb) from the `Python/` directory through the unblocked export cell.
 
-The current [source workbook](iCHO3K/Dataset/iCHO3K.xlsx) contains 10,997 reaction records. It retains the oxygen-coupled peroxisomal oxidase `FAOXC101C102x` and removes its two alternative encodings, `HMR_3321` and `RE1519X`.
+The current [source workbook](iCHO3K/Dataset/iCHO3K.xlsx) contains 10,988 reaction records. It retains the oxygen-coupled peroxisomal oxidase `FAOXC101C102x` and removes its two alternative encodings, `HMR_3321` and `RE1519X`.
+
+**Restored activities and remaining limits**
+
+The current releases restore leucine and isoleucine oxidation by BCKDH, mitochondrial 2-oxoadipate dehydrogenase, NAD-dependent IDH3 and succinate oxidation coupled to ubiquinone. Valine oxidation uses the three retained BCKDH steps. The reviewed exclusions are shared by the builder and analysis notebooks. [Current exclusions](iCHO3K/Dataset/build_exclusions.tsv) · [Decisions for all 127 historical exclusions and 29 companion reactions](audits/flux_consistency/curated_release/reaction_decisions.tsv)
+
+Correcting alpha-linolenoyl-CoA oxidation and retiring the peroxide-producing isomerase removes donor-free peroxide export in the tested medium. Extracellular alpha-linolenate can feed the mitochondrial shortening pathway. Delivery to the corresponding peroxisomal pathway remains unresolved. The validation report also identifies a separate overestimate of peroxide yield on glucose and closed cofactor cycles that affect interpretation of IDH3 flux. [Curation and validation](audits/flux_consistency/curated_release/README.md)
 
 **Omega-3 and omega-6 fatty acids**
 
@@ -187,7 +193,8 @@ metabolites      = pd.read_excel(FILE_PATH, sheet_name='Metabolites')
 rxns             = pd.read_excel(FILE_PATH, sheet_name='Rxns')
 rxns_attributes  = pd.read_excel(FILE_PATH, sheet_name='Attributes')
 boundary_rxns    = pd.read_excel(FILE_PATH, sheet_name='BoundaryRxns')
-genes_df         = pd.read_excel(FILE_PATH, sheet_name='Genes')
+genes_df         = pd.read_excel(FILE_PATH, sheet_name='Genes', dtype={'Gene Entrez ID': str})
+rxns_attributes = rxns_attributes.set_index('Reaction', verify_integrity=True).loc[rxns['Reaction']].reset_index()
 
 # Create a cobra model and add reactions
 model = Model("iCHO3K")
@@ -246,11 +253,11 @@ for met in model.metabolites:
         print(f'{met} doesnt exist in the df')
         print('----------------------------')
 
-#OPTIONAL: Add Gene Name information
-genes_dict = genes_df.iloc[:,:2].set_index('Gene Entrez ID').to_dict('dict')
-for g in model.genes:
-    if g.id in list(genes_dict['Gene Symbol'].keys()):
-        g.name = genes_dict['Gene Symbol'][f'{g}']
+# Add CHO gene symbols using the same string Entrez IDs as the gene rules.
+gene_names = genes_df.set_index('Gene Entrez ID')['Gene Symbol'].dropna().to_dict()
+for gene in model.genes:
+    if gene.id in gene_names:
+        gene.name = gene_names[gene.id]
 
 # Set biomass objective function and save the model
 name  = 'CHO-Generic'  # OPTIONS: 'CHO-S', 'CHO-Generic', 'CHO-Prod-Generic'
@@ -269,35 +276,9 @@ write_sbml_model(model, f'../iCHO3K/Model/iCHO3K_{suffix}.xml')
 save_json_model(model, f'../iCHO3K/Model/iCHO3K_{suffix}.json')
 save_matlab_model(model, f'../iCHO3K/Model/iCHO3K_{suffix}.mat')
 
-# Apply the build notebook's glucose, TCA and ATP exclusions.
-glucloop_reactions = [
-    'GapFill-R01206', 'GAUGE-R00557', 'GLYC3PFADm',
-    'GAUGE-R00558', 'FNOR', 'GGH', 'r0741', 'r1479', 'XOLESTPOOL'
-]
-
-model.remove_reactions(glucloop_reactions, remove_orphans=True)
-model.remove_reactions(['r0082', 'r0083', 'r0084'], remove_orphans=True)
-
-atp_loop_reactions = [
-    'SCP22x','TMNDNCCOAtx','OCCOAtx','r0391','BiGGRxn67','r2247','r2280',
-    'r2246','r2279','r2245','r2305','r2317','r2335','HMR_0293','HMR_7741',
-    'r0509','r1453','HMR_4343','ACONTm','r0426','r0383','r0555',
-    'r1393','NICRNS','GAUGE-R00648','GAUGE-R03326','GapFill-R08726','RE2915M',
-    'HMR_3288','HMR_1325','HMR_7599','r1431','r1433','RE2439C','r0791',
-    'r1450','GAUGE-R00270','GAUGE-R02285','GAUGE-R04283','GAUGE-R06127','GAUGE-R06128',
-    'GAUGE-R06238','GAUGE-R00524','RE3477C','AAPSAS','RE3347C','HMR_0960','HMR_0980',
-    'RE3476C','r0708','r0777','r0424','r0698','3HDH260p','HMR_3272','ACOAD183n3m',
-    'HMR_1996','GapFill-R01463','GapFill-R04807','r1468','r2435','r0655','r0603','r0541',
-    'RE0383C','HMR_1329','TYRA','NRPPHRt_2H','GAUGE-R07364','GapFill-R03599','ARD',
-    'RE3095C','RE3104C','RE3104R','ACONT','ICDHxm','ICDHy',
-    'r0425','r0556','NH4t4r','PROPAT4te','r0085','r0156','r0464','ABUTDm',
-    'OIVD1m','OIVD2m','OIVD3m','r2194','r2202','HMR_9617','r2197','r2195',
-    '2OXOADOXm','r2328','r0386','r0451','FAS100COA','FAS120COA','FAS140COA',
-    'FAS80COA_L','r0604','r0670','r2334','r0193','r0595','r0795','GLYCLm',
-    'MACACI','r2193','r0779','r0669','UDCHOLt','r2146','r2139'
-]
-
-model.remove_reactions(atp_loop_reactions, remove_orphans=True)
+# Apply the same reviewed exclusions as section 2.1 of the builder notebook.
+exclusions = pd.read_csv('../iCHO3K/Dataset/build_exclusions.tsv', sep='\t')
+model.remove_reactions(exclusions['reaction_id'].tolist(), remove_orphans=True)
 
 ```
 ---

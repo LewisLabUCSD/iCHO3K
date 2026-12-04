@@ -92,7 +92,7 @@ protected_reactions = {
 'EX_pi_e', 'SK_Asn_X_Ser_Thr_r', 'SK_Tyr_ggn_c', 'SK_Ser_Thr_g', 'SK_pre_prot_r', ...
 'ACONTa', 'ACONTam', 'ACONTb', 'ACONTbm', 'ACITL', 'ACONT', 'ACONTm', 'AKGDm', ...
 'CITL', 'CSm', 'FUM', 'FUMm', 'ICDHxm', 'ICDHy', 'ICDHyp', 'ICDHyrm', 'MDH', ...
-'MDHm', 'MDHx', 'r0081', 'SUCD1m', 'SUCOAS1m', 'SUCOASm'
+'MDHm', 'MDHx', 'r0081', 'r0509', 'SUCD1m', 'SUCOAS1m', 'SUCOASm'
 };
 
 % Step 5: Load the Python dictionary for reaction bounds
@@ -286,7 +286,7 @@ for i = 1:length(UbiData.ubiScores(1,:))
         changeCobraSolverParams('LP', 'feasTol', 1e-9);
         currentUbiScores.ubiScores = UbiData.ubiScores(:, i);   
         % Extract the models
-        extracted_models = extract_mCADRE_models_v1_1(CBmodel, currentUbiScores, cell_line, phase, protected_reactions, 0);
+        extracted_models = extract_mCADRE_models_v1_1(CBmodel, currentUbiScores, cell_line, phase, intersect(protected_reactions, CBmodel.rxns, 'stable'), 0);
         % Retrieve the extracted model
         r1 = extracted_models.red_models.rxns(any(extracted_models.red_models.retained_rxns, 2));
         reduced_model = removeRxns(CBmodel, CBmodel.rxns(~ismember(CBmodel.rxns, r1)));
@@ -303,7 +303,7 @@ for i = 1:length(UbiData.ubiScores(1,:))
         changeCobraSolverParams('LP', 'feasTol', 1e-9);
 
         % Extract the models
-        extracted_models = extract_mCADRE_models_v1_1(CBmodel, currentUbiScores, cell_line, phase, protected_reactions, 0);
+        extracted_models = extract_mCADRE_models_v1_1(CBmodel, currentUbiScores, cell_line, phase, intersect(protected_reactions, CBmodel.rxns, 'stable'), 0);
         % Retrieve the extracted model
         r1 = extracted_models.red_models.rxns(any(extracted_models.red_models.retained_rxns, 2));
         reduced_model = removeRxns(CBmodel, CBmodel.rxns(~ismember(CBmodel.rxns, r1)));
