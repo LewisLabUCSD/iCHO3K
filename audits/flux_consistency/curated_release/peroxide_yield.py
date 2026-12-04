@@ -1,8 +1,5 @@
-"""Reproduce single-substrate peroxide yields and in-memory interventions.
-
-The historical comparison reads the generic JSON from the pinned Git revision.
-No model or workbook files are modified.
-"""
+"""Compare peroxide capacity on defined donors before and after the UNK2 / ARTFR13 curation."""
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -16,76 +13,91 @@ for folder in ("conditions", "reconstruction"):
 from audit_conditions import ROOT, read_model, solve, write_table
 from workbook import WorkbookNetwork, pruning_groups, stoichiometry
 
-BASELINE = "74ce1d3d6d711088d108e3184d20cbdcb8bac8a5"
 GENERIC = "iCHO3K/Model/iCHO3K_cho_generic_unblocked.json"
+PREVIOUS = "fbe8da8923aefffd0ec7624be08fd08e4607d339"
+ORIGINAL = "74ce1d3d6d711088d108e3184d20cbdcb8bac8a5"
+TRANSAMINATION = stoichiometry("2kmb_c + gln_L_c --> HC00591_c + met_L_c")
+TOL = 1e-6
+# Electron pairs released on complete oxidation. A saturated fatty acid with n carbons yields 3n−2.
+DONORS = {"none": 0, "EX_glc_e": 12, "EX_ac_e": 4, "EX_ttdca_e": 40,
+          "EX_hdca_e": 46, "EX_ocdca_e": 52, "EX_hexc_e": 76}
+ORIGINAL_DONORS = {k: DONORS[k] for k in ("EX_glc_e", "EX_hexc_e")}
 
 
-def measure(label, ids, base, boundary, interventions):
-    base = base.copy()
-    base[boundary] = (0, 0)
+def measure(label, intervention, ids, matrix, base, boundary, donors, blocked=(), *, check_ceiling=False):
+    medium = base.copy()
+    medium[boundary] = (0, 0)
     for rid in ("EX_h_e", "EX_o2_e", "EX_h2o_e"):
-        base[ids[rid]] = (-1000, 1000)
+        medium[ids[rid]] = (-1000, 1000)
     for rid in ("EX_co2_e", "EX_hco3_e", "EX_h2o2_e"):
-        base[ids[rid]] = (0, 1000)
-    base[ids["ATPM"], 0] = 0
+        medium[ids[rid]] = (0, 1000)
+    medium[ids["ATPM"], 0] = 0
+    for rid in blocked:
+        medium[ids[rid]] = (0, 0)
     results = []
-    for scenario, target_matrix, blocked in interventions:
-        for donor, ceiling in (("EX_glc_e", 12), ("EX_hexc_e", 76)):
-            bounds = base.copy()
+    for donor, ceiling in donors.items():
+        bounds = medium.copy()
+        if donor != "none":
             bounds[ids[donor]] = (-1, 0)
-            for rid in blocked:
-                bounds[ids[rid]] = (0, 0)
-            opt = solve(target_matrix, bounds, ids["EX_h2o2_e"])
-            if not opt.success:
-                raise RuntimeError(f"{label}, {scenario}, {donor}: {opt.message}")
-            residual = np.max(np.abs(target_matrix @ opt.x))
-            if max(residual, np.max(bounds[:, 0] - opt.x), np.max(opt.x - bounds[:, 1])) > 1e-7:
-                raise ValueError(f"Invalid solution for {label}, {scenario}, {donor}")
-            results.append(dict(network=label, intervention=scenario, donor=donor,
-                                uptake=f"{-opt.x[ids[donor]]:.9g}",
-                                complete_oxidation_electron_pairs=ceiling,
-                                maximum_H2O2=f"{opt.x[ids['EX_h2o2_e']]:.9g}"))
+        opt = solve(matrix, bounds, ids["EX_h2o2_e"])
+        if not opt.success:
+            raise RuntimeError(f"{label}, {intervention}, {donor}: {opt.message}")
+        residual = np.max(np.abs(matrix @ opt.x))
+        if max(residual, np.max(bounds[:, 0] - opt.x), np.max(opt.x - bounds[:, 1])) > 1e-7:
+            raise ValueError(f"Invalid solution for {label}, {intervention}, {donor}")
+        uptake = 0.0 if donor == "none" else -opt.x[ids[donor]]
+        flux = opt.x[ids["EX_h2o2_e"]]
+        if check_ceiling:
+            assert -TOL <= flux <= ceiling * uptake + TOL, (label, donor, flux, uptake, ceiling)
+            if donor != "none":
+                assert flux > TOL, (label, donor, "positive control")
+        results.append(dict(network=label, intervention=intervention, donor=donor,
+                            uptake=f"{uptake:.9g}", complete_oxidation_electron_pairs=ceiling,
+                            maximum_H2O2=f"{flux:.9g}" if abs(flux) > 1e-9 else "0"))
     return results
+
+
+def previous_release(revision, path):
+    path.write_bytes(subprocess.check_output(["git", "show", f"{revision}:{GENERIC}"], cwd=ROOT))
+    ids, matrix, bounds, _ = read_model(path)
+    return ids, matrix, bounds, np.asarray(matrix.getnnz(axis=0) == 1)
 
 
 def main():
     with TemporaryDirectory() as folder:
-        path = Path(folder) / "baseline.json"
-        path.write_bytes(subprocess.check_output(["git", "show", f"{BASELINE}:{GENERIC}"], cwd=ROOT))
-        ids, matrix, bounds, _ = read_model(path)
-    boundary = np.asarray(matrix.getnnz(axis=0) == 1)
-    # Compare equivalent donor-dependent capacity after blocking the two historical bypasses.
-    for rid in ("ACOAD183n3p", "HMR_3316"):
-        bounds[ids[rid]] = (0, 0)
-    rows = measure("74ce1d3_generic_two_bypasses_closed", ids, bounds, boundary,
-                   [("baseline", matrix, ()), ("UNK2_closed", matrix, ("UNK2",))])
+        path = Path(folder) / "generic.json"
+        ids, matrix, bounds, boundary = previous_release(ORIGINAL, path)
+        rows = measure("74ce1d3_generic", "two_donor_free_routes_closed", ids, matrix, bounds, boundary,
+                       ORIGINAL_DONORS, ("ACOAD183n3p", "HMR_3316"))
+        ids, matrix, bounds, boundary = previous_release(PREVIOUS, path)
+        mi = {m["id"]: i for i, m in enumerate(json.loads(path.read_bytes())["metabolites"])}
+        candidate = matrix.tolil()
+        candidate[:, ids["UNK2"]] = 0
+        for met, coef in TRANSAMINATION.items():
+            candidate[mi[met], ids["UNK2"]] = float(coef)
+        candidate = candidate.tocsc()
+        for intervention, chemistry, blocked in (("baseline", matrix, ()),
+                                                 ("balanced_UNK2_only", candidate, ()),
+                                                 ("ARTFR13_closed_only", matrix, ("ARTFR13",)),
+                                                 ("both_edits", candidate, ("ARTFR13",))):
+            rows.extend(measure("fbe8da8_generic", intervention, ids, chemistry, bounds, boundary,
+                                ORIGINAL_DONORS, blocked))
 
     net = WorkbookNetwork()
+    assert net.reactions["UNK2"]["metabolites"] == TRANSAMINATION and "ARTFR13" not in net.ri
     bounds = np.column_stack((net.lower, net.upper))
     for rid in pruning_groups():
         bounds[net.ri[rid]] = (0, 0)
-    # Test the glutamine transamination candidate in memory only.
-    candidate = net.S.tolil()
-    column = net.ri["UNK2"]
-    candidate[:, column] = 0
-    for met, coef in stoichiometry("2kmb_c + gln_L_c --> HC00591_c + met_L_c").items():
-        candidate[net.mi[met], column] = float(coef)
-    r_group = [r for r in net.rid if net.reactions[r]["subsystem"] == "R GROUP SYNTHESIS"]
-    rows += measure("curated_workbook", net.ri, bounds, net.boundary, [
-        ("baseline", net.S, ()), ("UNK2_closed", net.S, ("UNK2",)),
-        ("UNK2_transamination_candidate", candidate.tocsc(), ()),
-        ("UNK2_and_ARTFR13_closed", net.S, ("UNK2", "ARTFR13")),
-        ("UNK2_and_R_group_synthesis_closed", net.S, ["UNK2", *r_group]),
-    ])
-    expected = {r["donor"]: float(r["maximum_H2O2"]) for r in rows
-                if r["network"] == "curated_workbook" and r["intervention"] == "baseline"}
+    current = measure("curated_workbook", "baseline", net.ri, net.S, bounds, net.boundary, DONORS, check_ceiling=True)
+    rows.extend(current)
+    expected = {r["donor"]: float(r["maximum_H2O2"]) for r in current}
     for suffix in ("cho_generic", "cho_prod_generic"):
         path = ROOT / "iCHO3K/Model" / f"iCHO3K_{suffix}_unblocked.json"
         ids, matrix, bounds, _ = read_model(path)
         boundary = np.asarray(matrix.getnnz(axis=0) == 1)
-        released = measure(suffix, ids, bounds, boundary, [("baseline", matrix, ())])
-        for record in released:
-            assert abs(float(record["maximum_H2O2"]) - expected[record["donor"]]) < 1e-6
+        released = measure(suffix, "baseline", ids, matrix, bounds, boundary, DONORS, check_ceiling=True)
+        for r in released:
+            assert abs(float(r["maximum_H2O2"]) - expected[r["donor"]]) < TOL
         rows.extend(released)
     write_table(HERE / "peroxide_yield.tsv", rows)
 

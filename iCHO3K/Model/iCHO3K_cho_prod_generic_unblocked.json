@@ -34189,20 +34189,19 @@
 },
 {
 "id":"UNK2",
-"name":"2-keto-4-methylthiobutyrate transamination",
+"name":"Glutamine:4-methylthio-2-oxobutanoate aminotransferase",
 "metabolites":{
 "2kmb_c":-1,
+"HC00591_c":1,
 "gln_L_c":-1,
-"glu_L_c":1,
-"h_c":-2.0,
 "met_L_c":1
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,
-"gene_reaction_rule":"",
-"subsystem":"ARGININE AND PROLINE METABOLISM",
+"gene_reaction_rule":"100769821 or 100771070",
+"subsystem":"METHIONINE METABOLISM",
 "annotation":{
-"confidence_score":"1.0",
+"confidence_score":"2.0",
 "kcat_b":"nan",
 "kcat_f":"nan",
 "molwt":"nan"
@@ -170400,25 +170399,6 @@
 "fad_m":1,
 "fadh2_m":-1,
 "hdcoa_c":-1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"",
-"subsystem":"R GROUP SYNTHESIS",
-"annotation":{
-"confidence_score":"1.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"ARTFR13",
-"name":"R group artificial flux",
-"metabolites":{
-"R1coa_cho_c":0.875,
-"coa_m":0.125,
-"tdcoa_c":-1
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,

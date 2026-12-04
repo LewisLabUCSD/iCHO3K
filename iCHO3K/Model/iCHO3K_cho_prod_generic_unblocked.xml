@@ -6327,13 +6327,13 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_UNK2" id="R_UNK2" name="2-keto-4-methylthiobutyrate transamination" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_UNK2" id="R_UNK2" name="Glutamine:4-methylthio-2-oxobutanoate aminotransferase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_UNK2">
               <bqbiol:is>
                 <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
+                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
                   <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
                   <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
                   <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
@@ -6345,12 +6345,17 @@
         <listOfReactants>
           <speciesReference species="M_2kmb_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_gln_L_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="2" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_glu_L_c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_HC00591_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_met_L_c" stoichiometry="1" constant="true"/>
         </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:or>
+            <fbc:geneProductRef fbc:geneProduct="G_100769821"/>
+            <fbc:geneProductRef fbc:geneProduct="G_100771070"/>
+          </fbc:or>
+        </fbc:geneProductAssociation>
       </reaction>
       <reaction metaid="meta_R_UNK3" id="R_UNK3" name="2-keto-4-methylthiobutyrate transamination" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
@@ -203021,29 +203026,6 @@
         <listOfProducts>
           <speciesReference species="M_R1coa_cho_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_fad_m" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-      </reaction>
-      <reaction metaid="meta_R_ARTFR13" id="R_ARTFR13" name="R group artificial flux" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_ARTFR13">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_tdcoa_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_R1coa_cho_c" stoichiometry="0.875" constant="true"/>
-          <speciesReference species="M_coa_m" stoichiometry="0.125" constant="true"/>
         </listOfProducts>
       </reaction>
       <reaction metaid="meta_R_ARTFR202" id="R_ARTFR202" name="R group artificial flux (C18:3, n-3)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">

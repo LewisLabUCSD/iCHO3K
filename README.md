@@ -29,16 +29,16 @@
 
 **Model provided in this repository**
 > **Note:** The model files distributed in `iCHO3K/Model/` correspond to an **unblocked** version of the full iCHO3K network. In this version, blocked reactions have been removed and boundary reactions have been configured to support context-specific model generation with tools such as **mCADRE**.  
-> Each unblocked iCHO3K model contains **8,411 reactions, 4,722 metabolites, and 2,953 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
+> Each unblocked iCHO3K model contains **8,410 reactions, 4,722 metabolites, and 2,953 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
 > To reproduce the full and unblocked models, run the [build notebook](Python/Model_builder.ipynb) from the `Python/` directory through the unblocked export cell.
 
-The current [source workbook](iCHO3K/Dataset/iCHO3K.xlsx) contains 10,988 reaction records. It retains the oxygen-coupled peroxisomal oxidase `FAOXC101C102x` and removes its two alternative encodings, `HMR_3321` and `RE1519X`.
+The current [source workbook](iCHO3K/Dataset/iCHO3K.xlsx) contains 10,987 reaction records. It retains the oxygen-coupled peroxisomal oxidase `FAOXC101C102x` and removes its two alternative encodings, `HMR_3321` and `RE1519X`.
 
 **Restored activities and remaining limits**
 
 The current releases restore leucine and isoleucine oxidation by BCKDH, mitochondrial 2-oxoadipate dehydrogenase, NAD-dependent IDH3 and succinate oxidation coupled to ubiquinone. Valine oxidation uses the three retained BCKDH steps. The reviewed exclusions are shared by the builder and analysis notebooks. [Current exclusions](iCHO3K/Dataset/build_exclusions.tsv) · [Decisions for all 127 historical exclusions and 29 companion reactions](audits/flux_consistency/curated_release/reaction_decisions.tsv)
 
-Correcting alpha-linolenoyl-CoA oxidation and retiring the peroxide-producing isomerase removes donor-free peroxide export in the tested medium. Extracellular alpha-linolenate can feed the mitochondrial shortening pathway. Delivery to the corresponding peroxisomal pathway remains unresolved. The validation report also identifies a separate overestimate of peroxide yield on glucose and closed cofactor cycles that affect interpretation of IDH3 flux. [Curation and validation](audits/flux_consistency/curated_release/README.md)
+Correcting alpha-linolenoyl-CoA oxidation and retiring the peroxide-producing isomerase removes donor-free peroxide export in the tested medium. Extracellular alpha-linolenate can feed the mitochondrial shortening pathway. Delivery to the corresponding peroxisomal pathway remains unresolved. Correcting glutamine transaminase `UNK2` and retiring the artificial C14 pool reaction `ARTFR13` brought peroxide yields on glucose and C26:0 within their electron budgets. Section 5 of the computational notebook tests the current parent under measured culture bounds and retries infeasible intervals with the ATP maintenance requirement active. Remaining limitations include excess peroxide on some omega-3 substrates and closed cofactor cycles affecting IDH3 flux. [Peroxide yield tests](audits/flux_consistency/curated_release/peroxide_yield.md) · [Culture pFBA notebook](Python/Computational%20Tests.ipynb#pFBA) · [Culture pFBA results](audits/flux_consistency/curated_release/section5_pfba.md) [Curation and validation](audits/flux_consistency/curated_release/README.md)
 
 **Omega-3 and omega-6 fatty acids**
 
