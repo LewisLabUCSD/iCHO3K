@@ -125166,7 +125166,7 @@
 },
 {
 "id":"FACOAL184",
-"name":"fatty-acid--CoA ligase",
+"name":"Stearidonate-CoA ligase (18:4 n-3)",
 "metabolites":{
 "amp_c":1,
 "atp_c":-1,
@@ -125175,7 +125175,7 @@
 "strdnc_c":-1,
 "strdnccoa_c":1
 },
-"lower_bound":-1000.0,
+"lower_bound":0.0,
 "upper_bound":1000.0,
 "gene_reaction_rule":"100751492 or 100752583 or 100754767 or 100760496 or 100762894 or 100772169 or 100773126 or 100773264 or 100773414 or 100752129",
 "subsystem":"FATTY ACID METABOLISM",
@@ -135700,7 +135700,7 @@
 },
 {
 "id":"HMR_2982",
-"name":"Long-Chain-Fatty-Acid Coenzyme A Ligase",
+"name":"Stearidonate-CoA ligase (18:4 n-3, ER)",
 "metabolites":{
 "amp_r":1,
 "atp_r":-1,
@@ -135709,7 +135709,7 @@
 "strdnc_r":-1,
 "strdnccoa_r":1
 },
-"lower_bound":-1000.0,
+"lower_bound":0.0,
 "upper_bound":1000.0,
 "gene_reaction_rule":"100760496 or 100754767 or 100752583 or 100773126 or 100754190 or 100751492 or 100762894 or 100773264",
 "subsystem":"FATTY ACID METABOLISM",
@@ -145536,52 +145536,6 @@
 "lower_bound":0.0,
 "upper_bound":1000.0,
 "gene_reaction_rule":"100760496 or 100752583 or 100773126 or 100754190 or 100751492 or 100762894 or 100773264",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"r1253",
-"name":"Long-Chain-Fatty-Acid---Coa Ligase",
-"metabolites":{
-"amp_r":1,
-"atp_r":-1,
-"coa_r":-1,
-"h_r":-8.0,
-"ppi_r":1,
-"stcoa_r":1,
-"strdnc_r":-1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100774950 or 100765865 or 100760496 or 100752583 or 100773126 or 100754190 or 100751492 or 100762894 or 100773264 or 100754767 or 100752129",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"r1254",
-"name":"Long-Chain-Fatty-Acid---Coa Ligase",
-"metabolites":{
-"amp_c":1,
-"atp_c":-1,
-"coa_c":-1,
-"h_c":-8.0,
-"ppi_c":1,
-"stcoa_c":1,
-"strdnc_c":-1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100774950 or 100765865 or 100760496 or 100752583 or 100773126 or 100754190 or 100751492 or 100762894 or 100773264 or 100754767 or 100752129",
 "subsystem":"FATTY ACID METABOLISM",
 "annotation":{
 "confidence_score":"2.0",

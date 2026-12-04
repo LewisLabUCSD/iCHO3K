@@ -35,9 +35,26 @@ def atp_exclusions(model_source):
                 if row["builder_list"] == "atp_loop_reactions"]
 
 
-def context_models(directory, names):
+def archived_contexts(path):
+    """Yield sample IDs and COBRA MATLAB structs from the deposited archive."""
+    archive = loadmat(path, variable_names=["all_data"])["all_data"][0, 0]
+    prefix = "Reduced_model_CF_"
+    for field in archive.dtype.names:
+        if not field.startswith(prefix):
+            raise ValueError(f"Unexpected model field {field!r} in {path}")
+        yield field[len(prefix):], archive[field][0, 0]["reduced_model"]
+
+
+def context_models(directory, names, allow_archive=True):
     # Accept individual MAT files from a local extraction or the bundled publication archive.
     directory = Path(directory)
+    archive_path = directory / "Reduced_Models_Context_Specific.mat"
+    if allow_archive and archive_path.is_file():
+        for name, struct in archived_contexts(archive_path):
+            if name not in names:
+                raise ValueError(f"Archived model {name} has no matching culture data")
+            yield name, from_mat_struct(struct, model_id=name)
+        return
     separate = {}
     for path in sorted(directory.glob("*.mat")):
         matches = [name for name in names if name in path.stem]
@@ -45,15 +62,10 @@ def context_models(directory, names):
             if matches[0] in separate:
                 raise ValueError(f"Multiple MAT files match {matches[0]} in {directory}")
             separate[matches[0]] = path
-    if separate:
-        for name, path in separate.items():
-            yield name, load_matlab_model(path)
-        return
-    archive_path = directory / "Reduced_Models_Context_Specific.mat"
-    archive = loadmat(archive_path)["all_data"][0, 0]
-    for field in archive.dtype.names:
-        name = field.removeprefix("Reduced_model_CF_")
-        yield name, from_mat_struct(archive[field][0, 0]["reduced_model"], model_id=name)
+    if not separate:
+        raise ValueError(f"No individually extracted models match the culture samples in {directory}.")
+    for name, path in separate.items():
+        yield name, load_matlab_model(path)
 
 
 def prepare_archive(model, exclusions):
@@ -176,16 +188,24 @@ def all_samples():
     return samples
 
 
+def check_retired_reactions(model):
+    retired = [rid for rid in ("ARTFR13", "r1253", "r1254") if rid in model.reactions]
+    if retired:
+        raise ValueError(f"{model.id} still contains retired reactions {retired}. "
+                         "Use the curated release or re-extract its condition-specific model.")
+
+
 def run_section5(model_source="current", release="cho_generic", legacy_sensitivity=False, context_directory=None):
     exclusions = atp_exclusions(model_source)
     samples = all_samples()
     rows = []
     if model_source == "published" or context_directory is not None:
         directory = context_directory or ROOT / "Data/Context_specific_models"
-        models = context_models(directory, samples)
+        models = context_models(directory, samples, allow_archive=(model_source == "published"))
     else:
         path = ROOT / "iCHO3K/Model" / f"iCHO3K_{release}_unblocked.json"
         parent = load_json_model(path)
+        check_retired_reactions(parent)
         unexpected = sorted(set(exclusions) & {r.id for r in parent.reactions})
         if unexpected:
             raise ValueError(f"The curated release still contains ATP-loop exclusions: {unexpected}")
@@ -194,6 +214,7 @@ def run_section5(model_source="current", release="cho_generic", legacy_sensitivi
         if model_source == "published":
             prepare_archive(model, exclusions)
         elif context_directory is not None:
+            check_retired_reactions(model)
             for rid in exclusions:
                 if rid in model.reactions:
                     model.reactions.get_by_id(rid).knock_out()

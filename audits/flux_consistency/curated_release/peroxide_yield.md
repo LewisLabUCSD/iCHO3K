@@ -23,6 +23,6 @@ The assay closes every boundary, then permits water, oxygen and protons in eithe
 | Same model with only the balanced `UNK2` equation | 12.348 | 73.736 |
 | Current full-workbook build and both unblocked releases | 12.000 | 72.020 |
 
-The source and released networks also satisfy the electron-pair bounds on acetate, myristate, palmitate and stearate, and retain zero donor-free peroxide. The glucose maximum reaches its theoretical ceiling because the assay maximizes peroxide with no growth requirement. The [omega-3 donor stress test](n3_peroxide.md) describes a separate remaining defect affecting unsaturated substrates.
+The source and released networks also satisfy the electron-pair bounds on acetate, myristate, palmitate and stearate, and retain zero donor-free peroxide. The glucose maximum reaches its theoretical ceiling because the assay maximizes peroxide with no growth requirement. Retiring two erroneous stearidonate activation equations also brings seven omega-3 donor yields within their ceilings. [Omega-3 donor stress test](n3_peroxide.md)
 
 Run `python -B audits/flux_consistency/curated_release/peroxide_yield.py` from a Git checkout containing the two historical revisions. The script recomputes each individual intervention and checks the full-workbook result against both released models. [Numerical results for every donor](peroxide_yield.tsv) · [Fatty-acid pathway controls](fatty_acid_controls.tsv)

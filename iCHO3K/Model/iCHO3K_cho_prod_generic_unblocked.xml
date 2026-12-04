@@ -135923,7 +135923,7 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_FACOAL184" id="R_FACOAL184" name="fatty-acid--CoA ligase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_FACOAL184" id="R_FACOAL184" name="Stearidonate-CoA ligase (18:4 n-3)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_FACOAL184">
@@ -152541,7 +152541,7 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_HMR_2982" id="R_HMR_2982" name="Long-Chain-Fatty-Acid Coenzyme A Ligase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_HMR_2982" id="R_HMR_2982" name="Stearidonate-CoA ligase (18:4 n-3, ER)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_HMR_2982">
@@ -166910,90 +166910,6 @@
             <fbc:geneProductRef fbc:geneProduct="G_100751492"/>
             <fbc:geneProductRef fbc:geneProduct="G_100762894"/>
             <fbc:geneProductRef fbc:geneProduct="G_100773264"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_r1253" id="R_r1253" name="Long-Chain-Fatty-Acid---Coa Ligase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_r1253">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_atp_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_r" stoichiometry="8" constant="true"/>
-          <speciesReference species="M_strdnc_r" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_amp_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_ppi_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_stcoa_r" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100774950"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100765865"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100760496"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100752583"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100773126"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100754190"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100751492"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100762894"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100773264"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100754767"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100752129"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_r1254" id="R_r1254" name="Long-Chain-Fatty-Acid---Coa Ligase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_r1254">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_atp_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="8" constant="true"/>
-          <speciesReference species="M_strdnc_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_amp_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_ppi_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_stcoa_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100774950"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100765865"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100760496"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100752583"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100773126"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100754190"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100751492"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100762894"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100773264"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100754767"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100752129"/>
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>

@@ -1,14 +1,20 @@
-"""Test omega-3 peroxide yields and a route-limited C14-to-lipid positive control."""
+"""Test omega-3 peroxide yields and stearidonate activation, and C14-to-lipid routing."""
 import json
 import sys
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import numpy as np
 from scipy.sparse import coo_matrix, hstack
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "conditions"))
+for directory in ("conditions", "reconstruction"):
+    sys.path.insert(0, str(HERE.parent / directory))
 from audit_conditions import ROOT, read_model, solve, write_table
+from peroxide_yield import previous_release
+from workbook import WorkbookNetwork, pruning_groups
+
+BEFORE_LIGASE_CURATION = "aecffb4d48b5e1724ff52eadcf9fe3f26eeacdf2"
 
 # Pairs of electrons available from complete oxidation of one free fatty acid:
 # a chain with n carbons and d double bonds supplies 3*n - 2 - d pairs.
@@ -58,15 +64,7 @@ def c14_routing(model, ids, matrix, strict):
     return results
 
 
-def main():
-    file = ROOT / "iCHO3K/Model/iCHO3K_cho_generic_unblocked.json"
-    model = json.loads(file.read_bytes())
-    ids, matrix, base, _ = read_model(file)
-    # The two JSON releases differ in biomass objective, which this assay replaces.
-    producer_ids, producer_matrix, producer_base, _ = read_model(
-        file.with_name("iCHO3K_cho_prod_generic_unblocked.json"))
-    assert list(ids) == list(producer_ids) and (producer_matrix != matrix).nnz == 0
-    assert np.array_equal(base, producer_base)
+def strict_medium(ids, matrix, base):
     strict = base.copy()
     strict[matrix.getnnz(axis=0) == 1] = 0
     strict[ids["ATPM"], 0] = 0
@@ -74,24 +72,96 @@ def main():
         strict[ids[rid]] = (-1000, 1000)
     for rid in ("EX_h2o2_e", "EX_co2_e", "EX_hco3_e"):
         strict[ids[rid]] = (0, 1000)
-    pool = [r["id"] for r in model["reactions"] if r["subsystem"] == "R GROUP SYNTHESIS"]
-    scenarios = {"release": (), "all_R_group_closed": pool, "r1253_closed": ("r1253",),
-                 "r1254_closed": ("r1254",), "both_ligases_closed": ("r1253", "r1254")}
+    return strict
+
+
+def donor_panel(ids, matrix, bounds, scenarios, *, enforce_ceiling=False):
     rows = []
     for feed, (carbons, double_bonds) in FEEDS.items():
-        exchange = "EX_" + feed + "_e"
+        exchange = ids["EX_" + feed + "_e"]
+        ceiling = 3 * carbons - 2 - double_bonds
         for label, blocked in scenarios.items():
-            trial = strict.copy()
-            trial[ids[exchange]] = (-1, 0)
+            trial = bounds.copy()
+            trial[exchange] = (-1, 0)
             for rid in blocked:
-                if rid in ids:
-                    trial[ids[rid]] = 0
-            x = maximize(matrix, trial, ids["EX_h2o2_e"])
-            uptake = -x[ids[exchange]]
+                trial[ids[rid]] = 0
+            flux = maximize(matrix, trial, ids["EX_h2o2_e"])
+            uptake, peroxide = -flux[exchange], flux[ids["EX_h2o2_e"]]
+            if enforce_ceiling:
+                assert 1e-7 < peroxide <= ceiling * uptake + 1e-6, (feed, uptake, peroxide, ceiling)
             rows.append(dict(feed=feed, carbon_atoms=carbons, double_bonds=double_bonds, scenario=label,
-                             model_uptake=f"{uptake:.9g}", electron_pair_ceiling=3 * carbons - 2 - double_bonds,
-                             maximum_H2O2=f"{x[ids['EX_h2o2_e']]:.9g}"))
+                             model_uptake=f"{uptake:.9g}", electron_pair_ceiling=ceiling,
+                             maximum_H2O2=f"{peroxide:.9g}"))
+    return rows
+
+
+def historical_panel():
+    with TemporaryDirectory() as folder:
+        ids, matrix, base, _ = previous_release(BEFORE_LIGASE_CURATION, Path(folder) / "previous.json")
+    bounds = strict_medium(ids, matrix, base)
+    scenarios = {"before": (), "before_without_r1253": ("r1253",),
+                 "before_without_r1254": ("r1254",), "before_without_both": ("r1253", "r1254")}
+    return donor_panel(ids, matrix, bounds, scenarios)
+
+
+def activation_controls(ids, matrix, strict):
+    # Unit stearidonate uptake and glucose for energy, with native cytosolic or ER activation.
+    bounds = strict.copy()
+    for rid in ("EX_pi_e", "EX_nh4_e", "EX_so4_e"):
+        bounds[ids[rid]] = (-1000, 1000)
+    bounds[ids["EX_glc_e"]] = (-10, 0)
+    bounds[ids["EX_tmndnc_e"]] = (0, 1000)
+    rows = []
+    for label, blocked, feed, expected in (("no_stearidonate", (), 0, 0),
+                                           ("both_available", (), 1, 1),
+                                           ("cytosolic_only", ("HMR_2982",), 1, 1),
+                                           ("ER_only", ("FACOAL184",), 1, 1),
+                                           ("both_blocked", ("FACOAL184", "HMR_2982"), 1, 0)):
+        trial = bounds.copy()
+        trial[ids["EX_strdnc_e"]] = (-feed, 0)
+        for rid in blocked:
+            trial[ids[rid]] = 0
+        flux = maximize(matrix, trial, ids["EX_tmndnc_e"])
+        output = flux[ids["EX_tmndnc_e"]]
+        assert abs(output - expected) < 1e-6, (label, output)
+        rows.append(dict(control=label, SDA_uptake_cap=feed,
+                         maximum_EPA_export=f"{max(0, output):.9g}"))
+    return rows
+
+
+def main():
+    path = ROOT / "iCHO3K/Model/iCHO3K_cho_generic_unblocked.json"
+    model = json.loads(path.read_bytes())
+    ids, matrix, base, _ = read_model(path)
+    producer_ids, producer_matrix, producer_bounds, _ = read_model(
+        path.with_name("iCHO3K_cho_prod_generic_unblocked.json"))
+    assert list(ids) == list(producer_ids) and (producer_matrix != matrix).nnz == 0
+    assert np.array_equal(base, producer_bounds)
+    assert {"r1253", "r1254"}.isdisjoint(ids)
+    records = {r["id"]: r for r in model["reactions"]}
+    for rid, c in (("FACOAL184", "c"), ("HMR_2982", "r")):
+        reaction = records[rid]
+        expected = {"strdnc": -1, "atp": -1, "coa": -1, "strdnccoa": 1, "ppi": 1, "amp": 1}
+        assert reaction["metabolites"] == {f"{met}_{c}": v for met, v in expected.items()}
+        assert reaction["lower_bound"] == 0 and reaction["upper_bound"] > 0
+    strict = strict_medium(ids, matrix, base)
+    rows = historical_panel()
+    rows.extend(donor_panel(ids, matrix, strict, {"curated": ()}, enforce_ceiling=True))
+    source = WorkbookNetwork()
+    assert {"r1253", "r1254"}.isdisjoint(source.ri)
+    source_bounds = np.column_stack((source.lower, source.upper))
+    for rid in pruning_groups():
+        source_bounds[source.ri[rid]] = 0
+    rows.extend(donor_panel(source.ri, source.S, strict_medium(source.ri, source.S, source_bounds),
+                            {"curated_workbook": ()}, enforce_ceiling=True))
+    for feed in FEEDS:
+        maxima = {row["scenario"]: float(row["maximum_H2O2"]) for row in rows if row["feed"] == feed}
+        for single_block in ("before_without_r1253", "before_without_r1254"):
+            assert abs(maxima[single_block] - maxima["before"]) < 1e-6, (feed, single_block)
+        assert abs(maxima["curated"] - maxima["before_without_both"]) < 1e-6, feed
+        assert abs(maxima["curated_workbook"] - maxima["curated"]) < 1e-6, feed
     write_table(HERE / "n3_peroxide.tsv", rows)
+    write_table(HERE / "stearidonate_activation.tsv", activation_controls(ids, matrix, strict))
     write_table(HERE / "c14_pool_controls.tsv", c14_routing(model, ids, matrix, strict))
 
 

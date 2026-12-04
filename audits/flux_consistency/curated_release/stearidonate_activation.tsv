@@ -1,0 +1,6 @@
+control	SDA_uptake_cap	maximum_EPA_export
+no_stearidonate	0	0
+both_available	1	1
+cytosolic_only	1	1
+ER_only	1	1
+both_blocked	1	0

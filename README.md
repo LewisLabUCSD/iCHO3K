@@ -29,16 +29,16 @@
 
 **Model provided in this repository**
 > **Note:** The model files distributed in `iCHO3K/Model/` correspond to an **unblocked** version of the full iCHO3K network. In this version, blocked reactions have been removed and boundary reactions have been configured to support context-specific model generation with tools such as **mCADRE**.  
-> Each unblocked iCHO3K model contains **8,410 reactions, 4,722 metabolites, and 2,953 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
+> Each unblocked iCHO3K model contains **8,408 reactions, 4,722 metabolites, and 2,953 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
 > To reproduce the full and unblocked models, run the [build notebook](Python/Model_builder.ipynb) from the `Python/` directory through the unblocked export cell.
 
-The current [source workbook](iCHO3K/Dataset/iCHO3K.xlsx) contains 10,987 reaction records. It retains the oxygen-coupled peroxisomal oxidase `FAOXC101C102x` and removes its two alternative encodings, `HMR_3321` and `RE1519X`.
+The current [source workbook](iCHO3K/Dataset/iCHO3K.xlsx) contains 10,985 reaction records. It retains the oxygen-coupled peroxisomal oxidase `FAOXC101C102x` and removes its two alternative encodings, `HMR_3321` and `RE1519X`.
 
 **Restored activities and remaining limits**
 
 The current releases restore leucine and isoleucine oxidation by BCKDH, mitochondrial 2-oxoadipate dehydrogenase, NAD-dependent IDH3 and succinate oxidation coupled to ubiquinone. Valine oxidation uses the three retained BCKDH steps. The reviewed exclusions are shared by the builder and analysis notebooks. [Current exclusions](iCHO3K/Dataset/build_exclusions.tsv) · [Decisions for all 127 historical exclusions and 29 companion reactions](audits/flux_consistency/curated_release/reaction_decisions.tsv)
 
-Correcting alpha-linolenoyl-CoA oxidation and retiring the peroxide-producing isomerase removes donor-free peroxide export in the tested medium. Extracellular alpha-linolenate can feed the mitochondrial shortening pathway. Delivery to the corresponding peroxisomal pathway remains unresolved. Correcting glutamine transaminase `UNK2` and retiring the artificial C14 pool reaction `ARTFR13` brought peroxide yields on glucose and C26:0 within their electron budgets. Section 5 of the computational notebook tests the current parent under measured culture bounds and retries infeasible intervals with the ATP maintenance requirement active. Remaining limitations include excess peroxide on some omega-3 substrates and closed cofactor cycles affecting IDH3 flux. [Peroxide yield tests](audits/flux_consistency/curated_release/peroxide_yield.md) · [Culture pFBA notebook](Python/Computational%20Tests.ipynb#pFBA) · [Culture pFBA results](audits/flux_consistency/curated_release/section5_pfba.md) [Curation and validation](audits/flux_consistency/curated_release/README.md)
+Correcting alpha-linolenoyl-CoA oxidation and retiring the peroxide-producing isomerase removes donor-free peroxide export in the tested medium. Extracellular alpha-linolenate can feed the mitochondrial shortening pathway. Delivery to the corresponding peroxisomal pathway remains unresolved. Correcting glutamine transaminase `UNK2` and retiring the artificial C14 pool reaction `ARTFR13` brought peroxide yields on glucose and C26:0 within their electron budgets. Section 5 of the computational notebook tests the current parent under measured culture bounds and retries infeasible intervals with the ATP maintenance requirement active. The cytosolic and ER stearidonate ligases preserve all four double bonds. Removing the two erroneous saturation reactions brings all seven tested omega-3 peroxide yields below their electron budgets. Closed cofactor cycles still affect IDH3 flux. [Omega-3 controls](audits/flux_consistency/curated_release/n3_peroxide.md) · [Peroxide yield tests](audits/flux_consistency/curated_release/peroxide_yield.md) · [Culture pFBA notebook](Python/Computational%20Tests.ipynb#pFBA) · [Culture pFBA results](audits/flux_consistency/curated_release/section5_pfba.md) · [Curation and validation](audits/flux_consistency/curated_release/README.md)
 
 **Omega-3 and omega-6 fatty acids**
 
@@ -50,7 +50,7 @@ For scripts that use reaction IDs, `3HDH226n3p` is now `3HDH224n6p`. The `ACOAD2
 
 Separating the C24 isomers leaves 13 source reactions blocked under the standard build conditions. Two lead to cytosolic C24:4 omega-6 acyl-CoA, and eleven belong to C24:4 omega-3 elongation and carnitine transport. Temporary product demands in the full reconstruction restore flux through these reactions. The cytosolic omega-6 product `CE4837_c` and the connected `tettet6coa_c` have the same acyl-chain structure and modeled charge. Their separate records warrant review. The ER route from adrenate to C24:4 omega-6 remains active in both releases. [Experimental evidence for mammalian C22-to-C24 elongation](https://pmc.ncbi.nlm.nih.gov/articles/PMC3023544/)
 
-The [lipid and energy regression tests](Python/Computational%20Tests.ipynb) supply glucose and one fatty-acid precursor at a time. They test 112 directional conversions between seven omega-3 and eight omega-6 fatty acids, check uptake of every precursor, and verify 11 within-family routes, including linoleate to arachidonate and alpha-linolenate to DHA. These assays measure model capacity under the specified medium. Relative pathway use in CHO requires independent flux data.
+The [lipid and energy regression tests](Python/Computational%20Tests.ipynb) supply glucose and one fatty-acid precursor at a time. They test 112 directional conversions between seven omega-3 and eight omega-6 fatty acids, check uptake of every precursor, and verify 12 within-family routes, including linoleate to arachidonate and alpha-linolenate to DHA. These assays measure model capacity under the specified medium. Relative pathway use in CHO requires independent flux data.
 
 If you use this repository or the iCHO3K model, please see **Citing** below.
 
@@ -382,11 +382,11 @@ Many figures in **Analyses/** and the accompanying publication (https://doi.org/
 - **Reconstruction comparisons and Gene Essentiality Analysis** →  
   *Python/*`Comparison of Metabolic Reconstructions.ipynb` → *Analyses/recons_comparisons/*
 - **Subsystem coverage & sunbursts** →  
-  *Python/*`Comparison of Computational Tests.ipynb /1. Subsystem Overview and Analysis` → *Analyses/subsystem_overview/*
+  [Computational Tests, section 1](Python/Computational%20Tests.ipynb#subsystems) · [Published figures](Analyses/subsystem_overview/)
 - **Topology & t-SNE** →  
-  *Python/*`Comparison of Computational Tests.ipynb /4. tSNE Comparison of Models` → *Analyses/tSNE/*
+  [Computational Tests, section 4](Python/Computational%20Tests.ipynb#tSNE) · [Published figures](Analyses/tSNE/)
 - **Growth rate prediction (WT vs ZeLa)** →  
-  *Python/*`Comparison of Computational Tests.ipynb /5. pFBA` → *Analyses/growth_rate_pred/*
+  [Computational Tests, section 5](Python/Computational%20Tests.ipynb#pFBA) · [Published figures](Analyses/growth_rate_pred/)
 
 > Most notebooks begin with a “Paths & Environment” cell—update paths as needed. For strict reproducibility, pin exact package versions via `environment.yml` and use releases/DOI snapshots.
 
