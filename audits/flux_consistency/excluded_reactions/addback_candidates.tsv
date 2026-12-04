@@ -1,0 +1,6 @@
+candidate	reaction_ids	sealed_ATPM	sealed_glucose	C_free_glucose_export	C_free_ATPM	anoxic_glucose_ATPM	inorganic_peroxide	masked_inorganic_peroxide	linoleate_to_EPA	ALA_to_arachidonate	WT_U1_growth
+baseline		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+BCKDH_trio	OIVD1m|OIVD2m|OIVD3m	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.02316430272
+BCKDH_trio_plus_2OXOADOXm	OIVD1m|OIVD2m|OIVD3m|2OXOADOXm	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.02610538886
+ICDHxm	ICDHxm	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+four_dehydrogenases_plus_ICDHxm	OIVD1m|OIVD2m|OIVD3m|2OXOADOXm|ICDHxm	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.02610538886

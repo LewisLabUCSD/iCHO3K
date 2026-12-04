@@ -1,0 +1,481 @@
+cell_line	batch	interval	test	objective	status	maximum_growth_h
+WT	U1	P0 to P2	baseline	generic	infeasible	
+WT	U1	P0 to P2	baseline	producer	infeasible	
+WT	U1	P0 to P2	BCKDH	generic	infeasible	
+WT	U1	P0 to P2	BCKDH	producer	infeasible	
+WT	U1	P0 to P2	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U1	P0 to P2	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U1	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U1	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U1	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U1	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U1	P2 to P4	baseline	generic	optimal	0.01807261947
+WT	U1	P2 to P4	baseline	producer	optimal	0.01886670983
+WT	U1	P2 to P4	BCKDH	generic	optimal	0.02316430272
+WT	U1	P2 to P4	BCKDH	producer	optimal	0.02384993539
+WT	U1	P2 to P4	BCKDH_and_2OXOADOXm	generic	optimal	0.02610538886
+WT	U1	P2 to P4	BCKDH_and_2OXOADOXm	producer	optimal	0.0267020473
+WT	U1	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.02610538886
+WT	U1	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.0267020473
+WT	U1	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.02610538886
+WT	U1	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.0267020473
+WT	U1	P4 to P6	baseline	generic	optimal	0.001368359493
+WT	U1	P4 to P6	baseline	producer	optimal	0.001428483654
+WT	U1	P4 to P6	BCKDH	generic	optimal	0.005110006116
+WT	U1	P4 to P6	BCKDH	producer	optimal	0.005261255528
+WT	U1	P4 to P6	BCKDH_and_2OXOADOXm	generic	optimal	0.006851502769
+WT	U1	P4 to P6	BCKDH_and_2OXOADOXm	producer	optimal	0.007008099056
+WT	U1	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.006851502768
+WT	U1	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.007008099056
+WT	U1	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.006851502768
+WT	U1	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.007008099056
+WT	U1	P6 to P8	baseline	generic	infeasible	
+WT	U1	P6 to P8	baseline	producer	infeasible	
+WT	U1	P6 to P8	BCKDH	generic	optimal	0.0009451965432
+WT	U1	P6 to P8	BCKDH	producer	optimal	0.0009738713902
+WT	U1	P6 to P8	BCKDH_and_2OXOADOXm	generic	optimal	0.001510010045
+WT	U1	P6 to P8	BCKDH_and_2OXOADOXm	producer	optimal	0.001545539946
+WT	U1	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.001510010044
+WT	U1	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.001545539946
+WT	U1	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.001510010044
+WT	U1	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.001545539946
+WT	U1	P8 to P12	baseline	generic	infeasible	
+WT	U1	P8 to P12	baseline	producer	infeasible	
+WT	U1	P8 to P12	BCKDH	generic	infeasible	
+WT	U1	P8 to P12	BCKDH	producer	infeasible	
+WT	U1	P8 to P12	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U1	P8 to P12	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U1	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U1	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U1	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U1	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U1	P12 to P14	baseline	generic	infeasible	
+WT	U1	P12 to P14	baseline	producer	infeasible	
+WT	U1	P12 to P14	BCKDH	generic	infeasible	
+WT	U1	P12 to P14	BCKDH	producer	infeasible	
+WT	U1	P12 to P14	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U1	P12 to P14	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U1	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U1	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U1	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U1	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U2	P0 to P2	baseline	generic	infeasible	
+WT	U2	P0 to P2	baseline	producer	infeasible	
+WT	U2	P0 to P2	BCKDH	generic	infeasible	
+WT	U2	P0 to P2	BCKDH	producer	infeasible	
+WT	U2	P0 to P2	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U2	P0 to P2	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U2	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U2	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U2	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U2	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U2	P2 to P4	baseline	generic	optimal	0.02108003761
+WT	U2	P2 to P4	baseline	producer	optimal	0.02200627051
+WT	U2	P2 to P4	BCKDH	generic	optimal	0.0252911965
+WT	U2	P2 to P4	BCKDH	producer	optimal	0.02603978241
+WT	U2	P2 to P4	BCKDH_and_2OXOADOXm	generic	optimal	0.02801061511
+WT	U2	P2 to P4	BCKDH_and_2OXOADOXm	producer	optimal	0.02865081894
+WT	U2	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.02801061511
+WT	U2	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.02865081894
+WT	U2	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.02801061511
+WT	U2	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.02865081894
+WT	U2	P4 to P6	baseline	generic	optimal	0.01439697061
+WT	U2	P4 to P6	baseline	producer	optimal	0.0150415532
+WT	U2	P4 to P6	BCKDH	generic	optimal	0.01733931335
+WT	U2	P4 to P6	BCKDH	producer	optimal	0.01787610378
+WT	U2	P4 to P6	BCKDH_and_2OXOADOXm	generic	optimal	0.01848495662
+WT	U2	P4 to P6	BCKDH_and_2OXOADOXm	producer	optimal	0.01893141616
+WT	U2	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.01848495662
+WT	U2	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.01893141616
+WT	U2	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.01848495662
+WT	U2	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.01893141616
+WT	U2	P6 to P8	baseline	generic	infeasible	
+WT	U2	P6 to P8	baseline	producer	infeasible	
+WT	U2	P6 to P8	BCKDH	generic	infeasible	
+WT	U2	P6 to P8	BCKDH	producer	infeasible	
+WT	U2	P6 to P8	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U2	P6 to P8	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U2	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U2	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U2	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U2	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U2	P8 to P12	baseline	generic	infeasible	
+WT	U2	P8 to P12	baseline	producer	infeasible	
+WT	U2	P8 to P12	BCKDH	generic	infeasible	
+WT	U2	P8 to P12	BCKDH	producer	infeasible	
+WT	U2	P8 to P12	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U2	P8 to P12	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U2	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U2	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U2	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U2	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U2	P12 to P14	baseline	generic	infeasible	
+WT	U2	P12 to P14	baseline	producer	infeasible	
+WT	U2	P12 to P14	BCKDH	generic	infeasible	
+WT	U2	P12 to P14	BCKDH	producer	infeasible	
+WT	U2	P12 to P14	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U2	P12 to P14	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U2	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U2	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U2	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U2	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U3	P0 to P2	baseline	generic	infeasible	
+WT	U3	P0 to P2	baseline	producer	infeasible	
+WT	U3	P0 to P2	BCKDH	generic	infeasible	
+WT	U3	P0 to P2	BCKDH	producer	infeasible	
+WT	U3	P0 to P2	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U3	P0 to P2	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U3	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U3	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U3	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U3	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U3	P2 to P4	baseline	generic	optimal	0.03207453433
+WT	U3	P2 to P4	baseline	producer	optimal	0.03348385293
+WT	U3	P2 to P4	BCKDH	generic	optimal	0.03619407031
+WT	U3	P2 to P4	BCKDH	producer	optimal	0.03726536684
+WT	U3	P2 to P4	BCKDH_and_2OXOADOXm	generic	optimal	0.03888635617
+WT	U3	P2 to P4	BCKDH_and_2OXOADOXm	producer	optimal	0.03936037641
+WT	U3	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.03888635617
+WT	U3	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.03936037641
+WT	U3	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.03888635617
+WT	U3	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.03936037641
+WT	U3	P4 to P6	baseline	generic	optimal	0.002730021763
+WT	U3	P4 to P6	baseline	producer	optimal	0.002849975817
+WT	U3	P4 to P6	BCKDH	generic	optimal	0.006078570856
+WT	U3	P4 to P6	BCKDH	producer	optimal	0.006258488499
+WT	U3	P4 to P6	BCKDH_and_2OXOADOXm	generic	optimal	0.007594827374
+WT	U3	P4 to P6	BCKDH_and_2OXOADOXm	producer	optimal	0.007768412909
+WT	U3	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.007594827374
+WT	U3	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.007768412909
+WT	U3	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.007594827374
+WT	U3	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.007768412909
+WT	U3	P6 to P8	baseline	generic	infeasible	
+WT	U3	P6 to P8	baseline	producer	infeasible	
+WT	U3	P6 to P8	BCKDH	generic	infeasible	
+WT	U3	P6 to P8	BCKDH	producer	infeasible	
+WT	U3	P6 to P8	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U3	P6 to P8	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U3	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U3	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U3	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U3	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U3	P8 to P12	baseline	generic	infeasible	
+WT	U3	P8 to P12	baseline	producer	infeasible	
+WT	U3	P8 to P12	BCKDH	generic	infeasible	
+WT	U3	P8 to P12	BCKDH	producer	infeasible	
+WT	U3	P8 to P12	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U3	P8 to P12	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U3	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U3	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U3	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U3	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+WT	U3	P12 to P14	baseline	generic	infeasible	
+WT	U3	P12 to P14	baseline	producer	infeasible	
+WT	U3	P12 to P14	BCKDH	generic	infeasible	
+WT	U3	P12 to P14	BCKDH	producer	infeasible	
+WT	U3	P12 to P14	BCKDH_and_2OXOADOXm	generic	infeasible	
+WT	U3	P12 to P14	BCKDH_and_2OXOADOXm	producer	infeasible	
+WT	U3	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+WT	U3	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+WT	U3	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+WT	U3	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U4	P0 to P2	baseline	generic	infeasible	
+ZeLa	U4	P0 to P2	baseline	producer	infeasible	
+ZeLa	U4	P0 to P2	BCKDH	generic	infeasible	
+ZeLa	U4	P0 to P2	BCKDH	producer	infeasible	
+ZeLa	U4	P0 to P2	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U4	P0 to P2	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U4	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U4	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U4	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U4	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U4	P2 to P4	baseline	generic	optimal	0.03634599302
+ZeLa	U4	P2 to P4	baseline	producer	optimal	0.03794299465
+ZeLa	U4	P2 to P4	BCKDH	generic	optimal	0.03981215734
+ZeLa	U4	P2 to P4	BCKDH	producer	optimal	0.04042032865
+ZeLa	U4	P2 to P4	BCKDH_and_2OXOADOXm	generic	optimal	0.04120711355
+ZeLa	U4	P2 to P4	BCKDH_and_2OXOADOXm	producer	optimal	0.0416857875
+ZeLa	U4	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.04120711355
+ZeLa	U4	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.0416857875
+ZeLa	U4	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.04120711355
+ZeLa	U4	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.0416857875
+ZeLa	U4	P4 to P6	baseline	generic	optimal	0.01013618675
+ZeLa	U4	P4 to P6	baseline	producer	optimal	0.01057797569
+ZeLa	U4	P4 to P6	BCKDH	generic	optimal	0.01352097954
+ZeLa	U4	P4 to P6	BCKDH	producer	optimal	0.013933434
+ZeLa	U4	P4 to P6	BCKDH_and_2OXOADOXm	generic	optimal	0.01449894429
+ZeLa	U4	P4 to P6	BCKDH_and_2OXOADOXm	producer	optimal	0.01484627339
+ZeLa	U4	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.01449894429
+ZeLa	U4	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.01484627339
+ZeLa	U4	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.01449894429
+ZeLa	U4	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.01484627339
+ZeLa	U4	P6 to P8	baseline	generic	infeasible	
+ZeLa	U4	P6 to P8	baseline	producer	infeasible	
+ZeLa	U4	P6 to P8	BCKDH	generic	infeasible	
+ZeLa	U4	P6 to P8	BCKDH	producer	infeasible	
+ZeLa	U4	P6 to P8	BCKDH_and_2OXOADOXm	generic	optimal	0.0004050842541
+ZeLa	U4	P6 to P8	BCKDH_and_2OXOADOXm	producer	optimal	0.0004140866257
+ZeLa	U4	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.0004050842534
+ZeLa	U4	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.0004140866257
+ZeLa	U4	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.0004050842534
+ZeLa	U4	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.0004140866257
+ZeLa	U4	P8 to P12	baseline	generic	infeasible	
+ZeLa	U4	P8 to P12	baseline	producer	infeasible	
+ZeLa	U4	P8 to P12	BCKDH	generic	infeasible	
+ZeLa	U4	P8 to P12	BCKDH	producer	infeasible	
+ZeLa	U4	P8 to P12	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U4	P8 to P12	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U4	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U4	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U4	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U4	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U4	P12 to P14	baseline	generic	infeasible	
+ZeLa	U4	P12 to P14	baseline	producer	infeasible	
+ZeLa	U4	P12 to P14	BCKDH	generic	infeasible	
+ZeLa	U4	P12 to P14	BCKDH	producer	infeasible	
+ZeLa	U4	P12 to P14	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U4	P12 to P14	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U4	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U4	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U4	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U4	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U5	P0 to P2	baseline	generic	optimal	0.05400760671
+ZeLa	U5	P0 to P2	baseline	producer	optimal	0.05530328716
+ZeLa	U5	P0 to P2	BCKDH	generic	optimal	0.05792957916
+ZeLa	U5	P0 to P2	BCKDH	producer	optimal	0.05691806831
+ZeLa	U5	P0 to P2	BCKDH_and_2OXOADOXm	generic	optimal	0.05792957916
+ZeLa	U5	P0 to P2	BCKDH_and_2OXOADOXm	producer	optimal	0.05691806831
+ZeLa	U5	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.05792957916
+ZeLa	U5	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.05691806831
+ZeLa	U5	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.05792957916
+ZeLa	U5	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.05691806831
+ZeLa	U5	P2 to P4	baseline	generic	optimal	0.002036756249
+ZeLa	U5	P2 to P4	baseline	producer	optimal	0.002126249004
+ZeLa	U5	P2 to P4	BCKDH	generic	optimal	0.005803245937
+ZeLa	U5	P2 to P4	BCKDH	producer	optimal	0.005975014329
+ZeLa	U5	P2 to P4	BCKDH_and_2OXOADOXm	generic	optimal	0.009841336128
+ZeLa	U5	P2 to P4	BCKDH_and_2OXOADOXm	producer	optimal	0.01006626732
+ZeLa	U5	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.009841336128
+ZeLa	U5	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.01006626732
+ZeLa	U5	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.009841336128
+ZeLa	U5	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.01006626732
+ZeLa	U5	P4 to P6	baseline	generic	optimal	0.01350826921
+ZeLa	U5	P4 to P6	baseline	producer	optimal	0.01410141701
+ZeLa	U5	P4 to P6	BCKDH	generic	optimal	0.01666105802
+ZeLa	U5	P4 to P6	BCKDH	producer	optimal	0.01716065634
+ZeLa	U5	P4 to P6	BCKDH_and_2OXOADOXm	generic	optimal	0.01750206802
+ZeLa	U5	P4 to P6	BCKDH_and_2OXOADOXm	producer	optimal	0.01791530298
+ZeLa	U5	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.01750206802
+ZeLa	U5	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.01791530298
+ZeLa	U5	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.01750206802
+ZeLa	U5	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.01791530298
+ZeLa	U5	P6 to P8	baseline	generic	infeasible	
+ZeLa	U5	P6 to P8	baseline	producer	infeasible	
+ZeLa	U5	P6 to P8	BCKDH	generic	infeasible	
+ZeLa	U5	P6 to P8	BCKDH	producer	infeasible	
+ZeLa	U5	P6 to P8	BCKDH_and_2OXOADOXm	generic	optimal	0.0003700604178
+ZeLa	U5	P6 to P8	BCKDH_and_2OXOADOXm	producer	optimal	0.0003787677836
+ZeLa	U5	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.0003700604176
+ZeLa	U5	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.0003787677836
+ZeLa	U5	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.0003700604176
+ZeLa	U5	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.0003787677836
+ZeLa	U5	P8 to P12	baseline	generic	infeasible	
+ZeLa	U5	P8 to P12	baseline	producer	infeasible	
+ZeLa	U5	P8 to P12	BCKDH	generic	infeasible	
+ZeLa	U5	P8 to P12	BCKDH	producer	infeasible	
+ZeLa	U5	P8 to P12	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U5	P8 to P12	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U5	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U5	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U5	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U5	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U5	P12 to P14	baseline	generic	infeasible	
+ZeLa	U5	P12 to P14	baseline	producer	infeasible	
+ZeLa	U5	P12 to P14	BCKDH	generic	infeasible	
+ZeLa	U5	P12 to P14	BCKDH	producer	infeasible	
+ZeLa	U5	P12 to P14	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U5	P12 to P14	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U5	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U5	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U5	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U5	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U6	P0 to P2	baseline	generic	optimal	0.0246774753
+ZeLa	U6	P0 to P2	baseline	producer	optimal	0.02355936387
+ZeLa	U6	P0 to P2	BCKDH	generic	optimal	0.0246774753
+ZeLa	U6	P0 to P2	BCKDH	producer	optimal	0.02355936387
+ZeLa	U6	P0 to P2	BCKDH_and_2OXOADOXm	generic	optimal	0.0246774753
+ZeLa	U6	P0 to P2	BCKDH_and_2OXOADOXm	producer	optimal	0.02355936387
+ZeLa	U6	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.0246774753
+ZeLa	U6	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.02355936387
+ZeLa	U6	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.0246774753
+ZeLa	U6	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.02355936387
+ZeLa	U6	P2 to P4	baseline	generic	optimal	0.04490244363
+ZeLa	U6	P2 to P4	baseline	producer	optimal	0.04411840015
+ZeLa	U6	P2 to P4	BCKDH	generic	optimal	0.04490244363
+ZeLa	U6	P2 to P4	BCKDH	producer	optimal	0.04411840015
+ZeLa	U6	P2 to P4	BCKDH_and_2OXOADOXm	generic	optimal	0.04490244363
+ZeLa	U6	P2 to P4	BCKDH_and_2OXOADOXm	producer	optimal	0.04411840015
+ZeLa	U6	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.04490244363
+ZeLa	U6	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.04411840015
+ZeLa	U6	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.04490244363
+ZeLa	U6	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.04411840015
+ZeLa	U6	P4 to P6	baseline	generic	optimal	0.0001515193989
+ZeLa	U6	P4 to P6	baseline	producer	optimal	0.0001581031734
+ZeLa	U6	P4 to P6	BCKDH	generic	optimal	0.004308731253
+ZeLa	U6	P4 to P6	BCKDH	producer	optimal	0.004433552445
+ZeLa	U6	P4 to P6	BCKDH_and_2OXOADOXm	generic	optimal	0.005900178944
+ZeLa	U6	P4 to P6	BCKDH_and_2OXOADOXm	producer	optimal	0.006032990964
+ZeLa	U6	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.005900178944
+ZeLa	U6	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.006032990964
+ZeLa	U6	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.005900178944
+ZeLa	U6	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.006032990964
+ZeLa	U6	P6 to P8	baseline	generic	infeasible	
+ZeLa	U6	P6 to P8	baseline	producer	infeasible	
+ZeLa	U6	P6 to P8	BCKDH	generic	optimal	0.000245968116
+ZeLa	U6	P6 to P8	BCKDH	producer	optimal	0.0002530932845
+ZeLa	U6	P6 to P8	BCKDH_and_2OXOADOXm	generic	optimal	0.001192240668
+ZeLa	U6	P6 to P8	BCKDH_and_2OXOADOXm	producer	optimal	0.001219370074
+ZeLa	U6	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.001192240668
+ZeLa	U6	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.001219370074
+ZeLa	U6	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.001192240668
+ZeLa	U6	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.001219370074
+ZeLa	U6	P8 to P12	baseline	generic	infeasible	
+ZeLa	U6	P8 to P12	baseline	producer	infeasible	
+ZeLa	U6	P8 to P12	BCKDH	generic	infeasible	
+ZeLa	U6	P8 to P12	BCKDH	producer	infeasible	
+ZeLa	U6	P8 to P12	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U6	P8 to P12	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U6	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U6	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U6	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U6	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U6	P12 to P14	baseline	generic	infeasible	
+ZeLa	U6	P12 to P14	baseline	producer	infeasible	
+ZeLa	U6	P12 to P14	BCKDH	generic	infeasible	
+ZeLa	U6	P12 to P14	BCKDH	producer	infeasible	
+ZeLa	U6	P12 to P14	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U6	P12 to P14	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U6	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U6	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U6	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U6	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U7	P0 to P2	baseline	generic	infeasible	
+ZeLa	U7	P0 to P2	baseline	producer	infeasible	
+ZeLa	U7	P0 to P2	BCKDH	generic	infeasible	
+ZeLa	U7	P0 to P2	BCKDH	producer	infeasible	
+ZeLa	U7	P0 to P2	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U7	P0 to P2	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U7	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U7	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U7	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U7	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U7	P2 to P4	baseline	generic	optimal	0.04589209295
+ZeLa	U7	P2 to P4	baseline	producer	optimal	0.04592504225
+ZeLa	U7	P2 to P4	BCKDH	generic	optimal	0.04698815372
+ZeLa	U7	P2 to P4	BCKDH	producer	optimal	0.04592504225
+ZeLa	U7	P2 to P4	BCKDH_and_2OXOADOXm	generic	optimal	0.04754034995
+ZeLa	U7	P2 to P4	BCKDH_and_2OXOADOXm	producer	optimal	0.04592504225
+ZeLa	U7	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.04754034995
+ZeLa	U7	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.04592504225
+ZeLa	U7	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.04754034995
+ZeLa	U7	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.04592504225
+ZeLa	U7	P4 to P6	baseline	generic	optimal	0.008457984575
+ZeLa	U7	P4 to P6	baseline	producer	optimal	0.008831663395
+ZeLa	U7	P4 to P6	BCKDH	generic	optimal	0.01180166093
+ZeLa	U7	P4 to P6	BCKDH	producer	optimal	0.01216703076
+ZeLa	U7	P4 to P6	BCKDH_and_2OXOADOXm	generic	optimal	0.01296059568
+ZeLa	U7	P4 to P6	BCKDH_and_2OXOADOXm	producer	optimal	0.013274313
+ZeLa	U7	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.01296059568
+ZeLa	U7	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.013274313
+ZeLa	U7	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.01296059568
+ZeLa	U7	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.013274313
+ZeLa	U7	P6 to P8	baseline	generic	infeasible	
+ZeLa	U7	P6 to P8	baseline	producer	infeasible	
+ZeLa	U7	P6 to P8	BCKDH	generic	infeasible	
+ZeLa	U7	P6 to P8	BCKDH	producer	infeasible	
+ZeLa	U7	P6 to P8	BCKDH_and_2OXOADOXm	generic	optimal	0.0003017473005
+ZeLa	U7	P6 to P8	BCKDH_and_2OXOADOXm	producer	optimal	0.0003084531683
+ZeLa	U7	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.0003017473004
+ZeLa	U7	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.0003084531683
+ZeLa	U7	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.0003017473004
+ZeLa	U7	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.0003084531683
+ZeLa	U7	P8 to P12	baseline	generic	infeasible	
+ZeLa	U7	P8 to P12	baseline	producer	infeasible	
+ZeLa	U7	P8 to P12	BCKDH	generic	infeasible	
+ZeLa	U7	P8 to P12	BCKDH	producer	infeasible	
+ZeLa	U7	P8 to P12	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U7	P8 to P12	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U7	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U7	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U7	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U7	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U7	P12 to P14	baseline	generic	infeasible	
+ZeLa	U7	P12 to P14	baseline	producer	infeasible	
+ZeLa	U7	P12 to P14	BCKDH	generic	infeasible	
+ZeLa	U7	P12 to P14	BCKDH	producer	infeasible	
+ZeLa	U7	P12 to P14	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U7	P12 to P14	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U7	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U7	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U7	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U7	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U8	P0 to P2	baseline	generic	infeasible	
+ZeLa	U8	P0 to P2	baseline	producer	infeasible	
+ZeLa	U8	P0 to P2	BCKDH	generic	infeasible	
+ZeLa	U8	P0 to P2	BCKDH	producer	infeasible	
+ZeLa	U8	P0 to P2	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U8	P0 to P2	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U8	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U8	P0 to P2	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U8	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U8	P0 to P2	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U8	P2 to P4	baseline	generic	optimal	0.04445584769
+ZeLa	U8	P2 to P4	baseline	producer	optimal	0.04371466617
+ZeLa	U8	P2 to P4	BCKDH	generic	optimal	0.04445584769
+ZeLa	U8	P2 to P4	BCKDH	producer	optimal	0.04371466617
+ZeLa	U8	P2 to P4	BCKDH_and_2OXOADOXm	generic	optimal	0.04445584769
+ZeLa	U8	P2 to P4	BCKDH_and_2OXOADOXm	producer	optimal	0.04371466617
+ZeLa	U8	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.04445584769
+ZeLa	U8	P2 to P4	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.04371466617
+ZeLa	U8	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.04445584769
+ZeLa	U8	P2 to P4	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.04371466617
+ZeLa	U8	P4 to P6	baseline	generic	optimal	0.01520929601
+ZeLa	U8	P4 to P6	baseline	producer	optimal	0.01587713586
+ZeLa	U8	P4 to P6	BCKDH	generic	optimal	0.01890534629
+ZeLa	U8	P4 to P6	BCKDH	producer	optimal	0.0194649195
+ZeLa	U8	P4 to P6	BCKDH_and_2OXOADOXm	generic	optimal	0.02017109214
+ZeLa	U8	P4 to P6	BCKDH_and_2OXOADOXm	producer	optimal	0.02063211773
+ZeLa	U8	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	generic	optimal	0.02017109214
+ZeLa	U8	P4 to P6	BCKDH_2OXOADOXm_and_ICDHxm	producer	optimal	0.02063211773
+ZeLa	U8	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	generic	optimal	0.02017109214
+ZeLa	U8	P4 to P6	OIVD1m_OIVD3m_2OXOADOXm	producer	optimal	0.02063211773
+ZeLa	U8	P6 to P8	baseline	generic	infeasible	
+ZeLa	U8	P6 to P8	baseline	producer	infeasible	
+ZeLa	U8	P6 to P8	BCKDH	generic	infeasible	
+ZeLa	U8	P6 to P8	BCKDH	producer	infeasible	
+ZeLa	U8	P6 to P8	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U8	P6 to P8	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U8	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U8	P6 to P8	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U8	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U8	P6 to P8	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U8	P8 to P12	baseline	generic	infeasible	
+ZeLa	U8	P8 to P12	baseline	producer	infeasible	
+ZeLa	U8	P8 to P12	BCKDH	generic	infeasible	
+ZeLa	U8	P8 to P12	BCKDH	producer	infeasible	
+ZeLa	U8	P8 to P12	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U8	P8 to P12	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U8	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U8	P8 to P12	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U8	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U8	P8 to P12	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	
+ZeLa	U8	P12 to P14	baseline	generic	infeasible	
+ZeLa	U8	P12 to P14	baseline	producer	infeasible	
+ZeLa	U8	P12 to P14	BCKDH	generic	infeasible	
+ZeLa	U8	P12 to P14	BCKDH	producer	infeasible	
+ZeLa	U8	P12 to P14	BCKDH_and_2OXOADOXm	generic	infeasible	
+ZeLa	U8	P12 to P14	BCKDH_and_2OXOADOXm	producer	infeasible	
+ZeLa	U8	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	generic	infeasible	
+ZeLa	U8	P12 to P14	BCKDH_2OXOADOXm_and_ICDHxm	producer	infeasible	
+ZeLa	U8	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	generic	infeasible	
+ZeLa	U8	P12 to P14	OIVD1m_OIVD3m_2OXOADOXm	producer	infeasible	

@@ -23,14 +23,28 @@
 **Quick links:** [Installation](#installation--setup) · [Create model](#create-icho3k-model) · [Pre-process](#pre-process-icho3k-for-context-specific-model-generation) · [Citing](#citing) · [License](#license)
 
 **Highlights**
-- **Scope:** 11,004 reactions • 7,377 metabolites • 3,597 genes • 3,489 mapped protein structures  
+- **Published reconstruction:** 11,004 reactions • 7,377 metabolites • 3,597 genes • 3,489 mapped protein structures
 - **Use cases:** context-specific modeling (WT vs ZeLa), pFBA/ecFBA, flux sampling, subsystem coverage, structure-guided hypotheses (e.g., putative PEP allosteric inhibition of PFK)  
 - **Artifacts:** curated datasets, notebooks (Python & MATLAB), figures, and utilities to reproduce key analyses
 
 **Model provided in this repository**
 > **Note:** The model files distributed in `iCHO3K/Model/` correspond to an **unblocked** version of the full iCHO3K network. In this version, blocked reactions have been removed and boundary reactions have been configured to support context-specific model generation with tools such as **mCADRE**.  
-> The unblocked iCHO3K model contains **8,369 reactions, 4,695 metabolites, and 2,934 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
+> Each unblocked iCHO3K model contains **8,349 reactions, 4,683 metabolites, and 2,934 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
 > To reproduce the full and unblocked models, run the [build notebook](Python/Model_builder.ipynb) from the `Python/` directory through the unblocked export cell.
+
+The current [source workbook](iCHO3K/Dataset/iCHO3K.xlsx) contains 10,997 reaction records. It retains the oxygen-coupled peroxisomal oxidase `FAOXC101C102x` and removes its two alternative encodings, `HMR_3321` and `RE1519X`.
+
+**Omega-3 and omega-6 fatty acids**
+
+- At C18, `r1169` and `r1259` now use alpha-linolenoyl-CoA for the alpha-linolenate reactions. Gamma-linolenate belongs to the omega-6 family. Interchanging the two allowed an unmodified mammalian cell model to make omega-3 lipids from linoleate. [Experimental comparison with mice expressing an omega-3 desaturase](https://www.nature.com/articles/427504a)
+- At C22, the two docosapentaenoyl-CoA isomers have distinct shortening products. The omega-3 isomer yields EPA-CoA and the omega-6 isomer yields arachidonoyl-CoA. The corrected DHA-to-EPA pathway uses NADPH. The new peroxisomal reaction `DECR_ECI226n3p` combines the reductase and isomerase steps, with a gene assignment based on mammalian orthology. [Human fibroblast fatty-acid oxidation](https://pubmed.ncbi.nlm.nih.gov/8327852/) · [DHA retroconversion](https://pubmed.ncbi.nlm.nih.gov/1825021/) · [Human peroxisomal isomerase](https://pubmed.ncbi.nlm.nih.gov/10419495/)
+- The C22:4 omega-6 elongation and shortening reactions use the ketoacyl intermediate `CE4833` and hydroxyacyl intermediate `CE4831`. This restores the mitochondrial dehydrogenase `3HDH224n6m`. At C24, four compartment-specific hydroxyacyl-CoA records distinguish the omega-6 intermediate from the omega-3 species `CE4849`. The exact C3 stereochemistry remains unspecified in the cytosolic, ER and peroxisomal records.
+
+For scripts that use reaction IDs, `3HDH226n3p` is now `3HDH224n6p`. The `ACOAD225n3`, `DECR226n3` and `DDCI225n3` reactions now use `n6` in both their mitochondrial (`m`) and peroxisomal (`p`) IDs. The six legacy IDs retired without renaming are `3HAD226n3m/p`, `ACACT226n3m/p`, `3HDH226n3m` and `FAOXC226C227m`.
+
+Separating the C24 isomers leaves 13 source reactions blocked under the standard build conditions. Two lead to cytosolic C24:4 omega-6 acyl-CoA, and eleven belong to C24:4 omega-3 elongation and carnitine transport. Temporary product demands in the full reconstruction restore flux through these reactions. The cytosolic omega-6 product `CE4837_c` and the connected `tettet6coa_c` have the same acyl-chain structure and modeled charge. Their separate records warrant review. The ER route from adrenate to C24:4 omega-6 remains active in both releases. [Experimental evidence for mammalian C22-to-C24 elongation](https://pmc.ncbi.nlm.nih.gov/articles/PMC3023544/)
+
+The [lipid and energy regression tests](Python/Computational%20Tests.ipynb) supply glucose and one fatty-acid precursor at a time. They test 112 directional conversions between seven omega-3 and eight omega-6 fatty acids, check uptake of every precursor, and verify 11 within-family routes, including linoleate to arachidonate and alpha-linolenate to DHA. These assays measure model capacity under the specified medium. Relative pathway use in CHO requires independent flux data.
 
 If you use this repository or the iCHO3K model, please see **Citing** below.
 
@@ -164,9 +178,11 @@ conda install -c conda-forge graphviz pygraphviz ndex2
 import pandas as pd
 import cobra
 from cobra import Model, Reaction, Metabolite
+from cobra.io import save_json_model, save_matlab_model, write_sbml_model
+from tqdm.auto import tqdm
 
-#Read iCHO3K Full Dataset (11,004 reactions • 7,377 metabolites • 3,597 genes)
-FILE_PATH = 'iCHO3K/Dataset/iCHO3K.xlsx'
+# Run from Python/, as in the build notebook.
+FILE_PATH = '../iCHO3K/Dataset/iCHO3K.xlsx'
 metabolites      = pd.read_excel(FILE_PATH, sheet_name='Metabolites')
 rxns             = pd.read_excel(FILE_PATH, sheet_name='Rxns')
 rxns_attributes  = pd.read_excel(FILE_PATH, sheet_name='Attributes')
@@ -174,7 +190,7 @@ boundary_rxns    = pd.read_excel(FILE_PATH, sheet_name='BoundaryRxns')
 genes_df         = pd.read_excel(FILE_PATH, sheet_name='Genes')
 
 # Create a cobra model and add reactions
-model = Model("iCHO3K_vX")
+model = Model("iCHO3K")
 lr = []
 for _, row in rxns.iterrows():
     r = Reaction(row['Reaction'])
@@ -247,16 +263,20 @@ elif name == 'CHO-Prod-Generic':
 else:
     raise ValueError(f"Unrecognized model name: {name}")
 
-# OPTIONAL: remove infeasible loop-generating reactions:
+# Export the full reconstruction before the exclusions used in the unblocked release.
+suffix = name.lower().replace('-', '_')
+write_sbml_model(model, f'../iCHO3K/Model/iCHO3K_{suffix}.xml')
+save_json_model(model, f'../iCHO3K/Model/iCHO3K_{suffix}.json')
+save_matlab_model(model, f'../iCHO3K/Model/iCHO3K_{suffix}.mat')
+
+# Apply the build notebook's glucose, TCA and ATP exclusions.
 glucloop_reactions = [
-    'GapFill-R01206', 'GAUGE-R00557', 
+    'GapFill-R01206', 'GAUGE-R00557', 'GLYC3PFADm',
     'GAUGE-R00558', 'FNOR', 'GGH', 'r0741', 'r1479', 'XOLESTPOOL'
 ]
 
-try:
-    model.remove_reactions(glucloop_reactions, remove_orphans=True)
-except KeyError:
-    print(f'Reaction {reaction_id} not in model {model.id}')
+model.remove_reactions(glucloop_reactions, remove_orphans=True)
+model.remove_reactions(['r0082', 'r0083', 'r0084'], remove_orphans=True)
 
 atp_loop_reactions = [
     'SCP22x','TMNDNCCOAtx','OCCOAtx','r0391','BiGGRxn67','r2247','r2280',
@@ -277,27 +297,7 @@ atp_loop_reactions = [
     'MACACI','r2193','r0779','r0669','UDCHOLt','r2146','r2139'
 ]
 
-try:
-    model.remove_reactions(atp_loop_reactions, remove_orphans=True)
-except KeyError:
-    print(f'Reaction {reaction_id} not in model {model.id}')
-
-
-##### ----- Save iCHO3K full version (11,004 reactions • 7,377 metabolites • 3,597 genes) ----- #####
-
-suffix = name.lower().replace('-', '_')
-
-# XML
-model_name_xml = f'../iCHO3K/Model/iCHO3K_{suffix}.xml' 
-write_sbml_model(model, model_name_xml)
-
-# JSON, because the sbml doesnt save the subsystems
-model_name_json = f'../iCHO3K/Model/iCHO3K_{suffix}.json' 
-save_json_model(model, model_name_json)
-
-# MATLAB
-model_name_matlab = f'../iCHO3K/Model/iCHO3K_{suffix}.mat' 
-save_matlab_model(model, model_name_matlab)
+model.remove_reactions(atp_loop_reactions, remove_orphans=True)
 
 ```
 ---
@@ -329,7 +329,7 @@ print(f"Removed {len(blocked_reaction_objects)} blocked reactions from the model
 
 ## Step 3: Set the bounds for context-specific model generation
 
-for rxn in model.boundary:
+for rxn in model_unblocked.boundary:
         
     # Models that are forced to secrete ethanol are not feasible
     if rxn.id == 'EX_etoh_e':

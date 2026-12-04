@@ -1,0 +1,8 @@
+ATPM_lower	EX_phe_L_e_lower	EX_tyr_L_e_lower	status	predicted_growth_h
+8.5	0.00893065183609943	0.01471473589652291	infeasible	
+0	0.00893065183609943	0.01471473589652291	infeasible	
+0	0	0.01471473589652291	infeasible	
+0	0.00893065183609943	0	infeasible	
+8.5	0	0	infeasible	
+0	0	0	optimal	-0.0
+0	-0.01	-0.01	optimal	0.015308578583367318

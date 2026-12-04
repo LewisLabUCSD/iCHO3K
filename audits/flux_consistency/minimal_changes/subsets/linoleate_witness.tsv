@@ -1,0 +1,196 @@
+extra_removals	reaction	name	flux	equation
+	ACONTa	Aconitase (half-reaction A, Citrate hydro-lyase)	0.11840942562592052	{'acon_C_c': 1, 'cit_c': -1, 'h2o_c': 1}
+	ACONTbm	Aconitase (half-reaction B, Isocitrate hydro-lyase)	-0.11840942562592052	{'acon_C_m': 1, 'h2o_m': 1, 'icit_m': -1}
+	AKGDm	2-oxoglutarate dehydrogenase	0.11840942562592052	{'akg_m': -1, 'co2_m': 1, 'coa_m': -1, 'nad_m': -1, 'nadh_m': 1, 'succoa_m': 1}
+	CSm	citrate synthase	0.11840942562592052	{'accoa_m': -1, 'cit_m': 1, 'coa_m': 1, 'h2o_m': -1, 'h_m': 1, 'oaa_m': -1}
+	FUMm	fumarase, mitochondrial	0.11840942562592051	{'fum_m': -1, 'h2o_m': -1, 'mal_L_m': 1}
+	ICDHyrm	Isocitrate dehydrogenase (NADP+)	0.11840942562592052	{'akg_m': 1, 'co2_m': 1, 'icit_m': -1, 'nadp_m': -1, 'nadph_m': 1}
+	MDHm	malate dehydrogenase, mitochondrial	0.11840942562592052	{'h_m': 1, 'mal_L_m': -1, 'nad_m': -1, 'nadh_m': 1, 'oaa_m': 1}
+	SUCD1m	succinate dehydrogenase	0.11840942562592051	{'fad_m': -1, 'fadh2_m': 1, 'fum_m': 1, 'succ_m': -1}
+	SUCOAS1m	Succinate--CoA ligase (GDP-forming)	-0.20559646539027981	{'coa_m': -1, 'gdp_m': 1, 'gtp_m': -1, 'pi_m': 1, 'succ_m': -1, 'succoa_m': 1}
+	ENO	enolase	0.29278350515463913	{'2pg_c': -1, 'h2o_c': 1, 'pep_c': 1}
+	GAPD	glyceraldehyde-3-phosphate dehydrogenase	0.29278350515463913	{'13dpg_c': 1, 'g3p_c': -1, 'h_c': 1, 'nad_c': -1, 'nadh_c': 1, 'pi_c': -1}
+	PDHm	Pyruvate dehydrogenase	0.29278350515463913	{'accoa_m': 1, 'co2_m': 1, 'coa_m': -1, 'nad_m': -1, 'nadh_m': 1, 'pyr_m': -1}
+	PGI	glucose-6-phosphate isomerase	-0.09759450171821304	{'f6p_c': 1, 'g6p_c': -1}
+	PGK	phosphoglycerate kinase	-0.29278350515463913	{'13dpg_c': 1, '3pg_c': -1, 'adp_c': 1, 'atp_c': -1}
+	PGM	phosphoglycerate mutase	-0.29278350515463913	{'2pg_c': -1, '3pg_c': 1}
+	r0165	Pyruvate kinase(2)	0.09759450171821304	{'h_c': -1, 'pep_c': -1, 'pyr_c': 1, 'udp_c': -1, 'utp_c': 1}
+	r0280	Pyruvate kinase (dATP)	0.19518900343642615	{'dadp_c': -1, 'datp_c': 1, 'h_c': -1, 'pep_c': -1, 'pyr_c': 1}
+	r0355	Glycolysis / Glyconeogenesis EC:2.7.1.1	0.19518900343642615	{'dadp_c': 1, 'datp_c': -1, 'g6p_c': 1, 'glc_D_c': -1, 'h_c': 1}
+	TPI	triose-phosphate isomerase	0.09759450171821304	{'dhap_c': -1, 'g3p_c': 1}
+	ATPS4m	ATP synthase (four protons for one ATP)	1.5016200294550814	{'adp_m': -1, 'atp_m': 1, 'h2o_m': 1, 'h_im': -4.0, 'h_m': 3.0, 'pi_m': -1}
+	CYOOm3	cytochrome c oxidase, mitochondrial Complex IV	0.32400589101620036	{'ficytC_m': 4.0, 'focytC_m': -4.0, 'h2o_m': 1.96, 'h_im': 4.0, 'h_m': -7.92, 'o2_m': -1, 'o2s_m': 0.02}
+	CYOR_u10m	ubiquinol-10 cytochrome c reductase, Complex III	0.6480117820324007	{'ficytC_m': -2.0, 'focytC_m': 2.0, 'h_im': 4.0, 'h_m': -2.0, 'q10_m': 1, 'q10h2_m': -1}
+	FADH2ETC	Complex II reaction for respiratory chain	0.1184094256259205	{'fad_m': 1, 'fadh2_m': -1, 'q10_m': -1, 'q10h2_m': 1}
+	NADH2_u10m	NADH dehydrogenase, mitochondrial	0.5296023564064802	{'h_im': 4.0, 'h_m': -5.0, 'nad_m': 1, 'nadh_m': -1, 'q10_m': -1, 'q10h2_m': 1}
+	PPA	inorganic diphosphatase	0.2260186548846338	{'h2o_c': -1, 'h_c': 1, 'pi_c': 2.0, 'ppi_c': -1}
+	PPAm	inorganic diphosphatase	0.7739813451153662	{'h2o_m': -1, 'h_m': 1, 'pi_m': 2.0, 'ppi_m': -1}
+	G6PDH2r	Glucose 6-Phosphate Dehydrogenase	0.09759450171821306	{'6pgl_c': 3.0, 'g6p_c': -3.0, 'h_c': 3.0, 'nadp_c': -3.0, 'nadph_c': 3.0}
+	GAUGE-R10221	GAUGE-R10221	0.2927835051546392	{'6pgc_c': -1, 'co2_c': 1, 'nad_c': -1, 'nadh_c': 1, 'ru5p_D_c': 1}
+	PGL	6-phosphogluconolactonase	0.2927835051546392	{'6pgc_c': 1, '6pgl_c': -1, 'h2o_c': -1, 'h_c': 1}
+	RPE	ribulose 5-phosphate 3-epimerase	0.1951890034364261	{'ru5p_D_c': -1, 'xu5p_D_c': 1}
+	RPI	ribose-5-phosphate isomerase	-0.09759450171821304	{'r5p_c': -1, 'ru5p_D_c': 1}
+	TKT1	transketolase	0.09759450171821304	{'g3p_c': 1, 'r5p_c': -1, 'sdhpt7p_c': 1, 'xu5p_D_c': -1}
+	TKT2	transketolase	0.09759450171821304	{'e4p_c': -1, 'f6p_c': 1, 'g3p_c': 1, 'xu5p_D_c': -1}
+	HCO3Em	HCO3 equilibration reaction, mitochondrial	0.5296023564064801	{'co2_m': -1, 'h2o_m': -1, 'h_m': 1, 'hco3_m': 1}
+	ACACT1rm	acetyl-CoA C-acetyltransferase, mitochondrial	0.0871870397643593	{'aacoa_m': 1, 'accoa_m': -2.0, 'coa_m': 1}
+	3HCO3_NAt	3HCO3 NAt	-0.17653411880216005	{'hco3_c': 3.0, 'hco3_e': -3.0, 'na1_c': 1, 'na1_e': -1}
+	ACACt2	acetoacetate transport via proton symport	-0.0871870397643593	{'acac_c': 1, 'acac_e': -1, 'h_c': 1, 'h_e': -1}
+	BTNt2	Biotin reversible transport via proton symport	-0.09798723613156643	{'btn_c': 1, 'btn_e': -1, 'h_c': 1, 'h_e': -1}
+	BTNt4i	Biotin Uptake (Antiport)	0.09798723613156643	{'btn_c': 1, 'btn_e': -1, 'h_c': -1, 'h_e': 1}
+	ATPtm	ADP/ATP transporter, mitochondrial	1.5016200294550814	{'adp_c': -1, 'adp_m': 1, 'atp_c': 1, 'atp_m': -1}
+	COAtr	COA transporter, endoplasmic reticulum	-1.0	{'coa_c': -1, 'coa_r': 1}
+	CO2t	CO2 transporter via diffusion	-0.2927835051546392	{'co2_c': 1, 'co2_e': -1}
+	CITACONtm	Mitochondrial Carrier (MC) TCDB:2.A.29.7.2	0.11840942562592052	{'acon_C_c': -1, 'acon_C_m': 1, 'cit_c': 1, 'cit_m': -1}
+	GALt2_2	D-galactose transport via proton symport	-0.17653411880216005	{'gal_c': 1, 'gal_e': -1, 'h_c': 2.0, 'h_e': -2.0}
+	GALt4	galactose transport via sodium symport	0.17653411880216005	{'gal_c': 1, 'gal_e': -1, 'na1_c': 1, 'na1_e': -1}
+	H2Oter	H2O endoplasmic reticulum transport	1.0	{'h2o_c': -1, 'h2o_r': 1}
+	GLCt1r	glucose transport (uniport), cytosolic	0.19518900343642615	{'glc_D_c': 1, 'glc_D_e': -1}
+	H2Ot	H2O transport via diffusion	-1.3702503681885125	{'h2o_c': 1, 'h2o_e': -1}
+	H2Otm	H2O transport, mitochondrial	-0.4778595974472263	{'h2o_c': -1, 'h2o_m': 1}
+	Htr	H transporter, endoplasmic reticulum	-1.0	{'h_c': -1, 'h_r': 1}
+	O2t	o2 transport (diffusion)	1.3175257731958763	{'o2_c': 1, 'o2_e': -1}
+	O2Stm	superoxide anion transport via diffusion (mitochondria)	-0.006480117820324007	{'o2s_c': -1, 'o2s_m': 1}
+	O2tm	O2 transport (diffusion)	0.32400589101620036	{'o2_c': -1, 'o2_m': 1}
+	PPItm	diphopshate transporter, mitochondrial	0.7739813451153662	{'ppi_c': -1, 'ppi_m': 1}
+	PYRt2m	pyruvate mitochondrial transport via proton symport	0.20559646539027981	{'h_c': -1, 'h_m': 1, 'pyr_c': -1, 'pyr_m': 1}
+	THFtm	5,6,7,8-Tetrahydrofolate transport, diffusion, mitochondrial	-0.05920471281296026	{'thf_c': -1, 'thf_m': 1}
+	r0002	Active transport	-1.0	{'crn_c': -1, 'crn_r': 1}
+	r0801	GTP/GDP transport, mitochondrial	-0.20559646539027981	{'gdp_c': 1, 'gdp_m': -1, 'gtp_c': -1, 'gtp_m': 1}
+	r0941	Free diffusion	-0.5296023564064801	{'hco3_c': -1, 'hco3_m': 1}
+	r0962	Folate facilitated diffusion, mitochondrial	0.05920471281296026	{'fol_c': -1, 'fol_m': 1}
+	r1464	Active transport	-0.0871870397643593	{'acac_c': -1, 'acac_m': 1, 'pyr_c': 1, 'pyr_m': -1}
+	r2513	Utilized transport	1.0	{'crn_c': -1, 'crn_r': 1, 'lnlnca_c': 1, 'lnlnca_r': -1}
+	r2537	Utilized transport	1.0	{'lnlncgcoa_c': -1, 'lnlncgcoa_r': 1}
+	r0226	dihydrofolate reductase, mitochondrial	0.05920471281296026	{'dhf_m': -1, 'h_m': -1, 'nadp_m': 1, 'nadph_m': -1, 'thf_m': 1}
+	DHFR	dihydrofolate reductase	-0.05920471281296026	{'dhf_c': -1, 'h_c': -1, 'nadp_c': 1, 'nadph_c': -1, 'thf_c': 1}
+	r0512	Dihydrofolate:NAD+ oxidoreductase Folate biosynthesis EC:1.5.1.3	0.05920471281296026	{'dhf_c': -1, 'fol_c': 1, 'nad_c': -1, 'nadh_c': 1}
+	r0514	Dihydrofolate:NADP+ oxidoreductase One carbon pool by folate / Folate biosynthesis EC:1.5.1.3	0.05920471281296026	{'dhf_m': 1, 'fol_m': -1, 'nadp_m': 1, 'nadph_m': -1}
+	DESAT18_9	fatty acyl-CoA desaturase (n-C18:2CoA -> n-C18:3CoA)	0.6447717231222385	{'h2o_c': 2.0, 'h_c': -1, 'lnlccoa_c': -1, 'lnlncgcoa_c': 1, 'nad_c': 1, 'nadh_c': -1, 'o2_c': -1}
+	HMR_2368	Linoleoyl Coenzyme A, Ferrocytochrome B5:Oxygen Oxidoreductase (6, 7 Cis-Dehydrogenating)	0.35522827687776143	{'h2o_c': 2.0, 'h_c': -1, 'lnlccoa_c': -1, 'lnlncgcoa_c': 1, 'nadp_c': 1, 'nadph_c': -1, 'o2_c': -1}
+	ADK1	adenylate kinase	0.7944035346097202	{'adp_c': 2.0, 'amp_c': -1, 'atp_c': -1}
+	ADK3	adentylate kinase (GTP)	0.20559646539027981	{'adp_c': 1, 'amp_c': -1, 'gdp_c': 1, 'gtp_c': -1}
+	r0407	Sedoheptulose 1,7-bisphosphate:D-glyceraldehyde-3-phosphate-lyase	0.09759450171821304	{'HC00361_c': -1, 'dhap_c': 1, 'e4p_c': 1}
+	r0409	Phosphofructokinase (s7p:UTP)	0.09759450171821304	{'HC00361_c': 1, 'h_c': 1, 'sdhpt7p_c': -1, 'udp_c': 1, 'utp_c': -1}
+	r1169	EC:2.3.1.26	1.0	{'HC02025_r': 1, 'chsterol_r': -1, 'coa_r': 1, 'lnlncgcoa_r': -1}
+	r1181	EC:3.1.1.13	1.0	{'HC02025_r': -1, 'chsterol_r': 1, 'h2o_r': -1, 'h_r': 1, 'lnlnca_r': 1}
+	NOX	NADPH oxidase	-0.0032400589101620036	{'h_c': 1, 'nadp_c': 1, 'nadph_c': -1, 'o2_c': -2.0, 'o2s_c': 2.0}
+	OCOAT1m	3-oxoacid CoA-transferase	-0.0871870397643593	{'aacoa_m': 1, 'acac_m': -1, 'succ_m': 1, 'succoa_m': -1}
+	LINOFATPtc	uptake of linoleic acid by the enterocytes	1.0	{'amp_c': 1, 'atp_c': -1, 'coa_c': -1, 'lnlc_e': -1, 'lnlccoa_c': 1, 'ppi_c': 1}
+	PIt2m_2	phosphate mitochondrial transport via proton symport	0.1592538046146288	{'h_c': -2.0, 'h_m': 2.0, 'pi_c': -1, 'pi_m': 1}
+	EX_acac_e	Acetoacetate exchange	0.0871870397643593	{'acac_e': -1}
+	EX_co2_e	CO2 exchange	0.2927835051546392	{'co2_e': -1}
+	EX_glc_e	D-Glucose exchange	-0.19518900343642615	{'glc_D_e': -1}
+	EX_h_e	exchange reaction for proton	0.6362297496318123	{'h_e': -1}
+	EX_h2o_e	H2O exchange	1.3702503681885125	{'h2o_e': -1}
+	EX_hco3_e	Bicarbonate exchange	0.5296023564064801	{'hco3_e': -1}
+	EX_lnlc_e	linoleic acid (all cis C18:2) exchange	-1.0	{'lnlc_e': -1}
+	EX_o2_e	exchange reaction for oxugen	-1.3175257731958763	{'o2_e': -1}
+	audit_lnlnca_c		1.0	{'lnlnca_c': -1}
+r1169	MDHm	malate dehydrogenase, mitochondrial	-0.4333333333333331	{'h_m': 1, 'mal_L_m': -1, 'nad_m': -1, 'nadh_m': 1, 'oaa_m': 1}
+r1169	ENO	enolase	1.0	{'2pg_c': -1, 'h2o_c': 1, 'pep_c': 1}
+r1169	GAPD	glyceraldehyde-3-phosphate dehydrogenase	1.0	{'13dpg_c': 1, 'g3p_c': -1, 'h_c': 1, 'nad_c': -1, 'nadh_c': 1, 'pi_c': -1}
+r1169	PDHm	Pyruvate dehydrogenase	1.0	{'accoa_m': 1, 'co2_m': 1, 'coa_m': -1, 'nad_m': -1, 'nadh_m': 1, 'pyr_m': -1}
+r1169	PGI	glucose-6-phosphate isomerase	-0.5672222222222225	{'f6p_c': 1, 'g6p_c': -1}
+r1169	PGK	phosphoglycerate kinase	-1.0	{'13dpg_c': 1, '3pg_c': -1, 'adp_c': 1, 'atp_c': -1}
+r1169	PGM	phosphoglycerate mutase	-1.0	{'2pg_c': -1, '3pg_c': 1}
+r1169	r0165	Pyruvate kinase(2)	0.28655555555555556	{'h_c': -1, 'pep_c': -1, 'pyr_c': 1, 'udp_c': -1, 'utp_c': 1}
+r1169	r0280	Pyruvate kinase (dATP)	0.7134444444444444	{'dadp_c': -1, 'datp_c': 1, 'h_c': -1, 'pep_c': -1, 'pyr_c': 1}
+r1169	r0355	Glycolysis / Glyconeogenesis EC:2.7.1.1	0.7134444444444444	{'dadp_c': 1, 'datp_c': -1, 'g6p_c': 1, 'glc_D_c': -1, 'h_c': 1}
+r1169	TPI	triose-phosphate isomerase	0.28655555555555556	{'dhap_c': -1, 'g3p_c': 1}
+r1169	ATPS4m	ATP synthase (four protons for one ATP)	1.666666666666667	{'adp_m': -1, 'atp_m': 1, 'h2o_m': 1, 'h_im': -4.0, 'h_m': 3.0, 'pi_m': -1}
+r1169	CYOOm3	cytochrome c oxidase, mitochondrial Complex IV	0.5333333333333334	{'ficytC_m': 4.0, 'focytC_m': -4.0, 'h2o_m': 1.96, 'h_im': 4.0, 'h_m': -7.92, 'o2_m': -1, 'o2s_m': 0.02}
+r1169	CYOR_u10m	ubiquinol-10 cytochrome c reductase, Complex III	0.5666666666666669	{'ficytC_m': -2.0, 'focytC_m': 2.0, 'h_im': 4.0, 'h_m': -2.0, 'q10_m': 1, 'q10h2_m': -1}
+r1169	NADH2_u10m	NADH dehydrogenase, mitochondrial	0.5666666666666669	{'h_im': 4.0, 'h_m': -5.0, 'nad_m': 1, 'nadh_m': -1, 'q10_m': -1, 'q10h2_m': 1}
+r1169	PPAm	inorganic diphosphatase	0.3333333333333333	{'h2o_m': -1, 'h_m': 1, 'pi_m': 2.0, 'ppi_m': -1}
+r1169	G6PDH2r	Glucose 6-Phosphate Dehydrogenase	0.09355555555555566	{'6pgl_c': 3.0, 'g6p_c': -3.0, 'h_c': 3.0, 'nadp_c': -3.0, 'nadph_c': 3.0}
+r1169	G6PDH2rer	glucose 6-phosphate dehydrogenase, endoplasmic reticulum	1.0	{'6pgl_r': 1, 'g6p_r': -1, 'h_r': 1, 'nadp_r': -1, 'nadph_r': 1}
+r1169	GND	phosphogluconate dehydrogenase	0.28066666666666695	{'6pgc_c': -1, 'co2_c': 1, 'nadp_c': -1, 'nadph_c': 1, 'ru5p_D_c': 1}
+r1169	GNDer	phosphogluconate dehydrogenase, endoplasmic reticulum	1.0	{'6pgc_r': -1, 'co2_r': 1, 'nadp_r': -1, 'nadph_r': 1, 'ru5p_D_r': 1}
+r1169	PGL	6-phosphogluconolactonase	0.28066666666666695	{'6pgc_c': 1, '6pgl_c': -1, 'h2o_c': -1, 'h_c': 1}
+r1169	PGLer	6-phosphogluconolactonase, endoplasmic reticulum	1.0	{'6pgc_r': 1, '6pgl_r': -1, 'h2o_r': -1, 'h_r': 1}
+r1169	RPE	ribulose 5-phosphate 3-epimerase	0.853777777777778	{'ru5p_D_c': -1, 'xu5p_D_c': 1}
+r1169	RPI	ribose-5-phosphate isomerase	-0.42688888888888904	{'r5p_c': -1, 'ru5p_D_c': 1}
+r1169	TALA	transaldolase	0.14033333333333348	{'e4p_c': 1, 'f6p_c': 1, 'g3p_c': -1, 'sdhpt7p_c': -1}
+r1169	TKT1	transketolase	0.42688888888888904	{'g3p_c': 1, 'r5p_c': -1, 'sdhpt7p_c': 1, 'xu5p_D_c': -1}
+r1169	TKT2	transketolase	0.42688888888888893	{'e4p_c': -1, 'f6p_c': 1, 'g3p_c': 1, 'xu5p_D_c': -1}
+r1169	HCO3E	HCO3 equilibration reaction	2.433333333333333	{'co2_c': -1, 'h2o_c': -1, 'h_c': 1, 'hco3_c': 1}
+r1169	HCO3Em	HCO3 equilibration reaction, mitochondrial	0.5666666666666669	{'co2_m': -1, 'h2o_m': -1, 'h_m': 1, 'hco3_m': 1}
+r1169	HMGCOASim	Hydroxymethylglutaryl CoA synthase (ir)	0.3333333333333333	{'aacoa_m': -1, 'accoa_m': -1, 'coa_m': 1, 'h2o_m': -1, 'h_m': 1, 'hmgcoa_m': 1}
+r1169	HMGL	hydroxymethylglutaryl-CoA lyase	0.33333333333333326	{'acac_c': 1, 'accoa_c': 1, 'hmgcoa_c': -1}
+r1169	ACACT1r	acetyl-CoA C-acetyltransferase	-0.33333333333333337	{'aacoa_c': 1, 'accoa_c': -2.0, 'coa_c': 1}
+r1169	ACACT1rm	acetyl-CoA C-acetyltransferase, mitochondrial	0.3333333333333333	{'aacoa_m': 1, 'accoa_m': -2.0, 'coa_m': 1}
+r1169	ATPtm	ADP/ATP transporter, mitochondrial	1.666666666666667	{'adp_c': -1, 'adp_m': 1, 'atp_c': 1, 'atp_m': -1}
+r1169	CO2ter	CO2 endoplasmic reticular transport via diffusion	-5.0	{'co2_c': -1, 'co2_r': 1}
+r1169	CO2t	CO2 transporter via diffusion	-4.280666666666667	{'co2_c': 1, 'co2_e': -1}
+r1169	COAtm	CoA transporter	0.33333333333333337	{'coa_c': -1, 'coa_m': 1}
+r1169	CRNCARtp	carnitine-acetylcarnitine carrier, peroxisomal	2.0	{'acrn_c': 1, 'acrn_x': -1, 'crn_c': -1, 'crn_x': 1}
+r1169	DCSPTN1COAtx	fatty acid intracellular transport	1.0	{'dcsptn1coa_c': -1, 'dcsptn1coa_x': 1}
+r1169	G6Pter	glucose 6-phosphate endoplasmic reticular transport via diffusion	1.0	{'g6p_c': -1, 'g6p_r': 1}
+r1169	GALt1r	galactose transport (uniport)	0.516	{'gal_c': 1, 'gal_e': -1}
+r1169	GALt2_2	D-galactose transport via proton symport	-0.516	{'gal_c': 1, 'gal_e': -1, 'h_c': 2.0, 'h_e': -2.0}
+r1169	H2Oter	H2O endoplasmic reticulum transport	-1.0	{'h2o_c': -1, 'h2o_r': 1}
+r1169	GLCt1r	glucose transport (uniport), cytosolic	0.7134444444444444	{'glc_D_c': 1, 'glc_D_e': -1}
+r1169	H2Ot	H2O transport via diffusion	-3.764666666666667	{'h2o_c': 1, 'h2o_e': -1}
+r1169	H2Otm	H2O transport, mitochondrial	-1.478666666666667	{'h2o_c': -1, 'h2o_m': 1}
+r1169	HMGCOAtm	Hydroxymethylglutaryl-CoA reversible mitochondrial transport	-0.33333333333333326	{'hmgcoa_c': -1, 'hmgcoa_m': 1}
+r1169	LNLNCACOAtr	fatty acyl-CoA transport via diffusion	-1.0	{'lnlncacoa_c': 1, 'lnlncacoa_r': -1}
+r1169	LNLCt	Linoleic acid (n-C18:2) transport in via diffusion	1.0	{'lnlc_c': 1, 'lnlc_e': -1}
+r1169	MALtm	malate transport, mitochondrial	-0.4333333333333331	{'mal_L_c': -1, 'mal_L_m': 1, 'pi_c': 1, 'pi_m': -1}
+r1169	O2ter	O2 transport, endoplasmic reticulum	2.0	{'o2_c': -1, 'o2_r': 1}
+r1169	O2t	o2 transport (diffusion)	4.022666666666667	{'o2_c': 1, 'o2_e': -1}
+r1169	O2Stm	superoxide anion transport via diffusion (mitochondria)	-0.01066666666666667	{'o2s_c': -1, 'o2s_m': 1}
+r1169	O2tm	O2 transport (diffusion)	0.5333333333333334	{'o2_c': -1, 'o2_m': 1}
+r1169	NADHtpu	NADH transporter, peroxisome	-1.0	{'nadh_c': -1, 'nadh_x': 1}
+r1169	NADtx	transport of NAD into peroxisome	-1.0	{'nad_c': 1, 'nad_x': -1}
+r1169	O2tp	O2 transport, peroxisomal	0.5	{'o2_c': -1, 'o2_x': 1}
+r1169	STRDNCCOAtxc	fatty acid intracellular transport	-1.0	{'adp_c': 1, 'atp_c': -1, 'h2o_c': -1, 'h_c': 1, 'pi_c': 1, 'strdnccoa_c': -1, 'strdnccoa_x': 1}
+r1169	PIt2m	phosphate transporter, mitochondrial	0.5666666666666673	{'h_c': -1, 'h_m': 1, 'pi_c': -1, 'pi_m': 1}
+r1169	PPItm	diphopshate transporter, mitochondrial	0.3333333333333333	{'ppi_c': -1, 'ppi_m': 1}
+r1169	PYRt2m	pyruvate mitochondrial transport via proton symport	1.3906666666666672	{'h_c': -1, 'h_m': 1, 'pyr_c': -1, 'pyr_m': 1}
+r1169	PYRtm	pyruvate transport, mitochondrial	0.042666666666665964	{'pyr_c': -1, 'pyr_m': 1}
+r1169	PRISTANALtx	pristanal peroxisomal transport	1.0	{'pristanal_c': 1, 'pristanal_x': -1}
+r1169	PRISTtx	prist peroxisomal transport	-1.0	{'prist_c': 1, 'prist_x': -1}
+r1169	r0841	Free diffusion	-1.0	{'ru5p_D_c': -1, 'ru5p_D_r': 1}
+r1169	r1004	carnitine/acyl carnitine translocase, ER	-2.0	{'crn_c': -1, 'crn_r': 1, 'malcrn_c': 1, 'malcrn_r': -1}
+r1169	r1318	Transport reaction	-1.0	{'lnlccoa_c': -1, 'lnlccoa_r': 1}
+r1169	r0941	Free diffusion	-0.5666666666666669	{'hco3_c': -1, 'hco3_m': 1}
+r1169	r2511	Utilized transport	1.0	{'crn_c': 1, 'crn_r': -1, 'lnlc_c': -1, 'lnlc_r': 1}
+r1169	r2513	Utilized transport	1.0	{'crn_c': -1, 'crn_r': 1, 'lnlnca_c': 1, 'lnlnca_r': -1}
+r1169	r2537	Utilized transport	1.0	{'lnlncgcoa_c': -1, 'lnlncgcoa_r': 1}
+r1169	r2538	Utilized transport	-1.0	{'dlnlcgcoa_c': -1, 'dlnlcgcoa_r': 1}
+r1169	DHPR	6,7-dihydropteridine reductase	0.9999999999999996	{'dhbpt_c': -1, 'h_c': -1, 'nad_c': 1, 'nadh_c': -1, 'thbpt_c': 1}
+r1169	r0398	NADPH:6,7-dihydropteridine oxidoreductase Folate biosynthesis EC:1.5.1.34	-0.9999999999999996	{'dhbpt_c': -1, 'h_c': -1, 'nadp_c': 1, 'nadph_c': -1, 'thbpt_c': 1}
+r1169	ACCOAC	acetyl-CoA carboxylase	3.0	{'accoa_c': -1, 'adp_c': 1, 'atp_c': -1, 'h_c': 1, 'hco3_c': -1, 'malcoa_c': 1, 'pi_c': 1}
+r1169	ADRNCPT1	carnitine O-palmitoyltransferase	1.0	{'adrncoa_c': -1, 'coa_c': 1, 'crn_c': -1, 'dcsptn1crn_c': 1}
+r1169	ALDD21	aldehyde dehydrogenase (pristanal, NAD)	1.0	{'h2o_c': -1, 'h_c': 2.0, 'nad_c': -1, 'nadh_c': 1, 'prist_c': 1, 'pristanal_c': -1}
+r1169	CSNATp	carnitine O-acetyltransferase, reverse direction, peroxisomal	2.0	{'accoa_x': -1, 'acrn_x': 1, 'coa_x': 1, 'crn_x': -1}
+r1169	DCSPTN1CPT1	carnitine O-palmitoyltransferase	-1.0	{'coa_c': 1, 'crn_c': -1, 'dcsptn1coa_c': -1, 'dcsptn1crn_c': 1}
+r1169	DESAT18_9	fatty acyl-CoA desaturase (n-C18:2CoA -> n-C18:3CoA)	1.0	{'h2o_c': 2.0, 'h_c': -1, 'lnlccoa_c': -1, 'lnlncgcoa_c': 1, 'nad_c': 1, 'nadh_c': -1, 'o2_c': -1}
+r1169	DESAT20_1	fatty acyl-CoA desaturase (n-C20:3CoA -> n-C20:4CoA)	1.0	{'arachdcoa_c': 1, 'dlnlcgcoa_c': -1, 'h2o_c': 2.0, 'h_c': -1, 'nad_c': 1, 'nadh_c': -1, 'o2_c': -1}
+r1169	FAEL204	fatty-acyl-CoA elongation (n-C20:4CoA)	1.0	{'adrncoa_c': 1, 'arachdcoa_c': -1, 'co2_c': 1, 'coa_c': 1, 'h2o_c': 1, 'h_c': -3.0, 'malcoa_c': -1, 'nadp_c': 2.0, 'nadph_c': -2.0}
+r1169	FAOXC2051843x	Beta Oxidation of Long Chain Fatty Acid	1.0	{'accoa_x': 1, 'coa_x': -1, 'h2o_x': -1, 'h_x': 1, 'nad_x': -1, 'nadh_x': 1, 'strdnccoa_x': 1, 'tmndnccoa_x': -1}
+r1169	FAOXC2252053x	Beta Oxidation of Long Chain Fatty Acid	1.0	{'accoa_x': 1, 'coa_x': -1, 'dcsptn1coa_x': -1, 'h2o2_x': 1, 'h2o_x': -1, 'h_x': 1, 'nad_x': -1, 'nadh_x': 1, 'o2_x': -1, 'tmndnccoa_x': 1}
+r1169	GapFill-R07933	GapFill-R07933	-1.0	{'ficytC_m': 1, 'focytC_m': -1, 'h2o_c': 2.0, 'h_c': -2.0, 'lnlncacoa_c': -1, 'o2_c': -1, 'strdnccoa_c': 1}
+r1169	RE3076X	aldehyde dehydrogenase (pristanal, NAD)	-1.0	{'h2o_x': -1, 'h_x': 2.0, 'nad_x': -1, 'nadh_x': 1, 'prist_x': 1, 'pristanal_x': -1}
+r1169	RE3114R	Long-Chain-Fatty-Acid- Coenzyme A Ligase	-1.0	{'amp_r': 1, 'atp_r': -1, 'coa_r': -1, 'lnlnca_r': -1, 'lnlncacoa_r': 1, 'ppi_r': 1}
+r1169	r0431	Malonylcoa->Malonylcarnitine	2.0	{'coa_c': 1, 'crn_c': -1, 'h_c': -1, 'malcoa_c': -1, 'malcrn_c': 1}
+r1169	r1257	EC:6.2.1.3	1.0	{'amp_r': 1, 'atp_r': -1, 'coa_r': -1, 'lnlc_r': -1, 'lnlccoa_r': 1, 'ppi_r': 1}
+r1169	ADK1	adenylate kinase	0.3333333333333335	{'adp_c': 2.0, 'amp_c': -1, 'atp_c': -1}
+r1169	r0430	Malonoyl-CoA:L-carnitine O-malonoyltransferase	-2.0	{'coa_r': 1, 'crn_r': -1, 'h_r': -1, 'malcoa_r': -1, 'malcrn_r': 1}
+r1169	CATp	catalase A, peroxisomal	0.5	{'h2o2_x': -2.0, 'h2o_x': 2.0, 'o2_x': 1}
+r1169	r0407	Sedoheptulose 1,7-bisphosphate:D-glyceraldehyde-3-phosphate-lyase	0.28655555555555556	{'HC00361_c': -1, 'dhap_c': 1, 'e4p_c': 1}
+r1169	r0409	Phosphofructokinase (s7p:UTP)	0.28655555555555556	{'HC00361_c': 1, 'h_c': 1, 'sdhpt7p_c': -1, 'udp_c': 1, 'utp_c': -1}
+r1169	r1466	EC:2.3.1.86	1.0	{'co2_r': 4.0, 'coa_r': 2.0, 'dlnlcgcoa_r': 1, 'h2o_r': 2.0, 'h_r': -4.0, 'lnlncgcoa_r': -1, 'malcoa_r': -2.0, 'nadp_r': 2.0, 'nadph_r': -2.0, 'o2_r': -2.0}
+r1169	CSNATr	carnitine O-acetyltransferase	-2.0	{'accoa_c': -1, 'acrn_c': 1, 'coa_c': 1, 'crn_c': -1}
+r1169	NOX	NADPH oxidase	-0.005333333333333335	{'h_c': 1, 'nadp_c': 1, 'nadph_c': -1, 'o2_c': -2.0, 'o2s_c': 2.0}
+r1169	OAADC	oxaloacetate decarboxylase	-0.4333333333333331	{'co2_m': 1, 'h_m': -1, 'oaa_m': -1, 'pyr_m': 1}
+r1169	ME2	malic enzyme (NADP)	0.4333333333333331	{'co2_c': 1, 'mal_L_c': -1, 'nadp_c': -1, 'nadph_c': 1, 'pyr_c': 1}
+r1169	AACOAT	Acetoacetyl-CoA:acetate CoA-transferase	0.3333333333333333	{'aacoa_c': 1, 'acac_c': -1, 'amp_c': 1, 'atp_c': -1, 'coa_c': -1, 'ppi_c': 1}
+r1169	EX_co2_e	CO2 exchange	4.280666666666667	{'co2_e': -1}
+r1169	EX_glc_e	D-Glucose exchange	-0.7134444444444444	{'glc_D_e': -1}
+r1169	EX_h_e	exchange reaction for proton	1.032	{'h_e': -1}
+r1169	EX_h2o_e	H2O exchange	3.764666666666667	{'h2o_e': -1}
+r1169	EX_lnlc_e	linoleic acid (all cis C18:2) exchange	-1.0	{'lnlc_e': -1}
+r1169	EX_o2_e	exchange reaction for oxugen	-4.022666666666667	{'o2_e': -1}
+r1169	audit_lnlnca_c		1.0	{'lnlnca_c': -1}

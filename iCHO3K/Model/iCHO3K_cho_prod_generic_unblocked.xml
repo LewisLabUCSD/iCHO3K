@@ -657,7 +657,6 @@
       <species id="M_M00343_r" name="13z,16z,19z-docosatrienoyl coenzyme a" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H68N7O17P3S"/>
       <species id="M_M01460_r" name="cholesterol-ester-13,16,19-doco" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C49H82O2"/>
       <species id="M_CE4854_r" name="10z,13z,16z,19z-docosatetraenoyl coenzyme a" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H66N7O17P3S"/>
-      <species id="M_CE4855_r" name="all-cis-12,15,18,21-tetracosatetraenoyl-coa" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H70N7O17P3S"/>
       <species id="M_dlnlcgcoa_r" name="dihomo-gamma-linolenyl coenzyme a" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H64N7O17P3S"/>
       <species id="M_M01490_r" name="cholest-5-en-3beta-yl (8z,11z,14z-eicosatrienoate)" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C47H78O2"/>
       <species id="M_adrncoa_r" name="adrenyl coenzyme a" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H66N7O17P3S"/>
@@ -2151,8 +2150,6 @@
       <species id="M_M00342_c" name="13z,16z,19z-docosatrienoylcarnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H51NO4"/>
       <species id="M_M00261_c" name="10z,13z,16z,19z-docosatetraenoylcarnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H49NO4"/>
       <species id="M_M00261_r" name="10z,13z,16z,19z-docosatetraenoylcarnitine" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H49NO4"/>
-      <species id="M_M00316_c" name="12z,15z,18z,21z-tetracosatetraenoylcarnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C31H53NO4"/>
-      <species id="M_M00316_r" name="12z,15z,18z,21z-tetracosatetraenoylcarnitine" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C31H53NO4"/>
       <species id="M_lnlncgcrn_r" name="gamma-linolenoylcarnitine" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C25H43NO4"/>
       <species id="M_lnlncgcrn_c" name="gamma-linolenyl carnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C25H43NO4"/>
       <species id="M_lnlncgcoa_r" name="gamma-linolenoyl-coa" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C39H60N7O17P3S"/>
@@ -3232,23 +3229,18 @@
       <species id="M_c206_2Z_5Z_8Z_11Z_14Z_17Zcoa_x" name="(2Z,5Z,8Z,11Z,14Z,17Z)-eicosahexaenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H58N7O17P3S"/>
       <species id="M_3hoc205_5Z_8Z_11Z_14Z_17Zcoa_x" name="(S)-3-hyroxy-(5Z,8Z,11Z,14Z,17Z)-eicosapentaenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H60N7O18P3S"/>
       <species id="M_CE4835_m" name="2e,7z,10z,13z,16z-docosapentaenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O17P3S"/>
-      <species id="M_CE5157_m" name="3(s)-hydroxy-cis-15-tetracosaenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H76N7O18P3S"/>
       <species id="M_CE4835_x" name="2e,7z,10z,13z,16z-docosapentaenoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O17P3S"/>
       <species id="M_CE5157_x" name="3(s)-hydroxy-cis-15-tetracosaenoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H76N7O18P3S"/>
       <species id="M_CE4821_m" name="2-trans-7,10,13,16,19-all-cis-docosahexaenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
       <species id="M_CE4817_m" name="3(s)-hydroxy-docosa-7,10,13,16,19-all-cis-pentaenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O18P3S"/>
       <species id="M_CE4821_x" name="2-trans-7,10,13,16,19-all-cis-docosahexaenoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
       <species id="M_CE4817_x" name="3(s)-hydroxy-docosa-7,10,13,16,19-all-cis-pentaenoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O18P3S"/>
-      <species id="M_c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_m" name="(2E,4Z,7Z,10Z,13Z,16Z,19Z)-docosaheptaenoyl-coenzyme A" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H60N7O17P3S"/>
       <species id="M_CE4831_m" name="3(s)-hydroxy-docosa-7,10,13,16-all-cis-tetraenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H66N7O18P3S"/>
-      <species id="M_c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_x" name="(2E,4Z,7Z,10Z,13Z,16Z,19Z)-docosaheptaenoyl-coenzyme A" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H60N7O17P3S"/>
       <species id="M_CE4831_x" name="3(s)-hydroxy-docosa-7,10,13,16-all-cis-tetraenoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H66N7O18P3S"/>
       <species id="M_CE5158_x" name="trans,cis-2,15-tetracosadienoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H74N7O17P3S"/>
       <species id="M_3hodttcsecoa_x" name="(3R,15Z)-3-hydroxytetracosenoyl-CoA(4-)" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H76N7O18P3S"/>
       <species id="M_CE4830_m" name="2-trans-9,12,15,18-all-cis-tetracosapentaenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O17P3S"/>
-      <species id="M_CE4849_m" name="3(s)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H70N7O18P3S"/>
       <species id="M_CE4830_x" name="2-trans-9,12,15,18-all-cis-tetracosapentaenoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O17P3S"/>
-      <species id="M_CE4849_x" name="3(s)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H70N7O18P3S"/>
       <species id="M_c246_2Z_6Z_9Z_12Z_15Z_18Zcoa_m" name="(6Z,9Z,12Z,15Z)-tetracosahexaenoyl-CoA" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H66N7O17P3S"/>
       <species id="M_CE4832_m" name="(S)-3-hydroxy-(6Z,9Z,12Z,15Z,18Z)-tetracosapentaenoyl-CoA" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O18P3S"/>
       <species id="M_c246_2Z_6Z_9Z_12Z_15Z_18Zcoa_x" name="(6Z,9Z,12Z,15Z)-tetracosahexaenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H66N7O17P3S"/>
@@ -3315,7 +3307,6 @@
       <species id="M_3oc204_5Z_8Z_11Z_14Zcoa_x" name="3-oxo-(5Z,8Z,11Z,14Z)-eicosatetraenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H60N7O18P3S"/>
       <species id="M_3oc205_5Z_8Z_11Z_14Z_17Zcoa_m" name="3-oxo-(5Z,8Z,11Z,14Z,17Z)-eicosapentaenoyl-CoA" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H58N7O18P3S"/>
       <species id="M_3oc205_5Z_8Z_11Z_14Z_17Zcoa_x" name="3-oxo-(5Z,8Z,11Z,14Z,17Z)-eicosapentaenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H58N7O18P3S"/>
-      <species id="M_CE5156_m" name="3-oxo-cis-15-tetracosaenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H74N7O18P3S"/>
       <species id="M_CE4819_m" name="3-oxo-docosa-7,10,13,16,19-all-cis-pentaenoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O18P3S"/>
       <species id="M_CE4819_x" name="3-oxo-docosa-7,10,13,16,19-all-cis-pentaenoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O18P3S"/>
       <species id="M_CE4833_m" name="(7Z,10Z,13Z,16Z)-3-oxodocosatetraenoyl-CoA(4-)" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O18P3S"/>
@@ -3439,8 +3430,6 @@
       <species id="M_CE5150_x" name="trans,cis-2,11-eicosadienoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H66N7O17P3S"/>
       <species id="M_CE5114_x" name="(2E,8Z,11Z,14Z)-icosatetraenoyl-CoA(4-)" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H62N7O17P3S"/>
       <species id="M_eicostetcoa_m" name="eicosatetranoyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H62N7O17P3S"/>
-      <species id="M_c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_m" name="(2Z,4Z,7Z,10Z,13Z,16Z)-docosahexaenoyl-CoA" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C43H66N7O18P3S"/>
-      <species id="M_c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_x" name="(2Z,4Z,7Z,10Z,13Z,16Z)-docosahexaenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C43H66N7O18P3S"/>
       <species id="M_c226coa_m" name="cervonyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
       <species id="M_tetpent6coa_m" name="tetracosapentaenoyl coenzyme a, n-6" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O17P3S"/>
       <species id="M_Sdmhptcoa_m" name="2(s),6-dimethyl-heptanoyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C30H48N7O17P3S"/>
@@ -3508,8 +3497,6 @@
       <species id="M_CE2442_x" name="3z,7z,10z-hexadecatrienoyl coenzyme a" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C37H56N7O17P3S"/>
       <species id="M_3hexdtetcoa_m" name="(3Z,7Z,10Z,13Z)-hexadecatetraenoyl-CoA" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C37H54N7O17P3S"/>
       <species id="M_3hexdtetcoa_x" name="(3Z,7Z,10Z,13Z)-hexadecatetraenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C37H54N7O17P3S"/>
-      <species id="M_c225_3Z_7Z_10Z_13Z_16Zcoa_m" name="(3Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-CoA" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C43H64N7O18P3S"/>
-      <species id="M_c225_3Z_7Z_10Z_13Z_16Zcoa_x" name="(3Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C43H64N7O18P3S"/>
       <species id="M_hx2coa_x" name="trans-hex-2-enoyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C27H40N7O17P3S"/>
       <species id="M_tdcoa_c" name="tetradecanoyl-coa (n-c14:0coa)" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C35H58N7O17P3S"/>
       <species id="M_ttdceacoa_c" name="tetradecenoyl coenzyme a (n-c14:1)" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C35H56N7O17P3S"/>
@@ -3595,8 +3582,7 @@
       <species id="M_docohexcoa_m" name="2,4,7,10,13,16-docosahexenoyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
       <species id="M_3docopencoa_m" name="3,7,10,13,16-docosapentenoyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O17P3S"/>
       <species id="M_2docohexecoa_m" name="(2E,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl-coenzyme A" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
-      <species id="M_docohepcoa_m" name="2,4,7,10,13,16,19-docosaheptenoyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H60N7O17P3S"/>
-      <species id="M_docosahexcoa_m" name="3,7,10,13,16,19-docosahexenoyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
+      <species id="M_docosahexcoa_m" name="(3E,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl-coenzyme A" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
       <species id="M_c4dc_c" name="succinyl carnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C11H18NO6"/>
       <species id="M_c50coa_m" name="c5:0 fatty acyl-coa" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C26H40N7O17P3S"/>
       <species id="M_succoa_x" name="succinyl-coa" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-5" fbc:chemicalFormula="C25H35N7O19P3S"/>
@@ -3714,7 +3700,6 @@
       <species id="M_M00871_c" name="3-oxo-eicosadienoyl coenzyme a" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H64N7O18P3S"/>
       <species id="M_M00704_c" name="3(s)-hydroxy-3-oxo-eicosadienoyl coenzyme a" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H66N7O18P3S"/>
       <species id="M_M03017_c" name="trans,cis-2,8,11-eicosatrienoyl coenzyme a" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H64N7O17P3S"/>
-      <species id="M_CE4834_c" name="3-oxo-tetracosa-9,12,15,18-all-cis-tetraenoyl-coa" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O18P3S"/>
       <species id="M_M00860_c" name="3-oxodocasa-cis,cis-13,16-dienoyl coenzyme a" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H68N7O18P3S"/>
       <species id="M_M00085_c" name="(3s)-hydroxy-docasa-cis,cis-13,16-dienoyl coenzyme a" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H70N7O18P3S"/>
       <species id="M_M03008_c" name="trans,cis,cis-2,13,16-docasatrienoyl coenzyme a" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H68N7O17P3S"/>
@@ -3880,8 +3865,6 @@
       <species id="M_CE4830_r" name="2-trans-9,12,15,18-all-cis-tetracosapentaenoyl-coa" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O17P3S"/>
       <species id="M_CE4833_r" name="(7Z,10Z,13Z,16Z)-3-oxodocosatetraenoyl-CoA(4-)" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O18P3S"/>
       <species id="M_CE4831_r" name="3(s)-hydroxy-docosa-7,10,13,16-all-cis-tetraenoyl-coa" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H66N7O18P3S"/>
-      <species id="M_CE4849_c" name="3(s)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H70N7O18P3S"/>
-      <species id="M_CE4849_r" name="3(s)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H70N7O18P3S"/>
       <species id="M_CE4838_x" name="trans-2-all-cis-6,9,12,15,18-tetracosahexaenoyl coenzyme a" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H66N7O17P3S"/>
       <species id="M_CE4841_c" name="3-oxoeicosa-cis,cis-11,14-dienoyl-coa" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H64N7O18P3S"/>
       <species id="M_CE4841_r" name="3-oxoeicosa-cis,cis-11,14-dienoyl coenzyme a" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H64N7O18P3S"/>
@@ -3900,10 +3883,6 @@
       <species id="M_CE4850_r" name="3-oxo-docosa-10,13,16,19-all-cis-tetraenoyl coenzyme a" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O18P3S"/>
       <species id="M_CE4848_c" name="3(s)-hydroxy-docosa-10,13,16,19-all-cis-tetraenoyl-coa" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H66N7O18P3S"/>
       <species id="M_CE4848_r" name="3(s)-hydroxy-docosa-10,13,16,19-all-cis-tetraenoyl coenzyme a" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H66N7O18P3S"/>
-      <species id="M_CE4853_c" name="trans,cis,cis,cis,cis-2,12,15,18,21-tetracosapentaenoyl-coa" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O17P3S"/>
-      <species id="M_CE4853_r" name="trans,cis,cis,cis,cis-2,12,15,18,21-tetracosapentaenoyl-coa" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O17P3S"/>
-      <species id="M_CE4851_c" name="3-oxo-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O18P3S"/>
-      <species id="M_CE4851_r" name="3-oxo-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H68N7O18P3S"/>
       <species id="M_CE4801_m" name="3(s)-hydroxy-4(r),8-dimethyl-nonanoyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C32H52N7O18P3S"/>
       <species id="M_CE4800_m" name="3(s)-hydroxy-2(s),6-dimethyl-heptanoyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C30H48N7O18P3S"/>
       <species id="M_CE4796_m" name="3-oxo-(2s)-methylisocapryloyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C30H46N7O18P3S"/>
@@ -4717,6 +4696,15 @@
       <species id="M_hpdece_e" name="trans-delta-2-heptadecanoic acid" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C15H27O2"/>
       <species id="M_eic21114tr_e" name="trans,cis,cis-2,11,14-eicosatrienoic acid" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C20H33O2"/>
       <species id="M_dopa4sf_e" name="dopamine 4-o-sulphate" compartment="e" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C8H11NO5S"/>
+      <species id="M_3htet244n6coa_r" name="(9Z,12Z,15Z,18Z)-3-hydroxytetracosa-9,12,15,18-tetraenoyl-CoA" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H70N7O18P3S"/>
+      <species id="M_3htet244n6coa_x" name="(9Z,12Z,15Z,18Z)-3-hydroxytetracosa-9,12,15,18-tetraenoyl-CoA" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H70N7O18P3S"/>
+      <species id="M_3shtet244n6coa_m" name="(3S,9Z,12Z,15Z,18Z)-3-hydroxytetracosa-9,12,15,18-tetraenoyl-CoA" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C45H70N7O18P3S"/>
+      <species id="M_c225_3E_7Z_10Z_13Z_16Zcoa_m" name="(3E,7Z,10Z,13Z,16Z)-docosapentaenoyl-coenzyme A" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O17P3S"/>
+      <species id="M_c225_3E_7Z_10Z_13Z_16Zcoa_x" name="(3E,7Z,10Z,13Z,16Z)-docosapentaenoyl-coenzyme A" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H64N7O17P3S"/>
+      <species id="M_c226_2E_4Z_7Z_10Z_13Z_16Zcoa_m" name="(2E,4Z,7Z,10Z,13Z,16Z)-docosahexaenoyl-coenzyme A" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
+      <species id="M_c226_2E_4Z_7Z_10Z_13Z_16Zcoa_x" name="(2E,4Z,7Z,10Z,13Z,16Z)-docosahexaenoyl-coenzyme A" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H62N7O17P3S"/>
+      <species id="M_c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_m" name="(2E,4Z,7Z,10Z,13Z,16Z,19Z)-docosaheptaenoyl-coenzyme A" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H60N7O17P3S"/>
+      <species id="M_c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_x" name="(2E,4Z,7Z,10Z,13Z,16Z,19Z)-docosaheptaenoyl-coenzyme A" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C43H60N7O17P3S"/>
     </listOfSpecies>
     <listOfParameters>
       <parameter sboTerm="SBO:0000626" id="cobra_default_lb" value="-1000" constant="true"/>
@@ -63227,60 +63215,6 @@
         </listOfReactants>
         <listOfProducts>
           <speciesReference species="M_M00261_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_r" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100762198"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_HMR_2878" id="R_HMR_2878" name="HMR_2878" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_HMR_2878">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_M00316_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_crn_r" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_M00316_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_crn_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100755796"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_HMR_2879" id="R_HMR_2879" name="Carnitine O-Acetyltransferase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_HMR_2879">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4855_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_crn_r" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_M00316_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_r" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -123448,7 +123382,7 @@
           <speciesReference species="M_CE4835_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_CE5157_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_CE4831_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:geneProductRef fbc:geneProduct="G_100757947"/>
@@ -123474,7 +123408,7 @@
           <speciesReference species="M_CE4835_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_CE5157_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_CE4831_x" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:or>
@@ -123538,61 +123472,6 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_3HAD226n3m" id="R_3HAD226n3m" name="3-hydroxyacyl-CoA dehydratase (n-3,C22:6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_3HAD226n3m">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/82754.580"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/745.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h2o_m" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4831_m" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100757947"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_3HAD226n3p" id="R_3HAD226n3p" name="3-hydroxyacyl-CoA dehydratase (n-3,C22:6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_3HAD226n3p">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/66707.560"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/745.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_x" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h2o_x" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4831_x" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_103161104"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100754698"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
       <reaction metaid="meta_R_3HAD241n9p" id="R_3HAD241n9p" name="3-hydroxyacyl-CoA dehydratase (n-9,C24:1)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
@@ -123642,7 +123521,7 @@
           <speciesReference species="M_CE4830_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_CE4849_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_3shtet244n6coa_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:geneProductRef fbc:geneProduct="G_100757947"/>
@@ -123668,7 +123547,7 @@
           <speciesReference species="M_CE4830_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_CE4849_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_3htet244n6coa_x" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:or>
@@ -125032,11 +124911,11 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_CE5157_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_CE4831_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nad_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_CE5156_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_CE4833_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nadh_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
@@ -125103,38 +124982,10 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_3HDH226n3m" id="R_3HDH226n3m" name="3-hydroxyacyl-CoA dehydrogenase (n-3,C22:6)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_3HDH224n6p" id="R_3HDH224n6p" name="3-hydroxyacyl-CoA dehydrogenase (n-6,C22:4)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_3HDH226n3m">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/82754.580"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/1420.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4831_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nad_m" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4833_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadh_m" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100757947"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_3HDH226n3p" id="R_3HDH226n3p" name="3-hydroxyacyl-CoA dehydrogenase (n-3,C22:6)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_3HDH226n3p">
+            <rdf:Description rdf:about="#meta_R_3HDH224n6p">
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
@@ -125209,7 +125060,7 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_CE4849_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_3shtet244n6coa_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nad_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
@@ -125237,7 +125088,7 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_CE4849_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_3htet244n6coa_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nad_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
@@ -127203,7 +127054,7 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_CE5156_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_CE4833_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
@@ -127233,7 +127084,7 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_CE5156_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_CE4833_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
@@ -127294,66 +127145,6 @@
         </annotation>
         <listOfReactants>
           <speciesReference species="M_CE4819_x" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_x" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_accoa_x" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_tmndnccoa_x" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100754813"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100753943"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_ACACT226n3m" id="R_ACACT226n3m" name="acetyl-CoA C-acyltransferase (n-3,C22:6)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_ACACT226n3m">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/41939.890"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/14.8"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4833_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_m" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_accoa_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_tmndnccoa_m" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100765829"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100758239"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_ACACT226n3p" id="R_ACACT226n3p" name="acetyl-CoA C-acyltransferase (n-3,C22:6)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_ACACT226n3p">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/44113.870"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/14.8"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4833_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
@@ -129282,7 +129073,7 @@
           <fbc:geneProductRef fbc:geneProduct="G_100767527"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_ACOAD2251n3p" id="R_ACOAD2251n3p" name="acyl-CoA dehydrogenase (n-3,C22:5)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_ACOAD2251n3p" id="R_ACOAD2251n3p" name="acyl-CoA oxidase (n-3,C22:5)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_ACOAD2251n3p">
@@ -129290,7 +129081,7 @@
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/confidence_score/4.0"/>
                   <rdf:li rdf:resource="https://identifiers.org/molwt/74797.450"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/19.0"/>
+                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
                   <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
                 </rdf:Bag>
               </bqbiol:is>
@@ -129299,20 +129090,20 @@
         </annotation>
         <listOfReactants>
           <speciesReference species="M_clpndcoa_x" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_fad_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_o2_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_fadh2_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_CE4821_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_h2o2_x" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:geneProductRef fbc:geneProduct="G_100689199"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_ACOAD225n3m" id="R_ACOAD225n3m" name="acyl-CoA dehydrogenase (n-3,C22:5)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_ACOAD225n6m" id="R_ACOAD225n6m" name="acyl-CoA dehydrogenase (n-6,C22:5)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_ACOAD225n3m">
+            <rdf:Description rdf:about="#meta_R_ACOAD225n6m">
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/confidence_score/4.0"/>
@@ -129329,17 +129120,17 @@
           <speciesReference species="M_fad_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c226_2E_4Z_7Z_10Z_13Z_16Zcoa_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_fadh2_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:geneProductRef fbc:geneProduct="G_100767527"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_ACOAD225n3p" id="R_ACOAD225n3p" name="acyl-CoA oxidase (n-3,C22:5)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_ACOAD225n6p" id="R_ACOAD225n6p" name="acyl-CoA oxidase (n-6,C22:5)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_ACOAD225n3p">
+            <rdf:Description rdf:about="#meta_R_ACOAD225n6p">
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/confidence_score/4.0"/>
@@ -129356,7 +129147,7 @@
           <speciesReference species="M_o2_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c226_2E_4Z_7Z_10Z_13Z_16Zcoa_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h2o2_x" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -129383,7 +129174,7 @@
           <speciesReference species="M_fad_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_fadh2_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -129410,7 +129201,7 @@
           <speciesReference species="M_o2_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h2o2_x" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -132773,10 +132564,10 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_DDCI225n3m" id="R_DDCI225n3m" name="Dodecenoyl-CoA isomerase (n-3,C22:5)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_DDCI225n6m" id="R_DDCI225n6m" name="Δ3,Δ2-enoyl-CoA isomerase (22:5 n-6 intermediate)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_DDCI225n3m">
+            <rdf:Description rdf:about="#meta_R_DDCI225n6m">
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/confidence_score/4.0"/>
@@ -132792,7 +132583,7 @@
           <speciesReference species="M_CE4835_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_c225_3Z_7Z_10Z_13Z_16Zcoa_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c225_3E_7Z_10Z_13Z_16Zcoa_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:or>
@@ -132801,10 +132592,10 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_DDCI225n3p" id="R_DDCI225n3p" name="Dodecenoyl-CoA isomerase (n-3,C22:5)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_DDCI225n6p" id="R_DDCI225n6p" name="Δ3,Δ2-enoyl-CoA isomerase (22:5 n-6 intermediate)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_DDCI225n3p">
+            <rdf:Description rdf:about="#meta_R_DDCI225n6p">
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/confidence_score/4.0"/>
@@ -132820,7 +132611,7 @@
           <speciesReference species="M_CE4835_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_c225_3Z_7Z_10Z_13Z_16Zcoa_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c225_3E_7Z_10Z_13Z_16Zcoa_x" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:or>
@@ -132944,10 +132735,10 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_DECR226n3m" id="R_DECR226n3m" name="2,4 Dienoyl-CoA reductase (n-3,C22:5)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_DECR226n6m" id="R_DECR226n6m" name="2,4-dienoyl-CoA reductase (22:6 n-6 intermediate)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_DECR226n3m">
+            <rdf:Description rdf:about="#meta_R_DECR226n6m">
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/confidence_score/4.0"/>
@@ -132960,22 +132751,22 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c226_2E_4Z_7Z_10Z_13Z_16Zcoa_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nadph_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_c225_3Z_7Z_10Z_13Z_16Zcoa_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c225_3E_7Z_10Z_13Z_16Zcoa_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nadp_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:geneProductRef fbc:geneProduct="G_100753128"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_DECR226n3p" id="R_DECR226n3p" name="2,4 Dienoyl-CoA reductase (n-3,C22:5)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_DECR226n6p" id="R_DECR226n6p" name="2,4-dienoyl-CoA reductase (22:6 n-6 intermediate)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_DECR226n3p">
+            <rdf:Description rdf:about="#meta_R_DECR226n6p">
               <bqbiol:is>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/confidence_score/4.0"/>
@@ -132988,12 +132779,12 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c226_2E_4Z_7Z_10Z_13Z_16Zcoa_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nadph_x" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_c225_3Z_7Z_10Z_13Z_16Zcoa_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c225_3E_7Z_10Z_13Z_16Zcoa_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nadp_x" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -137000,7 +136791,7 @@
           <speciesReference species="M_malcoa_r" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_CE5156_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_CE4833_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_co2_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_r" stoichiometry="1" constant="true"/>
         </listOfProducts>
@@ -141475,7 +141266,7 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_FAOXC2252053m" id="R_FAOXC2252053m" name="Beta Oxidation of Long Chain Fatty Acid" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_FAOXC2252053m" id="R_FAOXC2252053m" name="Mitochondrial beta-oxidation of docosapentaenoyl-CoA (22:5 n-3) to EPA-CoA" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_FAOXC2252053m">
@@ -141491,27 +141282,31 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
+          <speciesReference species="M_clpndcoa_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_dcsptn1coa_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_fad_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h2o_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nad_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_o2_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
           <speciesReference species="M_accoa_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h2o2_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_fadh2_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nadh_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_tmndnccoa_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100774097"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100763159"/>
-          </fbc:or>
+          <fbc:and>
+            <fbc:geneProductRef fbc:geneProduct="G_100767527"/>
+            <fbc:geneProductRef fbc:geneProduct="G_100757947"/>
+            <fbc:or>
+              <fbc:geneProductRef fbc:geneProduct="G_100765829"/>
+              <fbc:geneProductRef fbc:geneProduct="G_100758239"/>
+            </fbc:or>
+          </fbc:and>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_FAOXC2252053x" id="R_FAOXC2252053x" name="Beta Oxidation of Long Chain Fatty Acid" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_FAOXC2252053x" id="R_FAOXC2252053x" name="Peroxisomal beta-oxidation of docosapentaenoyl-CoA (22:5 n-3) to EPA-CoA" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_FAOXC2252053x">
@@ -141527,8 +141322,8 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
+          <speciesReference species="M_clpndcoa_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_x" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_dcsptn1coa_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h2o_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nad_x" stoichiometry="1" constant="true"/>
           <speciesReference species="M_o2_x" stoichiometry="1" constant="true"/>
@@ -141552,7 +141347,6 @@
               <fbc:geneProductRef fbc:geneProduct="G_100753943"/>
               <fbc:geneProductRef fbc:geneProduct="G_100754813"/>
             </fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100759323"/>
           </fbc:and>
         </fbc:geneProductAssociation>
       </reaction>
@@ -141710,6 +141504,8 @@
         <fbc:geneProductAssociation>
           <fbc:and>
             <fbc:geneProductRef fbc:geneProduct="G_100689199"/>
+            <fbc:geneProductRef fbc:geneProduct="G_100759323"/>
+            <fbc:geneProductRef fbc:geneProduct="G_100763456"/>
             <fbc:or>
               <fbc:geneProductRef fbc:geneProduct="G_103161104"/>
               <fbc:geneProductRef fbc:geneProduct="G_100754698"/>
@@ -141785,33 +141581,6 @@
           <fbc:geneProductRef fbc:geneProduct="G_100753128"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_FAOXC226C227m" id="R_FAOXC226C227m" name="Fatty Acid Beta Oxidation (C22:6-&gt;C22:7), Mitochondrial" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_FAOXC226C227m">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_c226coa_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_fad_m" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_docohepcoa_m" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_fadh2_m" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100767527"/>
-        </fbc:geneProductAssociation>
-      </reaction>
       <reaction metaid="meta_R_FAOXC226m" id="R_FAOXC226m" name="Isomerization (C22:6), Mitochondrial" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
@@ -141853,7 +141622,7 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_docohepcoa_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nadph_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
@@ -143659,7 +143428,7 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_CE5157_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_CE4831_r" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
           <speciesReference species="M_h2o_r" stoichiometry="1" constant="true"/>
@@ -149603,43 +149372,6 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_HMR_2395" id="R_HMR_2395" name="Very-Long-Chain 3-Oxoacyl Coenzyme A Synthase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_HMR_2395">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_adrncoa_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_malcoa_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4834_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_co2_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100753555"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100767465"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100774858"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100774317"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100754940"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100763438"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100764278"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
       <reaction metaid="meta_R_HMR_2433" id="R_HMR_2433" name="Very-Long-Chain 3-Oxoacyl Coenzyme A Synthase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
@@ -150958,37 +150690,6 @@
         </listOfReactants>
         <listOfProducts>
           <speciesReference species="M_M00263_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100762166"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100767138"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100770034"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_HMR_2877" id="R_HMR_2877" name="Carnitine O-Palmitoyltransferase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_HMR_2877">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4855_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_crn_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_M00316_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_c" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -155203,35 +154904,6 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_HMR_3321" id="R_HMR_3321" name="Acyl Coenzyme A Oxidase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_HMR_3321">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_dece4coa_x" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_dec24dicoa_x" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_x" stoichiometry="2" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100767060"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100689199"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
       <reaction metaid="meta_R_HMR_3326" id="R_HMR_3326" name="Acyl Coenzyme A Oxidase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
@@ -155402,7 +155074,7 @@
           <fbc:geneProductRef fbc:geneProduct="G_100754698"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_HMR_3332" id="R_HMR_3332" name="3-hydroxyacyl-CoA dehydrogenase (n-6,C22:4)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_HMR_3332" id="R_HMR_3332" name="3-hydroxyacyl-CoA dehydrogenase (n-9,C24:1)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_HMR_3332">
@@ -160340,36 +160012,6 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_RE1519X" id="R_RE1519X" name="RE1519X" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE1519X">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_dece4coa_x" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_fad_x" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_dec24dicoa_x" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_fadh2_x" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100689199"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100767060"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
       <reaction metaid="meta_R_RE1520M" id="R_RE1520M" name="3-hydroxyacyl-CoA dehydratase (n-6,C12:2)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
@@ -162734,32 +162376,7 @@
           <fbc:geneProductRef fbc:geneProduct="G_100754698"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_RE3154C" id="R_RE3154C" name="RE3154" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3154C">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4834_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadph_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4849_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadp_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-      </reaction>
-      <reaction metaid="meta_R_RE3154R" id="R_RE3154R" name="Hydroxysteroid 17-Beta Dehydrogenase 2 (n-C24:4CoA)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_RE3154R" id="R_RE3154R" name="3-oxoacyl-CoA reductase (C24:4 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_RE3154R">
@@ -162780,11 +162397,11 @@
           <speciesReference species="M_nadph_r" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_CE4849_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_3htet244n6coa_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_nadp_r" stoichiometry="1" constant="true"/>
         </listOfProducts>
       </reaction>
-      <reaction metaid="meta_R_RE3155R" id="R_RE3155R" name="Hydroxy-Acyl-CoA Dehydrogenase (n-C24:4CoA)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_RE3155R" id="R_RE3155R" name="3-hydroxyacyl-CoA dehydratase (C24:4 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_RE3155R">
@@ -162800,7 +162417,7 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_CE4849_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_3htet244n6coa_r" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
           <speciesReference species="M_h2o_r" stoichiometry="1" constant="true"/>
@@ -163636,232 +163253,6 @@
         </listOfReactants>
         <listOfProducts>
           <speciesReference species="M_CE4852_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h2o_r" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100754698"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_RE3173C" id="R_RE3173C" name="RE3173" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3173C">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4853_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadph_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4855_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadp_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-      </reaction>
-      <reaction metaid="meta_R_RE3173R" id="R_RE3173R" name="RE3173" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3173R">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4853_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadph_r" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4855_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadp_r" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100761652"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_RE3174C" id="R_RE3174C" name="RE3174" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3174C">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4854_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_malcoa_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4851_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_co2_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100774858"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100763438"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100753555"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100764278"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_RE3174R" id="R_RE3174R" name="RE3174R" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3174R">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4854_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_malcoa_r" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4851_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_co2_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_coa_r" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:or>
-            <fbc:geneProductRef fbc:geneProduct="G_100767465"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100764278"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100774317"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100774858"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100753555"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100763438"/>
-            <fbc:geneProductRef fbc:geneProduct="G_100754940"/>
-          </fbc:or>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_RE3175C" id="R_RE3175C" name="RE3175" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3175C">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4851_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadph_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4849_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadp_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-      </reaction>
-      <reaction metaid="meta_R_RE3175R" id="R_RE3175R" name="RE3175R" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3175R">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4851_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadph_r" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4849_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_nadp_r" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100761652"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_RE3176C" id="R_RE3176C" name="RE3176" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3176C">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4849_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4853_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h2o_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-      </reaction>
-      <reaction metaid="meta_R_RE3176R" id="R_RE3176R" name="RE3176" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_RE3176R">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_CE4849_r" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_CE4853_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h2o_r" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -166857,7 +166248,7 @@
         <listOfProducts>
           <speciesReference species="M_ppi_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_amp_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_lnlncgcoa_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_lnlncacoa_r" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:or>
@@ -195508,7 +194899,7 @@
         </annotation>
         <listOfReactants>
           <speciesReference species="M_chsterol_r" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_lnlncgcoa_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_lnlncacoa_r" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
           <speciesReference species="M_coa_r" stoichiometry="1" constant="true"/>
@@ -228739,6 +228130,37 @@
         <listOfProducts>
           <speciesReference species="M_4h2oglt_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
+      </reaction>
+      <reaction metaid="meta_R_DECR_ECI226n3p" id="R_DECR_ECI226n3p" name="2,4-Dienoyl-CoA reduction and Δ3,Δ2-enoyl-CoA isomerization (DHA intermediate, peroxisomal)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
+            <rdf:Description rdf:about="#meta_R_DECR_ECI226n3p">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/2.0"/>
+                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
+                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
+                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="M_c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_h_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_nadph_x" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_CE4821_x" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_nadp_x" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:and>
+            <fbc:geneProductRef fbc:geneProduct="G_100759323"/>
+            <fbc:geneProductRef fbc:geneProduct="G_100763456"/>
+          </fbc:and>
+        </fbc:geneProductAssociation>
       </reaction>
       <reaction metaid="meta_R_SK_23camp_l" id="R_SK_23camp_l" name="2&apos;,3&apos;-Cyclic AMP Sink" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>

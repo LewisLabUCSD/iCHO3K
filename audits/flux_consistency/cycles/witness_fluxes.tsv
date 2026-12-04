@@ -1,0 +1,262 @@
+case	medium	reaction	name	signed_flux	reference_equation
+cycle_PGI	closed	HMR_7748	Alpha-D-Glucose 6-Phosphate Ketol-Isomerase	1	bg6p_c -> g6p_c
+cycle_PGI	closed	HMR_7749	Beta-D-Glucose 6-Phosphate Ketol-Isomerase	-1	bg6p_c -> f6p_c
+cycle_PGI	closed	PGI	glucose-6-phosphate isomerase	1	g6p_c -> f6p_c
+cycle_LDH_L	closed	LDH_L	L-lactate dehydrogenase	1	lac_L_c + nad_c -> h_c + nadh_c + pyr_c
+cycle_LDH_L	closed	r0173	(S)-Lactate:NAD+ oxidoreductase Glycolysis / Gluconeogenesis / Pyruvate metabolism EC:1.1.1.27	-1	lac_L_x + nad_x -> h_x + nadh_x + pyr_x
+cycle_LDH_L	closed	LACLt	Lactate transport	1	lac_L_x -> lac_L_c
+cycle_LDH_L	closed	NADHtpu	NADH transporter, peroxisome	1	nadh_c -> nadh_x
+cycle_LDH_L	closed	NADtx	transport of NAD into peroxisome	1	nad_x -> nad_c
+cycle_LDH_L	closed	PYRt2p	pyruvate peroxisomal transport via proton symport	1	h_c + pyr_c -> h_x + pyr_x
+cycle_ICDHyrm	closed	ICDHyp	Isocitrate dehydrogenase (NADP+)	1	icit_x + nadp_x -> akg_x + co2_x + nadph_x
+cycle_ICDHyrm	closed	ICDHyrm	Isocitrate dehydrogenase (NADP+)	-1	icit_m + nadp_m -> akg_m + co2_m + nadph_m
+cycle_ICDHyrm	closed	HMGCOARx	Hydroxymethylglutaryl CoA reductase (ir)	0.5	2.0 h_x + hmgcoa_x + 2.0 nadph_x -> coa_x + mev_R_x + 2.0 nadp_x
+cycle_ICDHyrm	closed	HMGCOARc	Hydroxymethylglutaryl CoA reductase (ir) in cytosol	-0.5	2.0 h_c + hmgcoa_c + 2.0 nadph_c -> coa_c + mev_R_c + 2.0 nadp_c
+cycle_ICDHyrm	closed	CO2tm	CO2 transport (diffusion), mitochondrial	1	co2_c -> co2_m
+cycle_ICDHyrm	closed	DHFtm	dihydrofolate reversible mitochondrial transport	-1	dhf_c -> dhf_m
+cycle_ICDHyrm	closed	CO2tp	CO2 peroxisomal transport	-1	co2_c -> co2_x
+cycle_ICDHyrm	closed	COAtp	coenzyme A transport, peroxisomal	-0.5	coa_c -> coa_x
+cycle_ICDHyrm	closed	HMGCOAtx	Hydroxymethylglutaryl-CoA reversible peroxisomal transport	0.5	hmgcoa_c -> hmgcoa_x
+cycle_ICDHyrm	closed	L_LACtcm	L-lactate transport via diffusion (cytosol to mitochondria)	1	lac_L_c -> lac_L_m
+cycle_ICDHyrm	closed	L_LACtm	L-lactate transport, mitochondrial	-1	h_c + lac_L_c -> h_m + lac_L_m
+cycle_ICDHyrm	closed	Htx	H transporter, peroxisome	1	h_c -> h_x
+cycle_ICDHyrm	closed	THFtm	5,6,7,8-Tetrahydrofolate transport, diffusion, mitochondrial	1	thf_c -> thf_m
+cycle_ICDHyrm	closed	r0954	MCT 1 Transport reaction	-0.5	mev_R_c -> mev_R_x
+cycle_ICDHyrm	closed	r1147	Oxoglutarate/isocitrate carrier, mitochondrial	1	akg_c + icit_m -> akg_m + icit_c
+cycle_ICDHyrm	closed	r1148	Active transport	-1	akg_c + icit_x -> akg_x + icit_c
+cycle_ICDHyrm	closed	r0226	dihydrofolate reductase, mitochondrial	-1	dhf_m + h_m + nadph_m -> nadp_m + thf_m
+cycle_ICDHyrm	closed	DHFR	dihydrofolate reductase	1	dhf_c + h_c + nadph_c -> nadp_c + thf_c
+cycle_r2433	closed	ACRNtm	O-acetylcarnintine transport into mitochondria via diffusion	1	acrn_c -> acrn_m
+cycle_r2433	closed	CRNtim	L-carnitine transport out of mitochondria via diffusion	1	crn_m -> crn_c
+cycle_r2433	closed	r2433	Mitochondrial Carrier (Mc) Tcdb:2.A.29.8.3	-1	acrn_c + crn_m -> acrn_m + crn_c
+cycle_PYRt2m	closed	ACACt2m	Acetoacetate mitochondrial transport via H+ symport	-1	acac_c + h_c -> acac_m + h_m
+cycle_PYRt2m	closed	PYRt2m	pyruvate mitochondrial transport via proton symport	1	h_c + pyr_c -> h_m + pyr_m
+cycle_PYRt2m	closed	r1464	Active transport	1	acac_c + pyr_m -> acac_m + pyr_c
+drain_h_c	closed	ADRNCOAtx	fatty acid intracellular transport	0.5	adrncoa_c -> adrncoa_x
+drain_h_c	closed	DCSPTN1COAtx	fatty acid intracellular transport	-0.5	dcsptn1coa_c -> dcsptn1coa_x
+drain_h_c	closed	Htx	H transporter, peroxisome	-1	h_c -> h_x
+drain_h_c	closed	ACACT245n6p	acetyl-CoA C-acyltransferase (n-6,C24:5)	0.5	CE4820_x + coa_x -> accoa_x + dcsptn1coa_x
+drain_h_c	closed	ADRNCPT1	carnitine O-palmitoyltransferase	-0.5	adrncoa_c + crn_c -> coa_c + dcsptn1crn_c
+drain_h_c	closed	DCSPTN1CPT1	carnitine O-palmitoyltransferase	0.5	crn_c + dcsptn1coa_c -> coa_c + dcsptn1crn_c
+drain_h_c	closed	RE3158X	Acetyl Coenzyme A C-Acyltransferase	-0.5	CE4820_x + coa_x + 2.0 h_x -> accoa_x + adrncoa_x
+drain_h_m	closed	ADRNCOAtx	fatty acid intracellular transport	0.5	adrncoa_c -> adrncoa_x
+drain_h_m	closed	DCSPTN1COAtx	fatty acid intracellular transport	-0.5	dcsptn1coa_c -> dcsptn1coa_x
+drain_h_m	closed	Htx	H transporter, peroxisome	-1	h_c -> h_x
+drain_h_m	closed	ORNt3m	ornithine mitochondrial transport via proton antiport	0.2	h_c + orn_m -> h_m + orn_c
+drain_h_m	closed	r1427	Histidine mitochondrial Carrier (MC) TCDB:2.A.29.19.1	0.2	h_c + his_L_c -> h_m + his_L_m
+drain_h_m	closed	r2395	Mitochondrial Carrier (MC) TCDB:2.A.29.19.1	0.2	arg_L_c + h_c + lys_L_m -> arg_L_m + h_m + lys_L_c
+drain_h_m	closed	r2400	Mitochondrial Carrier (MC) TCDB:2.A.29.19.1	0.2	arg_L_m + h_c + orn_c -> arg_L_c + h_m + orn_m
+drain_h_m	closed	r2406	Mitochondrial Carrier (MC) TCDB:2.A.29.19.1	0.2	h_c + his_L_m + lys_L_c -> h_m + his_L_c + lys_L_m
+drain_h_m	closed	ACACT245n6p	acetyl-CoA C-acyltransferase (n-6,C24:5)	0.5	CE4820_x + coa_x -> accoa_x + dcsptn1coa_x
+drain_h_m	closed	ADRNCPT1	carnitine O-palmitoyltransferase	-0.5	adrncoa_c + crn_c -> coa_c + dcsptn1crn_c
+drain_h_m	closed	DCSPTN1CPT1	carnitine O-palmitoyltransferase	0.5	crn_c + dcsptn1coa_c -> coa_c + dcsptn1crn_c
+drain_h_m	closed	RE3158X	Acetyl Coenzyme A C-Acyltransferase	-0.5	CE4820_x + coa_x + 2.0 h_x -> accoa_x + adrncoa_x
+drain_h2o2_c	inorganic_oxic	H2O2tp	hydrogen peroxide peroxisomal transport via diffusion	-1	h2o2_c -> h2o2_x
+drain_h2o2_c	inorganic_oxic	O2t	o2 transport (diffusion)	1	o2_e -> o2_c
+drain_h2o2_c	inorganic_oxic	O2tp	O2 transport, peroxisomal	1	o2_c -> o2_x
+drain_h2o2_c	inorganic_oxic	ACOAD183n3p	acyl-CoA oxidase (n-3,C18:3)	1	o2_x -> h2o2_x
+drain_h2o2_c	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-1	o2_e -> ∅
+peroxide_without_ACOAD183n3p	inorganic_oxic	GALt1r	galactose transport (uniport)	-1	gal_e -> gal_c
+peroxide_without_ACOAD183n3p	inorganic_oxic	GALt2_2	D-galactose transport via proton symport	1	gal_e + 2.0 h_e -> gal_c + 2.0 h_c
+peroxide_without_ACOAD183n3p	inorganic_oxic	H2O2tp	hydrogen peroxide peroxisomal transport via diffusion	-1	h2o2_c -> h2o2_x
+peroxide_without_ACOAD183n3p	inorganic_oxic	Htx	H transporter, peroxisome	2	h_c -> h_x
+peroxide_without_ACOAD183n3p	inorganic_oxic	O2t	o2 transport (diffusion)	1	o2_e -> o2_c
+peroxide_without_ACOAD183n3p	inorganic_oxic	O2tp	O2 transport, peroxisomal	1	o2_c -> o2_x
+peroxide_without_ACOAD183n3p	inorganic_oxic	DDCI142n6p	Dodecenoyl-CoA isomerase (n-6,C14:2)	1	C05279_x -> 3ddecdicoa_x
+peroxide_without_ACOAD183n3p	inorganic_oxic	HMR_3316	Dodecenoyl Coenzyme A Isomerase	1	3ddecdicoa_x + 2.0 h_x + o2_x -> C05279_x + h2o2_x
+peroxide_without_ACOAD183n3p	inorganic_oxic	EX_h_e	exchange reaction for proton	-2	h_e -> ∅
+peroxide_without_ACOAD183n3p	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-1	o2_e -> ∅
+local_peroxisomal_electron_disposal	closed	HMR_3321	Acyl Coenzyme A Oxidase	1	dece4coa_x -> dec24dicoa_x + 2.0 h_x
+local_peroxisomal_electron_disposal	closed	RE1519X	RE1519X	-1	dece4coa_x + fad_x -> dec24dicoa_x + fadh2_x
+closed_electron_supply_NADH_c	closed	PROD2	Proline dehydrogenase	1	fad_c + pro_L_c -> 1pyr5c_c + fadh2_c + h_c
+closed_electron_supply_NADH_c	closed	P5CRx	pyrroline-5-carboxylate reductase	1	1pyr5c_c + 2.0 h_c + nadh_c -> nad_c + pro_L_c
+closed_electron_supply_NADH_c	closed	FADH2tx	FADH2 transporter, peroxisomal	1	fadh2_c -> fadh2_x
+closed_electron_supply_NADH_c	closed	FADtx	FAD transporter, peroxisomal	-1	fad_c -> fad_x
+closed_electron_supply_NADH_c	closed	Htx	H transporter, peroxisome	-2	h_c -> h_x
+closed_electron_supply_NADH_c	closed	HMR_3321	Acyl Coenzyme A Oxidase	1	dece4coa_x -> dec24dicoa_x + 2.0 h_x
+closed_electron_supply_NADH_c	closed	RE1519X	RE1519X	-1	dece4coa_x + fad_x -> dec24dicoa_x + fadh2_x
+closed_electron_supply_NADPH_c	closed	FADH2tx	FADH2 transporter, peroxisomal	1	fadh2_c -> fadh2_x
+closed_electron_supply_NADPH_c	closed	FADtx	FAD transporter, peroxisomal	-1	fad_c -> fad_x
+closed_electron_supply_NADPH_c	closed	Htx	H transporter, peroxisome	-2	h_c -> h_x
+closed_electron_supply_NADPH_c	closed	HMR_3321	Acyl Coenzyme A Oxidase	1	dece4coa_x -> dec24dicoa_x + 2.0 h_x
+closed_electron_supply_NADPH_c	closed	RE1519X	RE1519X	-1	dece4coa_x + fad_x -> dec24dicoa_x + fadh2_x
+closed_electron_supply_NADPH_c	closed	FADRx2	flavin reductase (NADPH)	1	fad_c + h_c + nadph_c -> fadh2_c + nadp_c
+closed_electron_supply_FADH2_c	closed	FADH2tx	FADH2 transporter, peroxisomal	1	fadh2_c -> fadh2_x
+closed_electron_supply_FADH2_c	closed	FADtx	FAD transporter, peroxisomal	-1	fad_c -> fad_x
+closed_electron_supply_FADH2_c	closed	Htx	H transporter, peroxisome	-2	h_c -> h_x
+closed_electron_supply_FADH2_c	closed	HMR_3321	Acyl Coenzyme A Oxidase	1	dece4coa_x -> dec24dicoa_x + 2.0 h_x
+closed_electron_supply_FADH2_c	closed	RE1519X	RE1519X	-1	dece4coa_x + fad_x -> dec24dicoa_x + fadh2_x
+closed_electron_supply_glutathione_c	closed	CYSGLTH	Glutathione:cystine oxidoreductase	1	Lcystin_c + 2.0 gthrd_c -> 2.0 cys_L_c + gthox_c
+closed_electron_supply_glutathione_c	closed	r0027	NADPH:CoA-glutathione oxidoreductase EC:1.8.1.9	1	2.0 cys_L_c + nadp_c -> Lcystin_c + h_c + nadph_c
+closed_electron_supply_glutathione_c	closed	FADH2tx	FADH2 transporter, peroxisomal	1	fadh2_c -> fadh2_x
+closed_electron_supply_glutathione_c	closed	FADtx	FAD transporter, peroxisomal	-1	fad_c -> fad_x
+closed_electron_supply_glutathione_c	closed	Htx	H transporter, peroxisome	-2	h_c -> h_x
+closed_electron_supply_glutathione_c	closed	HMR_3321	Acyl Coenzyme A Oxidase	1	dece4coa_x -> dec24dicoa_x + 2.0 h_x
+closed_electron_supply_glutathione_c	closed	RE1519X	RE1519X	-1	dece4coa_x + fad_x -> dec24dicoa_x + fadh2_x
+closed_electron_supply_glutathione_c	closed	FADRx2	flavin reductase (NADPH)	1	fad_c + h_c + nadph_c -> fadh2_c + nadp_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	5HOXINDACTO2OX	5-Hydroxyindoleacetaldehyde:oxygen oxidoreductase	0.5	5hoxindact_c + h2o_c + o2_c -> 5hoxindoa_c + h2o2_c + h_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	5HOXINDACTOX	5-Hydroxyindoleacetaldehyde:NAD+ oxidoreductase Tryptophan metabolism EC:1.2.1.3	-0.5	5hoxindact_c + h2o_c + nad_c -> 5hoxindoa_c + 2.0 h_c + nadh_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	GALt1r	galactose transport (uniport)	-0.75	gal_e -> gal_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	GALt2_2	D-galactose transport via proton symport	0.75	gal_e + 2.0 h_e -> gal_c + 2.0 h_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	H2Ot	H2O transport via diffusion	-0.5	h2o_e -> h2o_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	O2t	o2 transport (diffusion)	0.5	o2_e -> o2_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	ASCBOX	L-ascorbate peroxidase	0.5	ascb_L_c + h2o2_c -> dhdascb_c + h2o_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	DASCBR	dehydroascorbate reductase	0.5	dhdascb_c + nadph_c -> ascb_L_c + nadp_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	DURAD	Dihydrouracil Dehydrogenase (NADP)	0.5	56dura_c + nadp_c -> h_c + nadph_c + ura_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	r0236	5,6-Dihydrouracil:NAD+ oxidoreductase Pyrimidine metabolism EC:1.3.1.1	-0.5	56dura_c + nad_c -> h_c + nadh_c + ura_c
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	EX_h_e	exchange reaction for proton	-1.5	h_e -> ∅
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	EX_h2o_e	H2O exchange	0.5	h2o_e -> ∅
+inorganic_oxic_electron_supply_NADH_c	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-0.5	o2_e -> ∅
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	H2O2syn	Hydrogen peroxide synthesis (NADPH dependent)	0.5	h_c + nadph_c + o2_c -> h2o2_c + nadp_c
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	GALt1r	galactose transport (uniport)	-0.75	gal_e -> gal_c
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	GALt2_2	D-galactose transport via proton symport	0.75	gal_e + 2.0 h_e -> gal_c + 2.0 h_c
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	H2Ot	H2O transport via diffusion	-0.5	h2o_e -> h2o_c
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	O2t	o2 transport (diffusion)	0.5	o2_e -> o2_c
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	ASCBOX	L-ascorbate peroxidase	0.5	ascb_L_c + h2o2_c -> dhdascb_c + h2o_c
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	DASCBR	dehydroascorbate reductase	0.5	dhdascb_c + nadph_c -> ascb_L_c + nadp_c
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	EX_h_e	exchange reaction for proton	-1.5	h_e -> ∅
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	EX_h2o_e	H2O exchange	0.5	h2o_e -> ∅
+inorganic_oxic_electron_supply_NADPH_c	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-0.5	o2_e -> ∅
+inorganic_oxic_electron_supply_FADH2_c	inorganic_oxic	FADH2tx	FADH2 transporter, peroxisomal	1	fadh2_c -> fadh2_x
+inorganic_oxic_electron_supply_FADH2_c	inorganic_oxic	FADtx	FAD transporter, peroxisomal	-1	fad_c -> fad_x
+inorganic_oxic_electron_supply_FADH2_c	inorganic_oxic	Htx	H transporter, peroxisome	-2	h_c -> h_x
+inorganic_oxic_electron_supply_FADH2_c	inorganic_oxic	HMR_3321	Acyl Coenzyme A Oxidase	1	dece4coa_x -> dec24dicoa_x + 2.0 h_x
+inorganic_oxic_electron_supply_FADH2_c	inorganic_oxic	RE1519X	RE1519X	-1	dece4coa_x + fad_x -> dec24dicoa_x + fadh2_x
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	ATPS4m	ATP synthase (four protons for one ATP)	1.5	adp_m + 4.0 h_im + pi_m -> atp_m + h2o_m + 3.0 h_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	CYOOm3	cytochrome c oxidase, mitochondrial Complex IV	0.5	4.0 focytC_m + 7.92 h_m + o2_m -> 4.0 ficytC_m + 1.96 h2o_m + 4.0 h_im + 0.02 o2s_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	CYOR_u10m	ubiquinol-10 cytochrome c reductase, Complex III	1	2.0 ficytC_m + 2.0 h_m + q10h2_m -> 2.0 focytC_m + 4.0 h_im + q10_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	PPAm	inorganic diphosphatase	0.7383375959	h2o_m + ppi_m -> h_m + 2.0 pi_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	GALt1r	galactose transport (uniport)	-1	gal_e -> gal_c
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	GALt2_2	D-galactose transport via proton symport	1	gal_e + 2.0 h_e -> gal_c + 2.0 h_c
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	H2Ot	H2O transport via diffusion	-0.985	h2o_e -> h2o_c
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	H2Otm	H2O transport, mitochondrial	-0.985	h2o_c -> h2o_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	O2t	o2 transport (diffusion)	0.4925	o2_e -> o2_c
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	O2tm	O2 transport (diffusion)	0.4925	o2_c -> o2_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	q10h2tc	transport of ubiquinol into cytosol	-1	q10h2_m -> q10h2_c
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	q10tm	transport of ubiquinone into mitochondria	-1	q10_c -> q10_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	ADK1m	adenylate kinase, mitochondrial	0.7383375959	amp_m + atp_m -> 2.0 adp_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	HMR_3966	Nucleoside-Triphosphate Diphosphatase	0.7316624041	atp_m + h2o_m -> amp_m + h_m + ppi_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	CATm	catalase	0.0025	2.0 h2o2_m -> 2.0 h2o_m + o2_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	SPODMm	superoxide dismutase	0.005	2.0 h_m + 2.0 o2s_m -> h2o2_m + o2_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	r1097	Acp Protein Assembly	7.672634271e-05	3.0 ala_L_m + arg_L_m + asn_L_m + 13.0 asp_L_m + 348.0 atp_m + cys_L_m + 3.0 gln_L_m + 9.0 glu_L_m + 3.0 gly_m + 348.0 h2o_m + his_L_m + 8.0 ile_L_m + 10.0 leu_L_m + 7.0 lys_L_m + 5.0 met_L_m + 3.0 phe_L_m + 5.0 pro_L_m + 3.0 ser_L_m + thr_L_m + 4.0 tyr_L_m + 6.0 val_L_m -> HC02222_m + 261.0 adp_m + 87.0 amp_m + 261.0 pi_m + 87.0 ppi_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	r1359	Protein Degradation	7.672634271e-05	HC02222_m + 43.0 atp_m + 43.0 h2o_m -> 43.0 adp_m + 3.0 ala_L_m + arg_L_m + asn_L_m + 13.0 asp_L_m + cys_L_m + 3.0 gln_L_m + 9.0 glu_L_m + 3.0 gly_m + his_L_m + 8.0 ile_L_m + 10.0 leu_L_m + 7.0 lys_L_m + 5.0 met_L_m + 3.0 phe_L_m + 43.0 pi_m + 5.0 pro_L_m + 3.0 ser_L_m + thr_L_m + 4.0 tyr_L_m + 6.0 val_L_m
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	EX_h_e	exchange reaction for proton	-2	h_e -> ∅
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	EX_h2o_e	H2O exchange	0.985	h2o_e -> ∅
+inorganic_oxic_electron_supply_ubiquinol_c	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-0.4925	o2_e -> ∅
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	CYSGLTH	Glutathione:cystine oxidoreductase	0.5	Lcystin_c + 2.0 gthrd_c -> 2.0 cys_L_c + gthox_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	r0027	NADPH:CoA-glutathione oxidoreductase EC:1.8.1.9	0.5	2.0 cys_L_c + nadp_c -> Lcystin_c + h_c + nadph_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	r0021	glutathione:NAD+ oxidoreductase Glutamate metabolism EC:1.8.1.7	0.5	2.0 gthrd_c + nad_c -> gthox_c + h_c + nadh_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	GALt1r	galactose transport (uniport)	-0.75	gal_e -> gal_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	GALt2_2	D-galactose transport via proton symport	0.75	gal_e + 2.0 h_e -> gal_c + 2.0 h_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	H2Ot	H2O transport via diffusion	-0.5	h2o_e -> h2o_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	O2t	o2 transport (diffusion)	0.5	o2_e -> o2_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	ASCBOX	L-ascorbate peroxidase	0.5	ascb_L_c + h2o2_c -> dhdascb_c + h2o_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	DASCBR	dehydroascorbate reductase	0.5	dhdascb_c + nadph_c -> ascb_L_c + nadp_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	r0558	2,5-dihydroxybenzaldehyde dehydrogenase	-0.5	HC01522_c + h2o_c + nad_c -> HC00460_c + 2.0 h_c + nadh_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	r0559	2,5-dihydroxybenzaldehyde oxidase	0.5	HC01522_c + h2o_c + o2_c -> HC00460_c + h2o2_c + h_c
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	EX_h_e	exchange reaction for proton	-1.5	h_e -> ∅
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	EX_h2o_e	H2O exchange	0.5	h2o_e -> ∅
+inorganic_oxic_electron_supply_glutathione_c	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-0.5	o2_e -> ∅
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	RBT5PDH	ribitol 5-phosphate dehydrogenase	-1	h_c + nadh_c + ru5p_D_c -> dr5p_c + nad_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	ATPS4m	ATP synthase (four protons for one ATP)	1	adp_m + 4.0 h_im + pi_m -> atp_m + h2o_m + 3.0 h_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	CYOOm3	cytochrome c oxidase, mitochondrial Complex IV	0.3333333333	4.0 focytC_m + 7.92 h_m + o2_m -> 4.0 ficytC_m + 1.96 h2o_m + 4.0 h_im + 0.02 o2s_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	CYOR_u10m	ubiquinol-10 cytochrome c reductase, Complex III	0.3333333333	2.0 ficytC_m + 2.0 h_m + q10h2_m -> 2.0 focytC_m + 4.0 h_im + q10_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	NADH2_u10m	NADH dehydrogenase, mitochondrial	0.3333333333	5.0 h_m + nadh_m + q10_m -> 4.0 h_im + nad_m + q10h2_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	PPM	phosphopentomutase	-1	r1p_c -> r5p_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	RPI	ribose-5-phosphate isomerase	-1	r5p_c -> ru5p_D_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	ATPtm	ADP/ATP transporter, mitochondrial	0.06	adp_c + atp_m -> adp_m + atp_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	GALt1r	galactose transport (uniport)	-0.6566666667	gal_e -> gal_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	GALt2_2	D-galactose transport via proton symport	0.6566666667	gal_e + 2.0 h_e -> gal_c + 2.0 h_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	H2Ot	H2O transport via diffusion	-0.6566666667	h2o_e -> h2o_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	GSNtm	guanosine facilated transport in mitochondria	0.3133333333	gsn_c -> gsn_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	GTPtm	GTP diffusion in mitochondrion	-0.3133333333	gtp_c -> gtp_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	H2Otm	H2O transport, mitochondrial	-1.323333333	h2o_c -> h2o_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	O2t	o2 transport (diffusion)	0.3283333333	o2_e -> o2_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	O2tm	O2 transport (diffusion)	0.3283333333	o2_c -> o2_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	PIt2m	phosphate transporter, mitochondrial	1	h_c + pi_c -> h_m + pi_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	r2539	Postulated transport reaction	0.3333333333	L2aadp6sa_c + L2aadp_m -> L2aadp6sa_m + L2aadp_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	DESAT18_10	fatty acyl-CoA desaturase (n-C18:2CoA -> n-C18:3CoA)	0.6666666667	h_c + lnlncacoa_c + nadh_c + o2_c -> 2.0 h2o_c + nad_c + strdnccoa_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	GapFill-R07933	GapFill-R07933	-0.6666666667	focytC_m + 2.0 h_c + lnlncacoa_c + o2_c -> ficytC_m + 2.0 h2o_c + strdnccoa_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	ADK3	adentylate kinase (GTP)	0.6866666667	amp_c + gtp_c -> adp_c + gdp_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	ADNK1	adenosine kinase	0.3733333333	adn_c + atp_c -> adp_c + amp_c + h_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	DADK3	deoxyadenylate kinase (GTP)	-0.6866666667	damp_c + gtp_c -> dadp_c + gdp_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	DGK1	deoxyguanylate kinase (dGMP:ATP)	-0.3133333333	atp_c + dgmp_c -> adp_c + dgdp_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	DNPH1	2-deoxynucleoside 5-phosphate N-hydrolase	0.3133333333	dgmp_c + 2.0 h2o_c -> dr5p_c + gua_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	DNPH2	2-deoxynucleoside 5-phosphate N-hydrolase	0.6866666667	damp_c + 2.0 h2o_c -> ade_c + dr5p_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	GK1m	guanylate kinase (GMP:ATP), mitochondrial	0.3133333333	atp_m + gmp_m -> adp_m + gdp_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	GSNKm	guanosine kinase (mitochondrial)	0.3133333333	atp_m + gsn_m -> adp_m + gmp_m + h_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	NDPK1m	nucleoside-diphosphate kinase (ATP:GDP), mitochondrial	0.3133333333	atp_m + gdp_m -> adp_m + gtp_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	PUNP1	purine-nucleoside phosphorylase (Adenosine)	-0.6866666667	adn_c + pi_c -> ade_c + r1p_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	RNDR1	ribonucleoside-diphosphate reductase (ADP)	0.6866666667	adp_c + trdrd_c -> dadp_c + h2o_c + trdox_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	RNDR2	ribonucleoside-diphosphate reductase (GDP)	0.3133333333	gdp_c + trdrd_c -> dgdp_c + h2o_c + trdox_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	ADNK3	adenosine kinase	0.3133333333	adn_c + gtp_c -> amp_c + gdp_c + h_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	PUNP3	purine-nucleoside phosphorylase (Guanosine)	-0.3133333333	gsn_c + pi_c -> gua_c + r1p_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	AASAD3	L-2-Aminoadipate-6-semialdehyde:NAD+ 6-oxidoreductase Lysine degradation EC:1.2.1.31	-0.3333333333	L2aadp6sa_c + h2o_c + nad_c -> L2aadp_c + 2.0 h_c + nadh_c
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	AASAD3m	L-aminoadipate-semialdehyde dehydrogenase (NADH), mitochondrial	0.3333333333	L2aadp6sa_m + h2o_m + nad_m -> L2aadp_m + 2.0 h_m + nadh_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	CATm	catalase	0.001666666667	2.0 h2o2_m -> 2.0 h2o_m + o2_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	SPODMm	superoxide dismutase	0.003333333333	2.0 h_m + 2.0 o2s_m -> h2o2_m + o2_m
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	EX_h_e	exchange reaction for proton	-1.313333333	h_e -> ∅
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	EX_h2o_e	H2O exchange	0.6566666667	h2o_e -> ∅
+inorganic_oxic_electron_supply_thioredoxin_c	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-0.3283333333	o2_e -> ∅
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	ATPS4m	ATP synthase (four protons for one ATP)	0.5	adp_m + 4.0 h_im + pi_m -> atp_m + h2o_m + 3.0 h_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	CYOOm3	cytochrome c oxidase, mitochondrial Complex IV	0.5	4.0 focytC_m + 7.92 h_m + o2_m -> 4.0 ficytC_m + 1.96 h2o_m + 4.0 h_im + 0.02 o2s_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	PPAm	inorganic diphosphatase	0.25	h2o_m + ppi_m -> h_m + 2.0 pi_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	GALt1r	galactose transport (uniport)	-0.98375	gal_e -> gal_c
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	GALt2_2	D-galactose transport via proton symport	0.98375	gal_e + 2.0 h_e -> gal_c + 2.0 h_c
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	H2Ot	H2O transport via diffusion	-0.9825	h2o_e -> h2o_c
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	H2O2tm	hydrogen peroxide mitochondrial transport	-0.0025	h2o2_c -> h2o2_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	H2Otm	H2O transport, mitochondrial	-0.98	h2o_c -> h2o_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	O2t	o2 transport (diffusion)	0.4925	o2_e -> o2_c
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	O2Stm	superoxide anion transport via diffusion (mitochondria)	-0.005	o2s_c -> o2s_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	O2tm	O2 transport (diffusion)	0.4975	o2_c -> o2_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	r2405	Mitochondrial Carrier (MC) TCDB:2.A.29.19.1	0.9825	h_c + his_L_c + orn_m -> h_m + his_L_m + orn_c
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	r2408	Mitochondrial Carrier (MC) TCDB:2.A.29.19.1	0.9825	h_c + his_L_m + orn_c -> h_m + his_L_c + orn_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	ASCBOX	L-ascorbate peroxidase	0.0025	ascb_L_c + h2o2_c -> dhdascb_c + h2o_c
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	DASCBR	dehydroascorbate reductase	0.0025	dhdascb_c + nadph_c -> ascb_L_c + nadp_c
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	ADK1m	adenylate kinase, mitochondrial	0.25	amp_m + atp_m -> 2.0 adp_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	HMR_3966	Nucleoside-Triphosphate Diphosphatase	0.25	atp_m + h2o_m -> amp_m + h_m + ppi_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	NOX	NADPH oxidase	-0.0025	nadph_c + 2.0 o2_c -> h_c + nadp_c + 2.0 o2s_c
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	SPODMm	superoxide dismutase	0.0025	2.0 h_m + 2.0 o2s_m -> h2o2_m + o2_m
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	EX_h_e	exchange reaction for proton	-1.9675	h_e -> ∅
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	EX_h2o_e	H2O exchange	0.9825	h2o_e -> ∅
+inorganic_oxic_electron_supply_cytochrome_c_m	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-0.4925	o2_e -> ∅
+closed_hydrolysis_CTP_e	closed	r0149	CTP diphosphohydrolase Pyrimidine metabolism EC:3.6.1.5	-1	ctp_e + h2o_e -> cdp_e + h_e + pi_e
+closed_hydrolysis_DTTP_e	closed	r0497	nucleoside-triphosphatase (dTTP)	-1	dttp_e + h2o_e -> dtdp_e + h_e + pi_e
+closed_electron_supply_cytochrome_b5_r	closed	COAtr	COA transporter, endoplasmic reticulum	-1	coa_c -> coa_r
+closed_electron_supply_cytochrome_b5_r	closed	FADH2tx	FADH2 transporter, peroxisomal	1	fadh2_c -> fadh2_x
+closed_electron_supply_cytochrome_b5_r	closed	FADtx	FAD transporter, peroxisomal	-1	fad_c -> fad_x
+closed_electron_supply_cytochrome_b5_r	closed	H2Oter	H2O endoplasmic reticulum transport	-2	h2o_c -> h2o_r
+closed_electron_supply_cytochrome_b5_r	closed	Htr	H transporter, endoplasmic reticulum	2	h_c -> h_r
+closed_electron_supply_cytochrome_b5_r	closed	Htx	H transporter, peroxisome	-2	h_c -> h_x
+closed_electron_supply_cytochrome_b5_r	closed	O2ter	O2 transport, endoplasmic reticulum	1	o2_c -> o2_r
+closed_electron_supply_cytochrome_b5_r	closed	r1000	Facilitated diffusion	1	crn_c + hdcecrn_r -> crn_r + hdcecrn_c
+closed_electron_supply_cytochrome_b5_r	closed	C161CPT1	Palmitoyl-CoA:L-carnitine O-palmitoyltransferase Fatty acid metabolism EC:2.3.1.21	-1	crn_c + hdcoa_c -> coa_c + hdcecrn_c
+closed_electron_supply_cytochrome_b5_r	closed	DESAT16_1	palmitoyl-CoA desaturase (n-C16:0CoA -> n-C16:1CoA)	1	2.0 focytb5_r + 2.0 h_r + o2_r + pmtcoa_r -> 2.0 ficytb5_r + 2.0 h2o_r + hdcoa_r
+closed_electron_supply_cytochrome_b5_r	closed	HMR_2286	BiGGRxn48	-1	h_c + nadph_c + o2_c + pmtcoa_c -> 2.0 h2o_c + hdcoa_c + nadp_c
+closed_electron_supply_cytochrome_b5_r	closed	HMR_3321	Acyl Coenzyme A Oxidase	1	dece4coa_x -> dec24dicoa_x + 2.0 h_x
+closed_electron_supply_cytochrome_b5_r	closed	RE1519X	RE1519X	-1	dece4coa_x + fad_x -> dec24dicoa_x + fadh2_x
+closed_electron_supply_cytochrome_b5_r	closed	r0444	Palmitoyl-CoA:L-carnitine O-palmitoyltransferase Fatty acid metabolism EC:2.3.1.21	1	crn_r + hdcoa_r -> coa_r + hdcecrn_r
+closed_electron_supply_cytochrome_b5_r	closed	FADRx2	flavin reductase (NADPH)	1	fad_c + h_c + nadph_c -> fadh2_c + nadp_c
+closed_electron_supply_cytochrome_b5_r	closed	PMTCOAFABP1tc	transport of palmitoyl coA into the enterocytes	1	pmtcoa_c -> pmtcoa_r
+inorganic_oxic_hydrolysis_CTP_e	inorganic_oxic	r0149	CTP diphosphohydrolase Pyrimidine metabolism EC:3.6.1.5	-1	ctp_e + h2o_e -> cdp_e + h_e + pi_e
+inorganic_oxic_hydrolysis_DTTP_e	inorganic_oxic	r0497	nucleoside-triphosphatase (dTTP)	-1	dttp_e + h2o_e -> dtdp_e + h_e + pi_e
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	H2O2syn	Hydrogen peroxide synthesis (NADPH dependent)	0.5	h_c + nadph_c + o2_c -> h2o2_c + nadp_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	COAtr	COA transporter, endoplasmic reticulum	-1	coa_c -> coa_r
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	GALt1r	galactose transport (uniport)	-0.75	gal_e -> gal_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	GALt2_2	D-galactose transport via proton symport	0.75	gal_e + 2.0 h_e -> gal_c + 2.0 h_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	H2Oter	H2O endoplasmic reticulum transport	-2	h2o_c -> h2o_r
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	H2Ot	H2O transport via diffusion	-0.5	h2o_e -> h2o_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	Htr	H transporter, endoplasmic reticulum	2	h_c -> h_r
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	O2ter	O2 transport, endoplasmic reticulum	1	o2_c -> o2_r
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	O2t	o2 transport (diffusion)	0.5	o2_e -> o2_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	r1000	Facilitated diffusion	1	crn_c + hdcecrn_r -> crn_r + hdcecrn_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	ASCBOX	L-ascorbate peroxidase	0.5	ascb_L_c + h2o2_c -> dhdascb_c + h2o_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	DASCBR	dehydroascorbate reductase	0.5	dhdascb_c + nadph_c -> ascb_L_c + nadp_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	C161CPT1	Palmitoyl-CoA:L-carnitine O-palmitoyltransferase Fatty acid metabolism EC:2.3.1.21	-1	crn_c + hdcoa_c -> coa_c + hdcecrn_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	DESAT16_1	palmitoyl-CoA desaturase (n-C16:0CoA -> n-C16:1CoA)	1	2.0 focytb5_r + 2.0 h_r + o2_r + pmtcoa_r -> 2.0 ficytb5_r + 2.0 h2o_r + hdcoa_r
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	HMR_2286	BiGGRxn48	-1	h_c + nadph_c + o2_c + pmtcoa_c -> 2.0 h2o_c + hdcoa_c + nadp_c
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	r0444	Palmitoyl-CoA:L-carnitine O-palmitoyltransferase Fatty acid metabolism EC:2.3.1.21	1	crn_r + hdcoa_r -> coa_r + hdcecrn_r
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	PMTCOAFABP1tc	transport of palmitoyl coA into the enterocytes	1	pmtcoa_c -> pmtcoa_r
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	EX_h_e	exchange reaction for proton	-1.5	h_e -> ∅
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	EX_h2o_e	H2O exchange	0.5	h2o_e -> ∅
+inorganic_oxic_electron_supply_cytochrome_b5_r	inorganic_oxic	EX_o2_e	exchange reaction for oxugen	-0.5	o2_e -> ∅

@@ -1,0 +1,19 @@
+variant	restored	additionally_masked	sealed_ATPM	sealed_glucose	C_free_glucose_export	C_free_ATPM	anoxic_glucose_ATPM	inorganic_peroxide	masked_inorganic_peroxide	linoleate_to_EPA	ALA_to_arachidonate	WT_U1_growth
+HMR_7741_selected_direction	HMR_7741 reverse		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+HMR_0960_selected_direction	HMR_0960 forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+RE3104R_selected_direction	RE3104R forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+RE3476C_selected_direction	RE3476C forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+r0193_selected_direction	r0193 forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+RE0383C_selected_direction	RE0383C reverse		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+GLYCLm_selected_direction	GLYCLm forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+HMR_0293_selected_direction	HMR_0293 forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+NICRNS	NICRNS forward		1000.0	0.0	0.0	1000.0	1000.0	1000.0	1000.0	0.0	0.0	0.04609450913
+ARD	ARD forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+ABUTDm	ABUTDm forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+MACACI	MACACI forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.0209074327
+r0085	r0085 forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+five_supported_forward_nets	NICRNS forward | ARD forward | ABUTDm forward | MACACI forward | r0085 forward		1000.0	0.0	0.0	1000.0	1000.0	1000.0	1000.0	0.0	0.0	0.04609450913
+glutamine_transamination_and_hydrolysis	r0156 forward | r0085 forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+quinone_linked_SDH_addition	r0509 forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+quinone_linked_SDH_replaces_SUCD1m	r0509 forward	SUCD1m	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.0154236569
+BCKDH_leucine_isoleucine_and_2oxoadipate	OIVD1m forward | OIVD3m forward | 2OXOADOXm forward		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.02610538886

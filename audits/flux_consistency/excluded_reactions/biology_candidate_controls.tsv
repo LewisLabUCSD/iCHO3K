@@ -1,0 +1,11 @@
+scenario	bounds_changed_from_baseline	sealed_ATPM	sealed_glucose	C_free_glucose_export	C_free_ATPM	anoxic_glucose_ATPM	inorganic_peroxide	masked_inorganic_peroxide	linoleate_to_EPA	ALA_to_arachidonate	WT_U1_growth
+current		0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+NaR_kinase	NICRNS [0, 1000]	1000.0	0.0	0.0	1000.0	1000.0	1000.0	1000.0	0.0	0.0	0.04609450913
+NaR_kinase_with_forward_NAPRT	NICRNS [0, 1000] | NACPRT [0, 1000]	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+NaR_kinase_with_forward_PRPP_synthase	NICRNS [0, 1000] | PRPPS [0, 1000]	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01830048249
+spontaneous_P6C_ring_opening	AAPSAS [-1000, 1000]	0.0	0.0	0.0	1000.0	40.0	1000.0	1000.0	0.0	0.0	0.04609450913
+spontaneous_P6C_replaces_THP2CDH	AAPSAS [-1000, 1000] | THP2CDH [0, 0]	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+quinone_complex_II	r0509 [0, 1000]	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+quinone_complex_II_replaces_free_FAD_step	r0509 [0, 1000] | SUCD1m [0, 0]	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.0154236569
+mitochondrial_FDXR_reduces_ferredoxin	HMR_7741 [-1000, 0]	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947
+GPX_reduces_lipid_hydroperoxide	HMR_0960 [0, 1000]	0.0	0.0	0.0	0.0	0.0	1000.0	0.0	0.0	0.0	0.01807261947

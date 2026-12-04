@@ -1,0 +1,697 @@
+medium	probe	carrier	compartment	equation	max_flux_capped_at_1000
+closed	hydrolysis	ATP	c	atp_c + h2o_c -> adp_c + pi_c + h_c	0
+closed	hydrolysis	GTP	c	gtp_c + h2o_c -> gdp_c + pi_c + h_c	0
+closed	hydrolysis	CTP	c	ctp_c + h2o_c -> cdp_c + pi_c + h_c	0
+closed	hydrolysis	UTP	c	utp_c + h2o_c -> udp_c + pi_c + h_c	0
+closed	hydrolysis	ITP	c	itp_c + h2o_c -> idp_c + pi_c + h_c	0
+closed	hydrolysis	DATP	c	datp_c + h2o_c -> dadp_c + pi_c + h_c	0
+closed	hydrolysis	DGTP	c	dgtp_c + h2o_c -> dgdp_c + pi_c + h_c	0
+closed	hydrolysis	DCTP	c	dctp_c + h2o_c -> dcdp_c + pi_c + h_c	0
+closed	hydrolysis	DTTP	c	dttp_c + h2o_c -> dtdp_c + pi_c + h_c	0
+closed	hydrolysis	DUTP	c	dutp_c + h2o_c -> dudp_c + pi_c + h_c	0
+closed	hydrolysis	PPi	c	ppi_c + h2o_c -> 2 pi_c + h_c	0
+closed	hydrolysis	phosphocreatine	c	pcreat_c + h2o_c -> creat_c + pi_c	0
+closed	electron_drain	NADH	c	nadh_c -> nad_c + h_c	0
+closed	electron_supply	NADH	c	nad_c + h_c -> nadh_c	1000
+closed	oxygen_coupled_oxidation	NADH	c	nadh_c + h_c + 0.5 o2_c -> nad_c + h2o_c	0
+closed	electron_drain	NADPH	c	nadph_c -> nadp_c + h_c	0
+closed	electron_supply	NADPH	c	nadp_c + h_c -> nadph_c	1000
+closed	oxygen_coupled_oxidation	NADPH	c	nadph_c + h_c + 0.5 o2_c -> nadp_c + h2o_c	0
+closed	electron_drain	FADH2	c	fadh2_c -> fad_c + 2 h_c	0
+closed	electron_supply	FADH2	c	fad_c + 2 h_c -> fadh2_c	1000
+closed	oxygen_coupled_oxidation	FADH2	c	fadh2_c + 0.5 o2_c -> fad_c + h2o_c	0
+closed	electron_drain	ubiquinol	c	q10h2_c -> q10_c + 2 h_c	0
+closed	electron_supply	ubiquinol	c	q10_c + 2 h_c -> q10h2_c	0
+closed	oxygen_coupled_oxidation	ubiquinol	c	q10h2_c + 0.5 o2_c -> q10_c + h2o_c	0
+closed	electron_drain	glutathione	c	2 gthrd_c -> gthox_c + 2 h_c	0
+closed	electron_supply	glutathione	c	gthox_c + 2 h_c -> 2 gthrd_c	1000
+closed	oxygen_coupled_oxidation	glutathione	c	2 gthrd_c + 0.5 o2_c -> gthox_c + h2o_c	0
+closed	electron_drain	thioredoxin	c	trdrd_c -> trdox_c + 2 h_c	0
+closed	electron_supply	thioredoxin	c	trdox_c + 2 h_c -> trdrd_c	0
+closed	oxygen_coupled_oxidation	thioredoxin	c	trdrd_c + 0.5 o2_c -> trdox_c + h2o_c	0
+closed	hydrolysis	ATP	e	atp_e + h2o_e -> adp_e + pi_e + h_e	0
+closed	hydrolysis	GTP	e	gtp_e + h2o_e -> gdp_e + pi_e + h_e	0
+closed	hydrolysis	CTP	e	ctp_e + h2o_e -> cdp_e + pi_e + h_e	1000
+closed	hydrolysis	UTP	e	utp_e + h2o_e -> udp_e + pi_e + h_e	0
+closed	hydrolysis	DTTP	e	dttp_e + h2o_e -> dtdp_e + pi_e + h_e	1000
+closed	hydrolysis	PPi	e	ppi_e + h2o_e -> 2 pi_e + h_e	0
+closed	electron_drain	ubiquinol	e	q10h2_e -> q10_e + 2 h_e	0
+closed	electron_supply	ubiquinol	e	q10_e + 2 h_e -> q10h2_e	0
+closed	oxygen_coupled_oxidation	ubiquinol	e	q10h2_e + 0.5 o2_e -> q10_e + h2o_e	0
+closed	electron_drain	glutathione	e	2 gthrd_e -> gthox_e + 2 h_e	0
+closed	electron_supply	glutathione	e	gthox_e + 2 h_e -> 2 gthrd_e	1000
+closed	oxygen_coupled_oxidation	glutathione	e	2 gthrd_e + 0.5 o2_e -> gthox_e + h2o_e	0
+closed	hydrolysis	ATP	g	atp_g + h2o_g -> adp_g + pi_g + h_g	0
+closed	hydrolysis	ATP	l	atp_l + h2o_l -> adp_l + pi_l + h_l	0
+closed	hydrolysis	ATP	m	atp_m + h2o_m -> adp_m + pi_m + h_m	0
+closed	hydrolysis	GTP	m	gtp_m + h2o_m -> gdp_m + pi_m + h_m	0
+closed	hydrolysis	CTP	m	ctp_m + h2o_m -> cdp_m + pi_m + h_m	0
+closed	hydrolysis	UTP	m	utp_m + h2o_m -> udp_m + pi_m + h_m	0
+closed	hydrolysis	ITP	m	itp_m + h2o_m -> idp_m + pi_m + h_m	0
+closed	hydrolysis	DATP	m	datp_m + h2o_m -> dadp_m + pi_m + h_m	0
+closed	hydrolysis	DGTP	m	dgtp_m + h2o_m -> dgdp_m + pi_m + h_m	0
+closed	hydrolysis	DCTP	m	dctp_m + h2o_m -> dcdp_m + pi_m + h_m	0
+closed	hydrolysis	DTTP	m	dttp_m + h2o_m -> dtdp_m + pi_m + h_m	0
+closed	hydrolysis	DUTP	m	dutp_m + h2o_m -> dudp_m + pi_m + h_m	0
+closed	hydrolysis	PPi	m	ppi_m + h2o_m -> 2 pi_m + h_m	0
+closed	hydrolysis	phosphocreatine	m	pcreat_m + h2o_m -> creat_m + pi_m	0
+closed	electron_drain	NADH	m	nadh_m -> nad_m + h_m	0
+closed	electron_supply	NADH	m	nad_m + h_m -> nadh_m	1000
+closed	oxygen_coupled_oxidation	NADH	m	nadh_m + h_m + 0.5 o2_m -> nad_m + h2o_m	0
+closed	electron_drain	NADPH	m	nadph_m -> nadp_m + h_m	0
+closed	electron_supply	NADPH	m	nadp_m + h_m -> nadph_m	1000
+closed	oxygen_coupled_oxidation	NADPH	m	nadph_m + h_m + 0.5 o2_m -> nadp_m + h2o_m	0
+closed	electron_drain	FADH2	m	fadh2_m -> fad_m + 2 h_m	0
+closed	electron_supply	FADH2	m	fad_m + 2 h_m -> fadh2_m	1000
+closed	oxygen_coupled_oxidation	FADH2	m	fadh2_m + 0.5 o2_m -> fad_m + h2o_m	0
+closed	electron_drain	ubiquinol	m	q10h2_m -> q10_m + 2 h_m	0
+closed	electron_supply	ubiquinol	m	q10_m + 2 h_m -> q10h2_m	0
+closed	oxygen_coupled_oxidation	ubiquinol	m	q10h2_m + 0.5 o2_m -> q10_m + h2o_m	0
+closed	electron_drain	glutathione	m	2 gthrd_m -> gthox_m + 2 h_m	0
+closed	electron_supply	glutathione	m	gthox_m + 2 h_m -> 2 gthrd_m	1000
+closed	oxygen_coupled_oxidation	glutathione	m	2 gthrd_m + 0.5 o2_m -> gthox_m + h2o_m	0
+closed	electron_drain	cytochrome_c	m	2 focytC_m -> 2 ficytC_m	0
+closed	electron_supply	cytochrome_c	m	2 ficytC_m -> 2 focytC_m	0
+closed	oxygen_coupled_oxidation	cytochrome_c	m	2 focytC_m + 2 h_m + 0.5 o2_m -> 2 ficytC_m + h2o_m	0
+closed	hydrolysis	ATP	n	atp_n + h2o_n -> adp_n + pi_n + h_n	0
+closed	hydrolysis	GTP	n	gtp_n + h2o_n -> gdp_n + pi_n + h_n	0
+closed	hydrolysis	CTP	n	ctp_n + h2o_n -> cdp_n + pi_n + h_n	0
+closed	hydrolysis	UTP	n	utp_n + h2o_n -> udp_n + pi_n + h_n	0
+closed	hydrolysis	ITP	n	itp_n + h2o_n -> idp_n + pi_n + h_n	0
+closed	hydrolysis	DATP	n	datp_n + h2o_n -> dadp_n + pi_n + h_n	0
+closed	hydrolysis	DGTP	n	dgtp_n + h2o_n -> dgdp_n + pi_n + h_n	0
+closed	hydrolysis	DCTP	n	dctp_n + h2o_n -> dcdp_n + pi_n + h_n	0
+closed	hydrolysis	DTTP	n	dttp_n + h2o_n -> dtdp_n + pi_n + h_n	0
+closed	hydrolysis	DUTP	n	dutp_n + h2o_n -> dudp_n + pi_n + h_n	0
+closed	hydrolysis	PPi	n	ppi_n + h2o_n -> 2 pi_n + h_n	0
+closed	electron_drain	NADPH	n	nadph_n -> nadp_n + h_n	0
+closed	electron_supply	NADPH	n	nadp_n + h_n -> nadph_n	0
+closed	oxygen_coupled_oxidation	NADPH	n	nadph_n + h_n + 0.5 o2_n -> nadp_n + h2o_n	0
+closed	hydrolysis	ATP	r	atp_r + h2o_r -> adp_r + pi_r + h_r	0
+closed	hydrolysis	PPi	r	ppi_r + h2o_r -> 2 pi_r + h_r	0
+closed	electron_drain	NADH	r	nadh_r -> nad_r + h_r	0
+closed	electron_supply	NADH	r	nad_r + h_r -> nadh_r	1000
+closed	oxygen_coupled_oxidation	NADH	r	nadh_r + h_r + 0.5 o2_r -> nad_r + h2o_r	0
+closed	electron_drain	NADPH	r	nadph_r -> nadp_r + h_r	0
+closed	electron_supply	NADPH	r	nadp_r + h_r -> nadph_r	1000
+closed	oxygen_coupled_oxidation	NADPH	r	nadph_r + h_r + 0.5 o2_r -> nadp_r + h2o_r	0
+closed	electron_drain	FADH2	r	fadh2_r -> fad_r + 2 h_r	0
+closed	electron_supply	FADH2	r	fad_r + 2 h_r -> fadh2_r	1000
+closed	oxygen_coupled_oxidation	FADH2	r	fadh2_r + 0.5 o2_r -> fad_r + h2o_r	0
+closed	electron_drain	glutathione	r	2 gthrd_r -> gthox_r + 2 h_r	0
+closed	electron_supply	glutathione	r	gthox_r + 2 h_r -> 2 gthrd_r	500
+closed	oxygen_coupled_oxidation	glutathione	r	2 gthrd_r + 0.5 o2_r -> gthox_r + h2o_r	0
+closed	electron_drain	cytochrome_b5	r	2 focytb5_r -> 2 ficytb5_r	0
+closed	electron_supply	cytochrome_b5	r	2 ficytb5_r -> 2 focytb5_r	1000
+closed	oxygen_coupled_oxidation	cytochrome_b5	r	2 focytb5_r + 2 h_r + 0.5 o2_r -> 2 ficytb5_r + h2o_r	0
+closed	hydrolysis	ATP	x	atp_x + h2o_x -> adp_x + pi_x + h_x	0
+closed	hydrolysis	PPi	x	ppi_x + h2o_x -> 2 pi_x + h_x	0
+closed	electron_drain	NADH	x	nadh_x -> nad_x + h_x	0
+closed	electron_supply	NADH	x	nad_x + h_x -> nadh_x	1000
+closed	oxygen_coupled_oxidation	NADH	x	nadh_x + h_x + 0.5 o2_x -> nad_x + h2o_x	0
+closed	electron_drain	NADPH	x	nadph_x -> nadp_x + h_x	0
+closed	electron_supply	NADPH	x	nadp_x + h_x -> nadph_x	1000
+closed	oxygen_coupled_oxidation	NADPH	x	nadph_x + h_x + 0.5 o2_x -> nadp_x + h2o_x	0
+closed	electron_drain	FADH2	x	fadh2_x -> fad_x + 2 h_x	0
+closed	electron_supply	FADH2	x	fad_x + 2 h_x -> fadh2_x	1000
+closed	oxygen_coupled_oxidation	FADH2	x	fadh2_x + 0.5 o2_x -> fad_x + h2o_x	0
+inorganic_oxic	hydrolysis	ATP	c	atp_c + h2o_c -> adp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	GTP	c	gtp_c + h2o_c -> gdp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	CTP	c	ctp_c + h2o_c -> cdp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	UTP	c	utp_c + h2o_c -> udp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	ITP	c	itp_c + h2o_c -> idp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	DATP	c	datp_c + h2o_c -> dadp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	DGTP	c	dgtp_c + h2o_c -> dgdp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	DCTP	c	dctp_c + h2o_c -> dcdp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	DTTP	c	dttp_c + h2o_c -> dtdp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	DUTP	c	dutp_c + h2o_c -> dudp_c + pi_c + h_c	0
+inorganic_oxic	hydrolysis	PPi	c	ppi_c + h2o_c -> 2 pi_c + h_c	0
+inorganic_oxic	hydrolysis	phosphocreatine	c	pcreat_c + h2o_c -> creat_c + pi_c	0
+inorganic_oxic	electron_drain	NADH	c	nadh_c -> nad_c + h_c	0
+inorganic_oxic	electron_supply	NADH	c	nad_c + h_c -> nadh_c	1000
+inorganic_oxic	oxygen_coupled_oxidation	NADH	c	nadh_c + h_c + 0.5 o2_c -> nad_c + h2o_c	0
+inorganic_oxic	electron_drain	NADPH	c	nadph_c -> nadp_c + h_c	0
+inorganic_oxic	electron_supply	NADPH	c	nadp_c + h_c -> nadph_c	1000
+inorganic_oxic	oxygen_coupled_oxidation	NADPH	c	nadph_c + h_c + 0.5 o2_c -> nadp_c + h2o_c	0
+inorganic_oxic	electron_drain	FADH2	c	fadh2_c -> fad_c + 2 h_c	0
+inorganic_oxic	electron_supply	FADH2	c	fad_c + 2 h_c -> fadh2_c	1000
+inorganic_oxic	oxygen_coupled_oxidation	FADH2	c	fadh2_c + 0.5 o2_c -> fad_c + h2o_c	0
+inorganic_oxic	electron_drain	ubiquinol	c	q10h2_c -> q10_c + 2 h_c	0
+inorganic_oxic	electron_supply	ubiquinol	c	q10_c + 2 h_c -> q10h2_c	839.426238
+inorganic_oxic	oxygen_coupled_oxidation	ubiquinol	c	q10h2_c + 0.5 o2_c -> q10_c + h2o_c	0
+inorganic_oxic	electron_drain	glutathione	c	2 gthrd_c -> gthox_c + 2 h_c	0
+inorganic_oxic	electron_supply	glutathione	c	gthox_c + 2 h_c -> 2 gthrd_c	1000
+inorganic_oxic	oxygen_coupled_oxidation	glutathione	c	2 gthrd_c + 0.5 o2_c -> gthox_c + h2o_c	0
+inorganic_oxic	electron_drain	thioredoxin	c	trdrd_c -> trdox_c + 2 h_c	0
+inorganic_oxic	electron_supply	thioredoxin	c	trdox_c + 2 h_c -> trdrd_c	1000
+inorganic_oxic	oxygen_coupled_oxidation	thioredoxin	c	trdrd_c + 0.5 o2_c -> trdox_c + h2o_c	0
+inorganic_oxic	hydrolysis	ATP	e	atp_e + h2o_e -> adp_e + pi_e + h_e	0
+inorganic_oxic	hydrolysis	GTP	e	gtp_e + h2o_e -> gdp_e + pi_e + h_e	0
+inorganic_oxic	hydrolysis	CTP	e	ctp_e + h2o_e -> cdp_e + pi_e + h_e	1000
+inorganic_oxic	hydrolysis	UTP	e	utp_e + h2o_e -> udp_e + pi_e + h_e	0
+inorganic_oxic	hydrolysis	DTTP	e	dttp_e + h2o_e -> dtdp_e + pi_e + h_e	1000
+inorganic_oxic	hydrolysis	PPi	e	ppi_e + h2o_e -> 2 pi_e + h_e	0
+inorganic_oxic	electron_drain	ubiquinol	e	q10h2_e -> q10_e + 2 h_e	0
+inorganic_oxic	electron_supply	ubiquinol	e	q10_e + 2 h_e -> q10h2_e	839.426238
+inorganic_oxic	oxygen_coupled_oxidation	ubiquinol	e	q10h2_e + 0.5 o2_e -> q10_e + h2o_e	0
+inorganic_oxic	electron_drain	glutathione	e	2 gthrd_e -> gthox_e + 2 h_e	0
+inorganic_oxic	electron_supply	glutathione	e	gthox_e + 2 h_e -> 2 gthrd_e	1000
+inorganic_oxic	oxygen_coupled_oxidation	glutathione	e	2 gthrd_e + 0.5 o2_e -> gthox_e + h2o_e	0
+inorganic_oxic	hydrolysis	ATP	g	atp_g + h2o_g -> adp_g + pi_g + h_g	0
+inorganic_oxic	hydrolysis	ATP	l	atp_l + h2o_l -> adp_l + pi_l + h_l	0
+inorganic_oxic	hydrolysis	ATP	m	atp_m + h2o_m -> adp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	GTP	m	gtp_m + h2o_m -> gdp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	CTP	m	ctp_m + h2o_m -> cdp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	UTP	m	utp_m + h2o_m -> udp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	ITP	m	itp_m + h2o_m -> idp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	DATP	m	datp_m + h2o_m -> dadp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	DGTP	m	dgtp_m + h2o_m -> dgdp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	DCTP	m	dctp_m + h2o_m -> dcdp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	DTTP	m	dttp_m + h2o_m -> dtdp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	DUTP	m	dutp_m + h2o_m -> dudp_m + pi_m + h_m	0
+inorganic_oxic	hydrolysis	PPi	m	ppi_m + h2o_m -> 2 pi_m + h_m	0
+inorganic_oxic	hydrolysis	phosphocreatine	m	pcreat_m + h2o_m -> creat_m + pi_m	0
+inorganic_oxic	electron_drain	NADH	m	nadh_m -> nad_m + h_m	0
+inorganic_oxic	electron_supply	NADH	m	nad_m + h_m -> nadh_m	1000
+inorganic_oxic	oxygen_coupled_oxidation	NADH	m	nadh_m + h_m + 0.5 o2_m -> nad_m + h2o_m	0
+inorganic_oxic	electron_drain	NADPH	m	nadph_m -> nadp_m + h_m	0
+inorganic_oxic	electron_supply	NADPH	m	nadp_m + h_m -> nadph_m	1000
+inorganic_oxic	oxygen_coupled_oxidation	NADPH	m	nadph_m + h_m + 0.5 o2_m -> nadp_m + h2o_m	0
+inorganic_oxic	electron_drain	FADH2	m	fadh2_m -> fad_m + 2 h_m	0
+inorganic_oxic	electron_supply	FADH2	m	fad_m + 2 h_m -> fadh2_m	1000
+inorganic_oxic	oxygen_coupled_oxidation	FADH2	m	fadh2_m + 0.5 o2_m -> fad_m + h2o_m	0
+inorganic_oxic	electron_drain	ubiquinol	m	q10h2_m -> q10_m + 2 h_m	0
+inorganic_oxic	electron_supply	ubiquinol	m	q10_m + 2 h_m -> q10h2_m	839.426238
+inorganic_oxic	oxygen_coupled_oxidation	ubiquinol	m	q10h2_m + 0.5 o2_m -> q10_m + h2o_m	0
+inorganic_oxic	electron_drain	glutathione	m	2 gthrd_m -> gthox_m + 2 h_m	0
+inorganic_oxic	electron_supply	glutathione	m	gthox_m + 2 h_m -> 2 gthrd_m	1000
+inorganic_oxic	oxygen_coupled_oxidation	glutathione	m	2 gthrd_m + 0.5 o2_m -> gthox_m + h2o_m	0
+inorganic_oxic	electron_drain	cytochrome_c	m	2 focytC_m -> 2 ficytC_m	0
+inorganic_oxic	electron_supply	cytochrome_c	m	2 ficytC_m -> 2 focytC_m	1000
+inorganic_oxic	oxygen_coupled_oxidation	cytochrome_c	m	2 focytC_m + 2 h_m + 0.5 o2_m -> 2 ficytC_m + h2o_m	0
+inorganic_oxic	hydrolysis	ATP	n	atp_n + h2o_n -> adp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	GTP	n	gtp_n + h2o_n -> gdp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	CTP	n	ctp_n + h2o_n -> cdp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	UTP	n	utp_n + h2o_n -> udp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	ITP	n	itp_n + h2o_n -> idp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	DATP	n	datp_n + h2o_n -> dadp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	DGTP	n	dgtp_n + h2o_n -> dgdp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	DCTP	n	dctp_n + h2o_n -> dcdp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	DTTP	n	dttp_n + h2o_n -> dtdp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	DUTP	n	dutp_n + h2o_n -> dudp_n + pi_n + h_n	0
+inorganic_oxic	hydrolysis	PPi	n	ppi_n + h2o_n -> 2 pi_n + h_n	0
+inorganic_oxic	electron_drain	NADPH	n	nadph_n -> nadp_n + h_n	0
+inorganic_oxic	electron_supply	NADPH	n	nadp_n + h_n -> nadph_n	0
+inorganic_oxic	oxygen_coupled_oxidation	NADPH	n	nadph_n + h_n + 0.5 o2_n -> nadp_n + h2o_n	0
+inorganic_oxic	hydrolysis	ATP	r	atp_r + h2o_r -> adp_r + pi_r + h_r	0
+inorganic_oxic	hydrolysis	PPi	r	ppi_r + h2o_r -> 2 pi_r + h_r	0
+inorganic_oxic	electron_drain	NADH	r	nadh_r -> nad_r + h_r	0
+inorganic_oxic	electron_supply	NADH	r	nad_r + h_r -> nadh_r	1000
+inorganic_oxic	oxygen_coupled_oxidation	NADH	r	nadh_r + h_r + 0.5 o2_r -> nad_r + h2o_r	0
+inorganic_oxic	electron_drain	NADPH	r	nadph_r -> nadp_r + h_r	0
+inorganic_oxic	electron_supply	NADPH	r	nadp_r + h_r -> nadph_r	1000
+inorganic_oxic	oxygen_coupled_oxidation	NADPH	r	nadph_r + h_r + 0.5 o2_r -> nadp_r + h2o_r	0
+inorganic_oxic	electron_drain	FADH2	r	fadh2_r -> fad_r + 2 h_r	0
+inorganic_oxic	electron_supply	FADH2	r	fad_r + 2 h_r -> fadh2_r	1000
+inorganic_oxic	oxygen_coupled_oxidation	FADH2	r	fadh2_r + 0.5 o2_r -> fad_r + h2o_r	0
+inorganic_oxic	electron_drain	glutathione	r	2 gthrd_r -> gthox_r + 2 h_r	0
+inorganic_oxic	electron_supply	glutathione	r	gthox_r + 2 h_r -> 2 gthrd_r	500
+inorganic_oxic	oxygen_coupled_oxidation	glutathione	r	2 gthrd_r + 0.5 o2_r -> gthox_r + h2o_r	0
+inorganic_oxic	electron_drain	cytochrome_b5	r	2 focytb5_r -> 2 ficytb5_r	0
+inorganic_oxic	electron_supply	cytochrome_b5	r	2 ficytb5_r -> 2 focytb5_r	1000
+inorganic_oxic	oxygen_coupled_oxidation	cytochrome_b5	r	2 focytb5_r + 2 h_r + 0.5 o2_r -> 2 ficytb5_r + h2o_r	0
+inorganic_oxic	hydrolysis	ATP	x	atp_x + h2o_x -> adp_x + pi_x + h_x	0
+inorganic_oxic	hydrolysis	PPi	x	ppi_x + h2o_x -> 2 pi_x + h_x	0
+inorganic_oxic	electron_drain	NADH	x	nadh_x -> nad_x + h_x	0
+inorganic_oxic	electron_supply	NADH	x	nad_x + h_x -> nadh_x	1000
+inorganic_oxic	oxygen_coupled_oxidation	NADH	x	nadh_x + h_x + 0.5 o2_x -> nad_x + h2o_x	0
+inorganic_oxic	electron_drain	NADPH	x	nadph_x -> nadp_x + h_x	0
+inorganic_oxic	electron_supply	NADPH	x	nadp_x + h_x -> nadph_x	1000
+inorganic_oxic	oxygen_coupled_oxidation	NADPH	x	nadph_x + h_x + 0.5 o2_x -> nadp_x + h2o_x	0
+inorganic_oxic	electron_drain	FADH2	x	fadh2_x -> fad_x + 2 h_x	0
+inorganic_oxic	electron_supply	FADH2	x	fad_x + 2 h_x -> fadh2_x	1000
+inorganic_oxic	oxygen_coupled_oxidation	FADH2	x	fadh2_x + 0.5 o2_x -> fad_x + h2o_x	0
+inorganic_anoxic	hydrolysis	ATP	c	atp_c + h2o_c -> adp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	GTP	c	gtp_c + h2o_c -> gdp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	CTP	c	ctp_c + h2o_c -> cdp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	UTP	c	utp_c + h2o_c -> udp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	ITP	c	itp_c + h2o_c -> idp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	DATP	c	datp_c + h2o_c -> dadp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	DGTP	c	dgtp_c + h2o_c -> dgdp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	DCTP	c	dctp_c + h2o_c -> dcdp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	DTTP	c	dttp_c + h2o_c -> dtdp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	DUTP	c	dutp_c + h2o_c -> dudp_c + pi_c + h_c	0
+inorganic_anoxic	hydrolysis	PPi	c	ppi_c + h2o_c -> 2 pi_c + h_c	0
+inorganic_anoxic	hydrolysis	phosphocreatine	c	pcreat_c + h2o_c -> creat_c + pi_c	0
+inorganic_anoxic	electron_drain	NADH	c	nadh_c -> nad_c + h_c	0
+inorganic_anoxic	electron_supply	NADH	c	nad_c + h_c -> nadh_c	1000
+inorganic_anoxic	oxygen_coupled_oxidation	NADH	c	nadh_c + h_c + 0.5 o2_c -> nad_c + h2o_c	0
+inorganic_anoxic	electron_drain	NADPH	c	nadph_c -> nadp_c + h_c	0
+inorganic_anoxic	electron_supply	NADPH	c	nadp_c + h_c -> nadph_c	1000
+inorganic_anoxic	oxygen_coupled_oxidation	NADPH	c	nadph_c + h_c + 0.5 o2_c -> nadp_c + h2o_c	0
+inorganic_anoxic	electron_drain	FADH2	c	fadh2_c -> fad_c + 2 h_c	0
+inorganic_anoxic	electron_supply	FADH2	c	fad_c + 2 h_c -> fadh2_c	1000
+inorganic_anoxic	oxygen_coupled_oxidation	FADH2	c	fadh2_c + 0.5 o2_c -> fad_c + h2o_c	0
+inorganic_anoxic	electron_drain	ubiquinol	c	q10h2_c -> q10_c + 2 h_c	0
+inorganic_anoxic	electron_supply	ubiquinol	c	q10_c + 2 h_c -> q10h2_c	0
+inorganic_anoxic	oxygen_coupled_oxidation	ubiquinol	c	q10h2_c + 0.5 o2_c -> q10_c + h2o_c	0
+inorganic_anoxic	electron_drain	glutathione	c	2 gthrd_c -> gthox_c + 2 h_c	0
+inorganic_anoxic	electron_supply	glutathione	c	gthox_c + 2 h_c -> 2 gthrd_c	1000
+inorganic_anoxic	oxygen_coupled_oxidation	glutathione	c	2 gthrd_c + 0.5 o2_c -> gthox_c + h2o_c	0
+inorganic_anoxic	electron_drain	thioredoxin	c	trdrd_c -> trdox_c + 2 h_c	0
+inorganic_anoxic	electron_supply	thioredoxin	c	trdox_c + 2 h_c -> trdrd_c	0
+inorganic_anoxic	oxygen_coupled_oxidation	thioredoxin	c	trdrd_c + 0.5 o2_c -> trdox_c + h2o_c	0
+inorganic_anoxic	hydrolysis	ATP	e	atp_e + h2o_e -> adp_e + pi_e + h_e	0
+inorganic_anoxic	hydrolysis	GTP	e	gtp_e + h2o_e -> gdp_e + pi_e + h_e	0
+inorganic_anoxic	hydrolysis	CTP	e	ctp_e + h2o_e -> cdp_e + pi_e + h_e	1000
+inorganic_anoxic	hydrolysis	UTP	e	utp_e + h2o_e -> udp_e + pi_e + h_e	0
+inorganic_anoxic	hydrolysis	DTTP	e	dttp_e + h2o_e -> dtdp_e + pi_e + h_e	1000
+inorganic_anoxic	hydrolysis	PPi	e	ppi_e + h2o_e -> 2 pi_e + h_e	0
+inorganic_anoxic	electron_drain	ubiquinol	e	q10h2_e -> q10_e + 2 h_e	0
+inorganic_anoxic	electron_supply	ubiquinol	e	q10_e + 2 h_e -> q10h2_e	0
+inorganic_anoxic	oxygen_coupled_oxidation	ubiquinol	e	q10h2_e + 0.5 o2_e -> q10_e + h2o_e	0
+inorganic_anoxic	electron_drain	glutathione	e	2 gthrd_e -> gthox_e + 2 h_e	0
+inorganic_anoxic	electron_supply	glutathione	e	gthox_e + 2 h_e -> 2 gthrd_e	1000
+inorganic_anoxic	oxygen_coupled_oxidation	glutathione	e	2 gthrd_e + 0.5 o2_e -> gthox_e + h2o_e	0
+inorganic_anoxic	hydrolysis	ATP	g	atp_g + h2o_g -> adp_g + pi_g + h_g	0
+inorganic_anoxic	hydrolysis	ATP	l	atp_l + h2o_l -> adp_l + pi_l + h_l	0
+inorganic_anoxic	hydrolysis	ATP	m	atp_m + h2o_m -> adp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	GTP	m	gtp_m + h2o_m -> gdp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	CTP	m	ctp_m + h2o_m -> cdp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	UTP	m	utp_m + h2o_m -> udp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	ITP	m	itp_m + h2o_m -> idp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	DATP	m	datp_m + h2o_m -> dadp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	DGTP	m	dgtp_m + h2o_m -> dgdp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	DCTP	m	dctp_m + h2o_m -> dcdp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	DTTP	m	dttp_m + h2o_m -> dtdp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	DUTP	m	dutp_m + h2o_m -> dudp_m + pi_m + h_m	0
+inorganic_anoxic	hydrolysis	PPi	m	ppi_m + h2o_m -> 2 pi_m + h_m	0
+inorganic_anoxic	hydrolysis	phosphocreatine	m	pcreat_m + h2o_m -> creat_m + pi_m	0
+inorganic_anoxic	electron_drain	NADH	m	nadh_m -> nad_m + h_m	0
+inorganic_anoxic	electron_supply	NADH	m	nad_m + h_m -> nadh_m	1000
+inorganic_anoxic	oxygen_coupled_oxidation	NADH	m	nadh_m + h_m + 0.5 o2_m -> nad_m + h2o_m	0
+inorganic_anoxic	electron_drain	NADPH	m	nadph_m -> nadp_m + h_m	0
+inorganic_anoxic	electron_supply	NADPH	m	nadp_m + h_m -> nadph_m	1000
+inorganic_anoxic	oxygen_coupled_oxidation	NADPH	m	nadph_m + h_m + 0.5 o2_m -> nadp_m + h2o_m	0
+inorganic_anoxic	electron_drain	FADH2	m	fadh2_m -> fad_m + 2 h_m	0
+inorganic_anoxic	electron_supply	FADH2	m	fad_m + 2 h_m -> fadh2_m	1000
+inorganic_anoxic	oxygen_coupled_oxidation	FADH2	m	fadh2_m + 0.5 o2_m -> fad_m + h2o_m	0
+inorganic_anoxic	electron_drain	ubiquinol	m	q10h2_m -> q10_m + 2 h_m	0
+inorganic_anoxic	electron_supply	ubiquinol	m	q10_m + 2 h_m -> q10h2_m	0
+inorganic_anoxic	oxygen_coupled_oxidation	ubiquinol	m	q10h2_m + 0.5 o2_m -> q10_m + h2o_m	0
+inorganic_anoxic	electron_drain	glutathione	m	2 gthrd_m -> gthox_m + 2 h_m	0
+inorganic_anoxic	electron_supply	glutathione	m	gthox_m + 2 h_m -> 2 gthrd_m	1000
+inorganic_anoxic	oxygen_coupled_oxidation	glutathione	m	2 gthrd_m + 0.5 o2_m -> gthox_m + h2o_m	0
+inorganic_anoxic	electron_drain	cytochrome_c	m	2 focytC_m -> 2 ficytC_m	0
+inorganic_anoxic	electron_supply	cytochrome_c	m	2 ficytC_m -> 2 focytC_m	0
+inorganic_anoxic	oxygen_coupled_oxidation	cytochrome_c	m	2 focytC_m + 2 h_m + 0.5 o2_m -> 2 ficytC_m + h2o_m	0
+inorganic_anoxic	hydrolysis	ATP	n	atp_n + h2o_n -> adp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	GTP	n	gtp_n + h2o_n -> gdp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	CTP	n	ctp_n + h2o_n -> cdp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	UTP	n	utp_n + h2o_n -> udp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	ITP	n	itp_n + h2o_n -> idp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	DATP	n	datp_n + h2o_n -> dadp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	DGTP	n	dgtp_n + h2o_n -> dgdp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	DCTP	n	dctp_n + h2o_n -> dcdp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	DTTP	n	dttp_n + h2o_n -> dtdp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	DUTP	n	dutp_n + h2o_n -> dudp_n + pi_n + h_n	0
+inorganic_anoxic	hydrolysis	PPi	n	ppi_n + h2o_n -> 2 pi_n + h_n	0
+inorganic_anoxic	electron_drain	NADPH	n	nadph_n -> nadp_n + h_n	0
+inorganic_anoxic	electron_supply	NADPH	n	nadp_n + h_n -> nadph_n	0
+inorganic_anoxic	oxygen_coupled_oxidation	NADPH	n	nadph_n + h_n + 0.5 o2_n -> nadp_n + h2o_n	0
+inorganic_anoxic	hydrolysis	ATP	r	atp_r + h2o_r -> adp_r + pi_r + h_r	0
+inorganic_anoxic	hydrolysis	PPi	r	ppi_r + h2o_r -> 2 pi_r + h_r	0
+inorganic_anoxic	electron_drain	NADH	r	nadh_r -> nad_r + h_r	0
+inorganic_anoxic	electron_supply	NADH	r	nad_r + h_r -> nadh_r	1000
+inorganic_anoxic	oxygen_coupled_oxidation	NADH	r	nadh_r + h_r + 0.5 o2_r -> nad_r + h2o_r	0
+inorganic_anoxic	electron_drain	NADPH	r	nadph_r -> nadp_r + h_r	0
+inorganic_anoxic	electron_supply	NADPH	r	nadp_r + h_r -> nadph_r	1000
+inorganic_anoxic	oxygen_coupled_oxidation	NADPH	r	nadph_r + h_r + 0.5 o2_r -> nadp_r + h2o_r	0
+inorganic_anoxic	electron_drain	FADH2	r	fadh2_r -> fad_r + 2 h_r	0
+inorganic_anoxic	electron_supply	FADH2	r	fad_r + 2 h_r -> fadh2_r	1000
+inorganic_anoxic	oxygen_coupled_oxidation	FADH2	r	fadh2_r + 0.5 o2_r -> fad_r + h2o_r	0
+inorganic_anoxic	electron_drain	glutathione	r	2 gthrd_r -> gthox_r + 2 h_r	0
+inorganic_anoxic	electron_supply	glutathione	r	gthox_r + 2 h_r -> 2 gthrd_r	500
+inorganic_anoxic	oxygen_coupled_oxidation	glutathione	r	2 gthrd_r + 0.5 o2_r -> gthox_r + h2o_r	0
+inorganic_anoxic	electron_drain	cytochrome_b5	r	2 focytb5_r -> 2 ficytb5_r	0
+inorganic_anoxic	electron_supply	cytochrome_b5	r	2 ficytb5_r -> 2 focytb5_r	1000
+inorganic_anoxic	oxygen_coupled_oxidation	cytochrome_b5	r	2 focytb5_r + 2 h_r + 0.5 o2_r -> 2 ficytb5_r + h2o_r	0
+inorganic_anoxic	hydrolysis	ATP	x	atp_x + h2o_x -> adp_x + pi_x + h_x	0
+inorganic_anoxic	hydrolysis	PPi	x	ppi_x + h2o_x -> 2 pi_x + h_x	0
+inorganic_anoxic	electron_drain	NADH	x	nadh_x -> nad_x + h_x	0
+inorganic_anoxic	electron_supply	NADH	x	nad_x + h_x -> nadh_x	1000
+inorganic_anoxic	oxygen_coupled_oxidation	NADH	x	nadh_x + h_x + 0.5 o2_x -> nad_x + h2o_x	0
+inorganic_anoxic	electron_drain	NADPH	x	nadph_x -> nadp_x + h_x	0
+inorganic_anoxic	electron_supply	NADPH	x	nadp_x + h_x -> nadph_x	1000
+inorganic_anoxic	oxygen_coupled_oxidation	NADPH	x	nadph_x + h_x + 0.5 o2_x -> nadp_x + h2o_x	0
+inorganic_anoxic	electron_drain	FADH2	x	fadh2_x -> fad_x + 2 h_x	0
+inorganic_anoxic	electron_supply	FADH2	x	fad_x + 2 h_x -> fadh2_x	1000
+inorganic_anoxic	oxygen_coupled_oxidation	FADH2	x	fadh2_x + 0.5 o2_x -> fad_x + h2o_x	0
+carbon_free_oxic	hydrolysis	ATP	c	atp_c + h2o_c -> adp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	GTP	c	gtp_c + h2o_c -> gdp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	CTP	c	ctp_c + h2o_c -> cdp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	UTP	c	utp_c + h2o_c -> udp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	ITP	c	itp_c + h2o_c -> idp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	DATP	c	datp_c + h2o_c -> dadp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	DGTP	c	dgtp_c + h2o_c -> dgdp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	DCTP	c	dctp_c + h2o_c -> dcdp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	DTTP	c	dttp_c + h2o_c -> dtdp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	DUTP	c	dutp_c + h2o_c -> dudp_c + pi_c + h_c	0
+carbon_free_oxic	hydrolysis	PPi	c	ppi_c + h2o_c -> 2 pi_c + h_c	0
+carbon_free_oxic	hydrolysis	phosphocreatine	c	pcreat_c + h2o_c -> creat_c + pi_c	0
+carbon_free_oxic	electron_drain	NADH	c	nadh_c -> nad_c + h_c	0
+carbon_free_oxic	electron_supply	NADH	c	nad_c + h_c -> nadh_c	1000
+carbon_free_oxic	oxygen_coupled_oxidation	NADH	c	nadh_c + h_c + 0.5 o2_c -> nad_c + h2o_c	0
+carbon_free_oxic	electron_drain	NADPH	c	nadph_c -> nadp_c + h_c	0
+carbon_free_oxic	electron_supply	NADPH	c	nadp_c + h_c -> nadph_c	1000
+carbon_free_oxic	oxygen_coupled_oxidation	NADPH	c	nadph_c + h_c + 0.5 o2_c -> nadp_c + h2o_c	0
+carbon_free_oxic	electron_drain	FADH2	c	fadh2_c -> fad_c + 2 h_c	0
+carbon_free_oxic	electron_supply	FADH2	c	fad_c + 2 h_c -> fadh2_c	1000
+carbon_free_oxic	oxygen_coupled_oxidation	FADH2	c	fadh2_c + 0.5 o2_c -> fad_c + h2o_c	0
+carbon_free_oxic	electron_drain	ubiquinol	c	q10h2_c -> q10_c + 2 h_c	0
+carbon_free_oxic	electron_supply	ubiquinol	c	q10_c + 2 h_c -> q10h2_c	839.426238
+carbon_free_oxic	oxygen_coupled_oxidation	ubiquinol	c	q10h2_c + 0.5 o2_c -> q10_c + h2o_c	0
+carbon_free_oxic	electron_drain	glutathione	c	2 gthrd_c -> gthox_c + 2 h_c	0
+carbon_free_oxic	electron_supply	glutathione	c	gthox_c + 2 h_c -> 2 gthrd_c	1000
+carbon_free_oxic	oxygen_coupled_oxidation	glutathione	c	2 gthrd_c + 0.5 o2_c -> gthox_c + h2o_c	0
+carbon_free_oxic	electron_drain	thioredoxin	c	trdrd_c -> trdox_c + 2 h_c	0
+carbon_free_oxic	electron_supply	thioredoxin	c	trdox_c + 2 h_c -> trdrd_c	1000
+carbon_free_oxic	oxygen_coupled_oxidation	thioredoxin	c	trdrd_c + 0.5 o2_c -> trdox_c + h2o_c	0
+carbon_free_oxic	hydrolysis	ATP	e	atp_e + h2o_e -> adp_e + pi_e + h_e	0
+carbon_free_oxic	hydrolysis	GTP	e	gtp_e + h2o_e -> gdp_e + pi_e + h_e	0
+carbon_free_oxic	hydrolysis	CTP	e	ctp_e + h2o_e -> cdp_e + pi_e + h_e	1000
+carbon_free_oxic	hydrolysis	UTP	e	utp_e + h2o_e -> udp_e + pi_e + h_e	0
+carbon_free_oxic	hydrolysis	DTTP	e	dttp_e + h2o_e -> dtdp_e + pi_e + h_e	1000
+carbon_free_oxic	hydrolysis	PPi	e	ppi_e + h2o_e -> 2 pi_e + h_e	0
+carbon_free_oxic	electron_drain	ubiquinol	e	q10h2_e -> q10_e + 2 h_e	0
+carbon_free_oxic	electron_supply	ubiquinol	e	q10_e + 2 h_e -> q10h2_e	839.426238
+carbon_free_oxic	oxygen_coupled_oxidation	ubiquinol	e	q10h2_e + 0.5 o2_e -> q10_e + h2o_e	0
+carbon_free_oxic	electron_drain	glutathione	e	2 gthrd_e -> gthox_e + 2 h_e	0
+carbon_free_oxic	electron_supply	glutathione	e	gthox_e + 2 h_e -> 2 gthrd_e	1000
+carbon_free_oxic	oxygen_coupled_oxidation	glutathione	e	2 gthrd_e + 0.5 o2_e -> gthox_e + h2o_e	0
+carbon_free_oxic	hydrolysis	ATP	g	atp_g + h2o_g -> adp_g + pi_g + h_g	0
+carbon_free_oxic	hydrolysis	ATP	l	atp_l + h2o_l -> adp_l + pi_l + h_l	0
+carbon_free_oxic	hydrolysis	ATP	m	atp_m + h2o_m -> adp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	GTP	m	gtp_m + h2o_m -> gdp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	CTP	m	ctp_m + h2o_m -> cdp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	UTP	m	utp_m + h2o_m -> udp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	ITP	m	itp_m + h2o_m -> idp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	DATP	m	datp_m + h2o_m -> dadp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	DGTP	m	dgtp_m + h2o_m -> dgdp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	DCTP	m	dctp_m + h2o_m -> dcdp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	DTTP	m	dttp_m + h2o_m -> dtdp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	DUTP	m	dutp_m + h2o_m -> dudp_m + pi_m + h_m	0
+carbon_free_oxic	hydrolysis	PPi	m	ppi_m + h2o_m -> 2 pi_m + h_m	0
+carbon_free_oxic	hydrolysis	phosphocreatine	m	pcreat_m + h2o_m -> creat_m + pi_m	0
+carbon_free_oxic	electron_drain	NADH	m	nadh_m -> nad_m + h_m	0
+carbon_free_oxic	electron_supply	NADH	m	nad_m + h_m -> nadh_m	1000
+carbon_free_oxic	oxygen_coupled_oxidation	NADH	m	nadh_m + h_m + 0.5 o2_m -> nad_m + h2o_m	0
+carbon_free_oxic	electron_drain	NADPH	m	nadph_m -> nadp_m + h_m	0
+carbon_free_oxic	electron_supply	NADPH	m	nadp_m + h_m -> nadph_m	1000
+carbon_free_oxic	oxygen_coupled_oxidation	NADPH	m	nadph_m + h_m + 0.5 o2_m -> nadp_m + h2o_m	0
+carbon_free_oxic	electron_drain	FADH2	m	fadh2_m -> fad_m + 2 h_m	0
+carbon_free_oxic	electron_supply	FADH2	m	fad_m + 2 h_m -> fadh2_m	1000
+carbon_free_oxic	oxygen_coupled_oxidation	FADH2	m	fadh2_m + 0.5 o2_m -> fad_m + h2o_m	0
+carbon_free_oxic	electron_drain	ubiquinol	m	q10h2_m -> q10_m + 2 h_m	0
+carbon_free_oxic	electron_supply	ubiquinol	m	q10_m + 2 h_m -> q10h2_m	839.426238
+carbon_free_oxic	oxygen_coupled_oxidation	ubiquinol	m	q10h2_m + 0.5 o2_m -> q10_m + h2o_m	0
+carbon_free_oxic	electron_drain	glutathione	m	2 gthrd_m -> gthox_m + 2 h_m	0
+carbon_free_oxic	electron_supply	glutathione	m	gthox_m + 2 h_m -> 2 gthrd_m	1000
+carbon_free_oxic	oxygen_coupled_oxidation	glutathione	m	2 gthrd_m + 0.5 o2_m -> gthox_m + h2o_m	0
+carbon_free_oxic	electron_drain	cytochrome_c	m	2 focytC_m -> 2 ficytC_m	0
+carbon_free_oxic	electron_supply	cytochrome_c	m	2 ficytC_m -> 2 focytC_m	1000
+carbon_free_oxic	oxygen_coupled_oxidation	cytochrome_c	m	2 focytC_m + 2 h_m + 0.5 o2_m -> 2 ficytC_m + h2o_m	0
+carbon_free_oxic	hydrolysis	ATP	n	atp_n + h2o_n -> adp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	GTP	n	gtp_n + h2o_n -> gdp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	CTP	n	ctp_n + h2o_n -> cdp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	UTP	n	utp_n + h2o_n -> udp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	ITP	n	itp_n + h2o_n -> idp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	DATP	n	datp_n + h2o_n -> dadp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	DGTP	n	dgtp_n + h2o_n -> dgdp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	DCTP	n	dctp_n + h2o_n -> dcdp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	DTTP	n	dttp_n + h2o_n -> dtdp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	DUTP	n	dutp_n + h2o_n -> dudp_n + pi_n + h_n	0
+carbon_free_oxic	hydrolysis	PPi	n	ppi_n + h2o_n -> 2 pi_n + h_n	0
+carbon_free_oxic	electron_drain	NADPH	n	nadph_n -> nadp_n + h_n	0
+carbon_free_oxic	electron_supply	NADPH	n	nadp_n + h_n -> nadph_n	0
+carbon_free_oxic	oxygen_coupled_oxidation	NADPH	n	nadph_n + h_n + 0.5 o2_n -> nadp_n + h2o_n	0
+carbon_free_oxic	hydrolysis	ATP	r	atp_r + h2o_r -> adp_r + pi_r + h_r	0
+carbon_free_oxic	hydrolysis	PPi	r	ppi_r + h2o_r -> 2 pi_r + h_r	0
+carbon_free_oxic	electron_drain	NADH	r	nadh_r -> nad_r + h_r	0
+carbon_free_oxic	electron_supply	NADH	r	nad_r + h_r -> nadh_r	1000
+carbon_free_oxic	oxygen_coupled_oxidation	NADH	r	nadh_r + h_r + 0.5 o2_r -> nad_r + h2o_r	0
+carbon_free_oxic	electron_drain	NADPH	r	nadph_r -> nadp_r + h_r	0
+carbon_free_oxic	electron_supply	NADPH	r	nadp_r + h_r -> nadph_r	1000
+carbon_free_oxic	oxygen_coupled_oxidation	NADPH	r	nadph_r + h_r + 0.5 o2_r -> nadp_r + h2o_r	0
+carbon_free_oxic	electron_drain	FADH2	r	fadh2_r -> fad_r + 2 h_r	0
+carbon_free_oxic	electron_supply	FADH2	r	fad_r + 2 h_r -> fadh2_r	1000
+carbon_free_oxic	oxygen_coupled_oxidation	FADH2	r	fadh2_r + 0.5 o2_r -> fad_r + h2o_r	0
+carbon_free_oxic	electron_drain	glutathione	r	2 gthrd_r -> gthox_r + 2 h_r	0
+carbon_free_oxic	electron_supply	glutathione	r	gthox_r + 2 h_r -> 2 gthrd_r	500
+carbon_free_oxic	oxygen_coupled_oxidation	glutathione	r	2 gthrd_r + 0.5 o2_r -> gthox_r + h2o_r	0
+carbon_free_oxic	electron_drain	cytochrome_b5	r	2 focytb5_r -> 2 ficytb5_r	0
+carbon_free_oxic	electron_supply	cytochrome_b5	r	2 ficytb5_r -> 2 focytb5_r	1000
+carbon_free_oxic	oxygen_coupled_oxidation	cytochrome_b5	r	2 focytb5_r + 2 h_r + 0.5 o2_r -> 2 ficytb5_r + h2o_r	0
+carbon_free_oxic	hydrolysis	ATP	x	atp_x + h2o_x -> adp_x + pi_x + h_x	0
+carbon_free_oxic	hydrolysis	PPi	x	ppi_x + h2o_x -> 2 pi_x + h_x	0
+carbon_free_oxic	electron_drain	NADH	x	nadh_x -> nad_x + h_x	0
+carbon_free_oxic	electron_supply	NADH	x	nad_x + h_x -> nadh_x	1000
+carbon_free_oxic	oxygen_coupled_oxidation	NADH	x	nadh_x + h_x + 0.5 o2_x -> nad_x + h2o_x	0
+carbon_free_oxic	electron_drain	NADPH	x	nadph_x -> nadp_x + h_x	0
+carbon_free_oxic	electron_supply	NADPH	x	nadp_x + h_x -> nadph_x	1000
+carbon_free_oxic	oxygen_coupled_oxidation	NADPH	x	nadph_x + h_x + 0.5 o2_x -> nadp_x + h2o_x	0
+carbon_free_oxic	electron_drain	FADH2	x	fadh2_x -> fad_x + 2 h_x	0
+carbon_free_oxic	electron_supply	FADH2	x	fad_x + 2 h_x -> fadh2_x	1000
+carbon_free_oxic	oxygen_coupled_oxidation	FADH2	x	fadh2_x + 0.5 o2_x -> fad_x + h2o_x	0
+distributed	hydrolysis	ATP	c	atp_c + h2o_c -> adp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	GTP	c	gtp_c + h2o_c -> gdp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	CTP	c	ctp_c + h2o_c -> cdp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	UTP	c	utp_c + h2o_c -> udp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	ITP	c	itp_c + h2o_c -> idp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	DATP	c	datp_c + h2o_c -> dadp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	DGTP	c	dgtp_c + h2o_c -> dgdp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	DCTP	c	dctp_c + h2o_c -> dcdp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	DTTP	c	dttp_c + h2o_c -> dtdp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	DUTP	c	dutp_c + h2o_c -> dudp_c + pi_c + h_c	14.07537688
+distributed	hydrolysis	PPi	c	ppi_c + h2o_c -> 2 pi_c + h_c	15.07537688
+distributed	hydrolysis	phosphocreatine	c	pcreat_c + h2o_c -> creat_c + pi_c	14.07537688
+distributed	electron_drain	NADH	c	nadh_c -> nad_c + h_c	5.602
+distributed	electron_supply	NADH	c	nad_c + h_c -> nadh_c	1000
+distributed	oxygen_coupled_oxidation	NADH	c	nadh_c + h_c + 0.5 o2_c -> nad_c + h2o_c	5.602
+distributed	electron_drain	NADPH	c	nadph_c -> nadp_c + h_c	5.602
+distributed	electron_supply	NADPH	c	nadp_c + h_c -> nadph_c	1000
+distributed	oxygen_coupled_oxidation	NADPH	c	nadph_c + h_c + 0.5 o2_c -> nadp_c + h2o_c	5.602
+distributed	electron_drain	FADH2	c	fadh2_c -> fad_c + 2 h_c	5.602
+distributed	electron_supply	FADH2	c	fad_c + 2 h_c -> fadh2_c	1000
+distributed	oxygen_coupled_oxidation	FADH2	c	fadh2_c + 0.5 o2_c -> fad_c + h2o_c	5.602
+distributed	electron_drain	ubiquinol	c	q10h2_c -> q10_c + 2 h_c	7.157894737
+distributed	electron_supply	ubiquinol	c	q10_c + 2 h_c -> q10h2_c	839.6285498
+distributed	oxygen_coupled_oxidation	ubiquinol	c	q10h2_c + 0.5 o2_c -> q10_c + h2o_c	7.157894737
+distributed	electron_drain	glutathione	c	2 gthrd_c -> gthox_c + 2 h_c	5.602
+distributed	electron_supply	glutathione	c	gthox_c + 2 h_c -> 2 gthrd_c	1000
+distributed	oxygen_coupled_oxidation	glutathione	c	2 gthrd_c + 0.5 o2_c -> gthox_c + h2o_c	5.602
+distributed	electron_drain	thioredoxin	c	trdrd_c -> trdox_c + 2 h_c	5.602
+distributed	electron_supply	thioredoxin	c	trdox_c + 2 h_c -> trdrd_c	1000
+distributed	oxygen_coupled_oxidation	thioredoxin	c	trdrd_c + 0.5 o2_c -> trdox_c + h2o_c	5.602
+distributed	hydrolysis	ATP	e	atp_e + h2o_e -> adp_e + pi_e + h_e	4.691792295
+distributed	hydrolysis	GTP	e	gtp_e + h2o_e -> gdp_e + pi_e + h_e	0
+distributed	hydrolysis	CTP	e	ctp_e + h2o_e -> cdp_e + pi_e + h_e	1000
+distributed	hydrolysis	UTP	e	utp_e + h2o_e -> udp_e + pi_e + h_e	4.691792295
+distributed	hydrolysis	DTTP	e	dttp_e + h2o_e -> dtdp_e + pi_e + h_e	1000
+distributed	hydrolysis	PPi	e	ppi_e + h2o_e -> 2 pi_e + h_e	4.691792295
+distributed	electron_drain	ubiquinol	e	q10h2_e -> q10_e + 2 h_e	7.157894737
+distributed	electron_supply	ubiquinol	e	q10_e + 2 h_e -> q10h2_e	839.6285498
+distributed	oxygen_coupled_oxidation	ubiquinol	e	q10h2_e + 0.5 o2_e -> q10_e + h2o_e	7.157894737
+distributed	electron_drain	glutathione	e	2 gthrd_e -> gthox_e + 2 h_e	5.602
+distributed	electron_supply	glutathione	e	gthox_e + 2 h_e -> 2 gthrd_e	1000
+distributed	oxygen_coupled_oxidation	glutathione	e	2 gthrd_e + 0.5 o2_e -> gthox_e + h2o_e	5.602
+distributed	hydrolysis	ATP	g	atp_g + h2o_g -> adp_g + pi_g + h_g	14.07537688
+distributed	hydrolysis	ATP	l	atp_l + h2o_l -> adp_l + pi_l + h_l	14.07537688
+distributed	hydrolysis	ATP	m	atp_m + h2o_m -> adp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	GTP	m	gtp_m + h2o_m -> gdp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	CTP	m	ctp_m + h2o_m -> cdp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	UTP	m	utp_m + h2o_m -> udp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	ITP	m	itp_m + h2o_m -> idp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	DATP	m	datp_m + h2o_m -> dadp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	DGTP	m	dgtp_m + h2o_m -> dgdp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	DCTP	m	dctp_m + h2o_m -> dcdp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	DTTP	m	dttp_m + h2o_m -> dtdp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	DUTP	m	dutp_m + h2o_m -> dudp_m + pi_m + h_m	14.07537688
+distributed	hydrolysis	PPi	m	ppi_m + h2o_m -> 2 pi_m + h_m	15.07537688
+distributed	hydrolysis	phosphocreatine	m	pcreat_m + h2o_m -> creat_m + pi_m	14.07537688
+distributed	electron_drain	NADH	m	nadh_m -> nad_m + h_m	5.602
+distributed	electron_supply	NADH	m	nad_m + h_m -> nadh_m	1000
+distributed	oxygen_coupled_oxidation	NADH	m	nadh_m + h_m + 0.5 o2_m -> nad_m + h2o_m	5.602
+distributed	electron_drain	NADPH	m	nadph_m -> nadp_m + h_m	5.602
+distributed	electron_supply	NADPH	m	nadp_m + h_m -> nadph_m	1000
+distributed	oxygen_coupled_oxidation	NADPH	m	nadph_m + h_m + 0.5 o2_m -> nadp_m + h2o_m	5.602
+distributed	electron_drain	FADH2	m	fadh2_m -> fad_m + 2 h_m	5.602
+distributed	electron_supply	FADH2	m	fad_m + 2 h_m -> fadh2_m	1000
+distributed	oxygen_coupled_oxidation	FADH2	m	fadh2_m + 0.5 o2_m -> fad_m + h2o_m	5.602
+distributed	electron_drain	ubiquinol	m	q10h2_m -> q10_m + 2 h_m	7.157894737
+distributed	electron_supply	ubiquinol	m	q10_m + 2 h_m -> q10h2_m	839.6285498
+distributed	oxygen_coupled_oxidation	ubiquinol	m	q10h2_m + 0.5 o2_m -> q10_m + h2o_m	7.157894737
+distributed	electron_drain	glutathione	m	2 gthrd_m -> gthox_m + 2 h_m	5.602
+distributed	electron_supply	glutathione	m	gthox_m + 2 h_m -> 2 gthrd_m	1000
+distributed	oxygen_coupled_oxidation	glutathione	m	2 gthrd_m + 0.5 o2_m -> gthox_m + h2o_m	5.602
+distributed	electron_drain	cytochrome_c	m	2 focytC_m -> 2 ficytC_m	9.066666667
+distributed	electron_supply	cytochrome_c	m	2 ficytC_m -> 2 focytC_m	1000
+distributed	oxygen_coupled_oxidation	cytochrome_c	m	2 focytC_m + 2 h_m + 0.5 o2_m -> 2 ficytC_m + h2o_m	9.066666667
+distributed	hydrolysis	ATP	n	atp_n + h2o_n -> adp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	GTP	n	gtp_n + h2o_n -> gdp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	CTP	n	ctp_n + h2o_n -> cdp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	UTP	n	utp_n + h2o_n -> udp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	ITP	n	itp_n + h2o_n -> idp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	DATP	n	datp_n + h2o_n -> dadp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	DGTP	n	dgtp_n + h2o_n -> dgdp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	DCTP	n	dctp_n + h2o_n -> dcdp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	DTTP	n	dttp_n + h2o_n -> dtdp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	DUTP	n	dutp_n + h2o_n -> dudp_n + pi_n + h_n	14.07537688
+distributed	hydrolysis	PPi	n	ppi_n + h2o_n -> 2 pi_n + h_n	15.07537688
+distributed	electron_drain	NADPH	n	nadph_n -> nadp_n + h_n	5.602
+distributed	electron_supply	NADPH	n	nadp_n + h_n -> nadph_n	0.07476795888
+distributed	oxygen_coupled_oxidation	NADPH	n	nadph_n + h_n + 0.5 o2_n -> nadp_n + h2o_n	5.602
+distributed	hydrolysis	ATP	r	atp_r + h2o_r -> adp_r + pi_r + h_r	14.07537688
+distributed	hydrolysis	PPi	r	ppi_r + h2o_r -> 2 pi_r + h_r	15.07537688
+distributed	electron_drain	NADH	r	nadh_r -> nad_r + h_r	5.602
+distributed	electron_supply	NADH	r	nad_r + h_r -> nadh_r	1000
+distributed	oxygen_coupled_oxidation	NADH	r	nadh_r + h_r + 0.5 o2_r -> nad_r + h2o_r	5.602
+distributed	electron_drain	NADPH	r	nadph_r -> nadp_r + h_r	5.602
+distributed	electron_supply	NADPH	r	nadp_r + h_r -> nadph_r	1000
+distributed	oxygen_coupled_oxidation	NADPH	r	nadph_r + h_r + 0.5 o2_r -> nadp_r + h2o_r	5.602
+distributed	electron_drain	FADH2	r	fadh2_r -> fad_r + 2 h_r	5.602
+distributed	electron_supply	FADH2	r	fad_r + 2 h_r -> fadh2_r	1000
+distributed	oxygen_coupled_oxidation	FADH2	r	fadh2_r + 0.5 o2_r -> fad_r + h2o_r	5.602
+distributed	electron_drain	glutathione	r	2 gthrd_r -> gthox_r + 2 h_r	5.602
+distributed	electron_supply	glutathione	r	gthox_r + 2 h_r -> 2 gthrd_r	500.0909091
+distributed	oxygen_coupled_oxidation	glutathione	r	2 gthrd_r + 0.5 o2_r -> gthox_r + h2o_r	5.602
+distributed	electron_drain	cytochrome_b5	r	2 focytb5_r -> 2 ficytb5_r	5.602
+distributed	electron_supply	cytochrome_b5	r	2 ficytb5_r -> 2 focytb5_r	1000
+distributed	oxygen_coupled_oxidation	cytochrome_b5	r	2 focytb5_r + 2 h_r + 0.5 o2_r -> 2 ficytb5_r + h2o_r	5.602
+distributed	hydrolysis	ATP	x	atp_x + h2o_x -> adp_x + pi_x + h_x	14.07537688
+distributed	hydrolysis	PPi	x	ppi_x + h2o_x -> 2 pi_x + h_x	15.07537688
+distributed	electron_drain	NADH	x	nadh_x -> nad_x + h_x	5.602
+distributed	electron_supply	NADH	x	nad_x + h_x -> nadh_x	1000
+distributed	oxygen_coupled_oxidation	NADH	x	nadh_x + h_x + 0.5 o2_x -> nad_x + h2o_x	5.602
+distributed	electron_drain	NADPH	x	nadph_x -> nadp_x + h_x	5.602
+distributed	electron_supply	NADPH	x	nadp_x + h_x -> nadph_x	1000
+distributed	oxygen_coupled_oxidation	NADPH	x	nadph_x + h_x + 0.5 o2_x -> nadp_x + h2o_x	5.602
+distributed	electron_drain	FADH2	x	fadh2_x -> fad_x + 2 h_x	5.602
+distributed	electron_supply	FADH2	x	fad_x + 2 h_x -> fadh2_x	1000
+distributed	oxygen_coupled_oxidation	FADH2	x	fadh2_x + 0.5 o2_x -> fad_x + h2o_x	5.602
+glucose_control	hydrolysis	ATP	c	atp_c + h2o_c -> adp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	GTP	c	gtp_c + h2o_c -> gdp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	CTP	c	ctp_c + h2o_c -> cdp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	UTP	c	utp_c + h2o_c -> udp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	ITP	c	itp_c + h2o_c -> idp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	DATP	c	datp_c + h2o_c -> dadp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	DGTP	c	dgtp_c + h2o_c -> dgdp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	DCTP	c	dctp_c + h2o_c -> dcdp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	DTTP	c	dttp_c + h2o_c -> dtdp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	DUTP	c	dutp_c + h2o_c -> dudp_c + pi_c + h_c	34.15075377
+glucose_control	hydrolysis	PPi	c	ppi_c + h2o_c -> 2 pi_c + h_c	34.15075377
+glucose_control	hydrolysis	phosphocreatine	c	pcreat_c + h2o_c -> creat_c + pi_c	34.15075377
+glucose_control	electron_drain	NADH	c	nadh_c -> nad_c + h_c	12.69565217
+glucose_control	electron_supply	NADH	c	nad_c + h_c -> nadh_c	1000
+glucose_control	oxygen_coupled_oxidation	NADH	c	nadh_c + h_c + 0.5 o2_c -> nad_c + h2o_c	12.69565217
+glucose_control	electron_drain	NADPH	c	nadph_c -> nadp_c + h_c	12.69565217
+glucose_control	electron_supply	NADPH	c	nadp_c + h_c -> nadph_c	1000
+glucose_control	oxygen_coupled_oxidation	NADPH	c	nadph_c + h_c + 0.5 o2_c -> nadp_c + h2o_c	12.69565217
+glucose_control	electron_drain	FADH2	c	fadh2_c -> fad_c + 2 h_c	12.69565217
+glucose_control	electron_supply	FADH2	c	fad_c + 2 h_c -> fadh2_c	1000
+glucose_control	oxygen_coupled_oxidation	FADH2	c	fadh2_c + 0.5 o2_c -> fad_c + h2o_c	12.69565217
+glucose_control	electron_drain	ubiquinol	c	q10h2_c -> q10_c + 2 h_c	15.36842105
+glucose_control	electron_supply	ubiquinol	c	q10_c + 2 h_c -> q10h2_c	839.8606132
+glucose_control	oxygen_coupled_oxidation	ubiquinol	c	q10h2_c + 0.5 o2_c -> q10_c + h2o_c	15.36842105
+glucose_control	electron_drain	glutathione	c	2 gthrd_c -> gthox_c + 2 h_c	12.69565217
+glucose_control	electron_supply	glutathione	c	gthox_c + 2 h_c -> 2 gthrd_c	1000
+glucose_control	oxygen_coupled_oxidation	glutathione	c	2 gthrd_c + 0.5 o2_c -> gthox_c + h2o_c	12.69565217
+glucose_control	electron_drain	thioredoxin	c	trdrd_c -> trdox_c + 2 h_c	12.69565217
+glucose_control	electron_supply	thioredoxin	c	trdox_c + 2 h_c -> trdrd_c	1000
+glucose_control	oxygen_coupled_oxidation	thioredoxin	c	trdrd_c + 0.5 o2_c -> trdox_c + h2o_c	12.69565217
+glucose_control	hydrolysis	ATP	e	atp_e + h2o_e -> adp_e + pi_e + h_e	11.38358459
+glucose_control	hydrolysis	GTP	e	gtp_e + h2o_e -> gdp_e + pi_e + h_e	0
+glucose_control	hydrolysis	CTP	e	ctp_e + h2o_e -> cdp_e + pi_e + h_e	1000
+glucose_control	hydrolysis	UTP	e	utp_e + h2o_e -> udp_e + pi_e + h_e	11.38358459
+glucose_control	hydrolysis	DTTP	e	dttp_e + h2o_e -> dtdp_e + pi_e + h_e	1000
+glucose_control	hydrolysis	PPi	e	ppi_e + h2o_e -> 2 pi_e + h_e	11.38358459
+glucose_control	electron_drain	ubiquinol	e	q10h2_e -> q10_e + 2 h_e	15.36842105
+glucose_control	electron_supply	ubiquinol	e	q10_e + 2 h_e -> q10h2_e	839.8606132
+glucose_control	oxygen_coupled_oxidation	ubiquinol	e	q10h2_e + 0.5 o2_e -> q10_e + h2o_e	15.36842105
+glucose_control	electron_drain	glutathione	e	2 gthrd_e -> gthox_e + 2 h_e	12.69565217
+glucose_control	electron_supply	glutathione	e	gthox_e + 2 h_e -> 2 gthrd_e	1000
+glucose_control	oxygen_coupled_oxidation	glutathione	e	2 gthrd_e + 0.5 o2_e -> gthox_e + h2o_e	12.69565217
+glucose_control	hydrolysis	ATP	g	atp_g + h2o_g -> adp_g + pi_g + h_g	34.15075377
+glucose_control	hydrolysis	ATP	l	atp_l + h2o_l -> adp_l + pi_l + h_l	34.15075377
+glucose_control	hydrolysis	ATP	m	atp_m + h2o_m -> adp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	GTP	m	gtp_m + h2o_m -> gdp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	CTP	m	ctp_m + h2o_m -> cdp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	UTP	m	utp_m + h2o_m -> udp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	ITP	m	itp_m + h2o_m -> idp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	DATP	m	datp_m + h2o_m -> dadp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	DGTP	m	dgtp_m + h2o_m -> dgdp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	DCTP	m	dctp_m + h2o_m -> dcdp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	DTTP	m	dttp_m + h2o_m -> dtdp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	DUTP	m	dutp_m + h2o_m -> dudp_m + pi_m + h_m	34.15075377
+glucose_control	hydrolysis	PPi	m	ppi_m + h2o_m -> 2 pi_m + h_m	34.15075377
+glucose_control	hydrolysis	phosphocreatine	m	pcreat_m + h2o_m -> creat_m + pi_m	34.15075377
+glucose_control	electron_drain	NADH	m	nadh_m -> nad_m + h_m	12.69565217
+glucose_control	electron_supply	NADH	m	nad_m + h_m -> nadh_m	1000
+glucose_control	oxygen_coupled_oxidation	NADH	m	nadh_m + h_m + 0.5 o2_m -> nad_m + h2o_m	12.69565217
+glucose_control	electron_drain	NADPH	m	nadph_m -> nadp_m + h_m	12.69565217
+glucose_control	electron_supply	NADPH	m	nadp_m + h_m -> nadph_m	1000
+glucose_control	oxygen_coupled_oxidation	NADPH	m	nadph_m + h_m + 0.5 o2_m -> nadp_m + h2o_m	12.69565217
+glucose_control	electron_drain	FADH2	m	fadh2_m -> fad_m + 2 h_m	12.69565217
+glucose_control	electron_supply	FADH2	m	fad_m + 2 h_m -> fadh2_m	1000
+glucose_control	oxygen_coupled_oxidation	FADH2	m	fadh2_m + 0.5 o2_m -> fad_m + h2o_m	12.69565217
+glucose_control	electron_drain	ubiquinol	m	q10h2_m -> q10_m + 2 h_m	15.36842105
+glucose_control	electron_supply	ubiquinol	m	q10_m + 2 h_m -> q10h2_m	839.8606132
+glucose_control	oxygen_coupled_oxidation	ubiquinol	m	q10h2_m + 0.5 o2_m -> q10_m + h2o_m	15.36842105
+glucose_control	electron_drain	glutathione	m	2 gthrd_m -> gthox_m + 2 h_m	12.69565217
+glucose_control	electron_supply	glutathione	m	gthox_m + 2 h_m -> 2 gthrd_m	1000
+glucose_control	oxygen_coupled_oxidation	glutathione	m	2 gthrd_m + 0.5 o2_m -> gthox_m + h2o_m	12.69565217
+glucose_control	electron_drain	cytochrome_c	m	2 focytC_m -> 2 ficytC_m	19.46666667
+glucose_control	electron_supply	cytochrome_c	m	2 ficytC_m -> 2 focytC_m	1000
+glucose_control	oxygen_coupled_oxidation	cytochrome_c	m	2 focytC_m + 2 h_m + 0.5 o2_m -> 2 ficytC_m + h2o_m	19.46666667
+glucose_control	hydrolysis	ATP	n	atp_n + h2o_n -> adp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	GTP	n	gtp_n + h2o_n -> gdp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	CTP	n	ctp_n + h2o_n -> cdp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	UTP	n	utp_n + h2o_n -> udp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	ITP	n	itp_n + h2o_n -> idp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	DATP	n	datp_n + h2o_n -> dadp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	DGTP	n	dgtp_n + h2o_n -> dgdp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	DCTP	n	dctp_n + h2o_n -> dcdp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	DTTP	n	dttp_n + h2o_n -> dtdp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	DUTP	n	dutp_n + h2o_n -> dudp_n + pi_n + h_n	34.15075377
+glucose_control	hydrolysis	PPi	n	ppi_n + h2o_n -> 2 pi_n + h_n	34.15075377
+glucose_control	electron_drain	NADPH	n	nadph_n -> nadp_n + h_n	12.69565217
+glucose_control	electron_supply	NADPH	n	nadp_n + h_n -> nadph_n	0.1762581998
+glucose_control	oxygen_coupled_oxidation	NADPH	n	nadph_n + h_n + 0.5 o2_n -> nadp_n + h2o_n	12.69565217
+glucose_control	hydrolysis	ATP	r	atp_r + h2o_r -> adp_r + pi_r + h_r	34.15075377
+glucose_control	hydrolysis	PPi	r	ppi_r + h2o_r -> 2 pi_r + h_r	34.15075377
+glucose_control	electron_drain	NADH	r	nadh_r -> nad_r + h_r	12.69565217
+glucose_control	electron_supply	NADH	r	nad_r + h_r -> nadh_r	1000
+glucose_control	oxygen_coupled_oxidation	NADH	r	nadh_r + h_r + 0.5 o2_r -> nad_r + h2o_r	12.69565217
+glucose_control	electron_drain	NADPH	r	nadph_r -> nadp_r + h_r	12.69565217
+glucose_control	electron_supply	NADPH	r	nadp_r + h_r -> nadph_r	1000
+glucose_control	oxygen_coupled_oxidation	NADPH	r	nadph_r + h_r + 0.5 o2_r -> nadp_r + h2o_r	12.69565217
+glucose_control	electron_drain	FADH2	r	fadh2_r -> fad_r + 2 h_r	12.69565217
+glucose_control	electron_supply	FADH2	r	fad_r + 2 h_r -> fadh2_r	1000
+glucose_control	oxygen_coupled_oxidation	FADH2	r	fadh2_r + 0.5 o2_r -> fad_r + h2o_r	12.69565217
+glucose_control	electron_drain	glutathione	r	2 gthrd_r -> gthox_r + 2 h_r	12.69565217
+glucose_control	electron_supply	glutathione	r	gthox_r + 2 h_r -> 2 gthrd_r	500.2727273
+glucose_control	oxygen_coupled_oxidation	glutathione	r	2 gthrd_r + 0.5 o2_r -> gthox_r + h2o_r	12.69565217
+glucose_control	electron_drain	cytochrome_b5	r	2 focytb5_r -> 2 ficytb5_r	12.69565217
+glucose_control	electron_supply	cytochrome_b5	r	2 ficytb5_r -> 2 focytb5_r	1000
+glucose_control	oxygen_coupled_oxidation	cytochrome_b5	r	2 focytb5_r + 2 h_r + 0.5 o2_r -> 2 ficytb5_r + h2o_r	12.69565217
+glucose_control	hydrolysis	ATP	x	atp_x + h2o_x -> adp_x + pi_x + h_x	34.15075377
+glucose_control	hydrolysis	PPi	x	ppi_x + h2o_x -> 2 pi_x + h_x	34.15075377
+glucose_control	electron_drain	NADH	x	nadh_x -> nad_x + h_x	12.69565217
+glucose_control	electron_supply	NADH	x	nad_x + h_x -> nadh_x	1000
+glucose_control	oxygen_coupled_oxidation	NADH	x	nadh_x + h_x + 0.5 o2_x -> nad_x + h2o_x	12.69565217
+glucose_control	electron_drain	NADPH	x	nadph_x -> nadp_x + h_x	12.69565217
+glucose_control	electron_supply	NADPH	x	nadp_x + h_x -> nadph_x	1000
+glucose_control	oxygen_coupled_oxidation	NADPH	x	nadph_x + h_x + 0.5 o2_x -> nadp_x + h2o_x	12.69565217
+glucose_control	electron_drain	FADH2	x	fadh2_x -> fad_x + 2 h_x	12.69565217
+glucose_control	electron_supply	FADH2	x	fad_x + 2 h_x -> fadh2_x	1000
+glucose_control	oxygen_coupled_oxidation	FADH2	x	fadh2_x + 0.5 o2_x -> fad_x + h2o_x	12.69565217

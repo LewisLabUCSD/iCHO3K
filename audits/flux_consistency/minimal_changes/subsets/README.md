@@ -1,0 +1,17 @@
+# Minimum deletion sets for the two original diagnostic assays
+
+Of the six flagged C22/C24 lipid reactions, the unique smallest deletion set preventing production of α-linolenate (ALA), EPA and DHA from glucose is **`HACD224` and `ACACT224n6p`**. All 64 combinations were tested. All six single deletions still permitted all three products. Sixteen combinations passed, all containing the required pair. [64 deletion combinations with product maxima](lipid_subsets.tsv)
+
+Extending the candidates to all eight flagged reactions and requiring ATP maintenance to be zero in the anoxic glucose oxidation-only assay gives **two smallest sets of three reactions**. Each contains the lipid pair, plus either `HMR_3321` or `RE1519X`. All 256 subsets and all four individual objectives were evaluated at steady state. Forty-eight subsets passed. The largest difference between Gurobi and an independent SciPy HiGHS run on the 192 common lipid-only optima was 1.93 × 10⁻¹² mmol gDW⁻¹ h⁻¹. This proof of minimality applies within the eight candidates for these four objectives. A deletion that passes these objectives can still allow other incorrect chemistry or disable a physiological activity. [256 deletion combinations](eight_subsets.tsv)
+
+## Fatty-acid precursor controls
+
+With the two-reaction lipid deletion, 1 unit of supplied ALA supports up to 1 unit each of EPA or DHA, when optimized individually. However, 1 unit of linoleate (C18:2 n−6) also supports up to 1 ALA, EPA or DHA. Removing all six C22/C24 reactions gives the same outcome. The published isotope work used distinguishable n−3 and n−6 precursors to study the respective products. The values here are stoichiometric ceilings with glucose present. [Precursor control values](precursor_controls.tsv) · [In vivo isotope tracing](https://pubmed.ncbi.nlm.nih.gov/15930514/)
+
+Two independent model reactions account for the residual n−6→n−3 capacities in these tests. `r1169` esterifies γ-linolenoyl-CoA into the metabolite annotated as a cholesteryl **α**-linolenate ester. `r1181` then releases α-linolenate. When `r1169` is blocked, `FAOXC2252053x` instead shortens docosa-4,7,10,13,16-pentaenoyl-CoA (C22:5 n−6) into eicosapentaenoyl-CoA (C20:5 n−3). Both problem reactions carry forward flux and are already irreversible. [Two reaction-level flux witnesses](linoleate_witness.tsv)
+
+Removing `r1169` and `FAOXC2252053x` together clears all three n−3 readouts on glucose or glucose plus linoleate while preserving the ALA-fed controls. This holds on the original network, on the two-deletion background and on the six-deletion background. Either diagnostic removal alone leaves n−6→n−3 flux available. Formal equation-level corrections can preserve the activities of both enzymes. The two substitutions alone leave the original six molecular-formula discrepancies open. [Cross-checks on three model backgrounds](linoleate_controls.tsv)
+
+## Reproduction
+
+Run `python -B lipid_subsets.py` and `python -B linoleate_controls.py` using SciPy and NumPy, and `python -B eight_subsets.py` using gurobipy with a full-size license. The scripts import the same network and medium definitions as the earlier audits. All models are changed in memory. Absolute fluxes ≤10⁻⁷ count as zero. Each lipid demand is the only additional open demand in its solve. [Glucose medium](../../phenotypes/audit_phenotypes.py) · [LP implementation](../../cycles/network_lp.py)

@@ -1,0 +1,8 @@
+reaction	sealed_max_ATPM	WT_max_growth_h	formula	lower_bound	upper_bound	Rxns_row	Attributes_row	missing_from_release	identical_release_ids	opposite_release_ids	sealed_max_forward	sealed_unit_forward_cycle	WT_growth_delta_h	WT_max_forward_any_growth	WT_max_forward_at_max_growth
+baseline	2.2737367544323206e-13	0.018072619468779416													
+ACONTm	-0.0	0.01807261946911566	cit_m <=> icit_m	-1000.0	1000.0	242	242				1000.0	ACONTam=-1|ACONTbm=1|ACONTm=1	3.3624492079553647e-13	1000.0	1000.0
+ICDHxm	-0.0	0.01807261946821551	icit_m + nad_m --> akg_m + co2_m + nadh_m	0.0	1000.0	248	248				1000.0	ICDHyrm=-1|r0525=-1|SACCD4m=1|ICDHxm=1	-5.639065603357807e-13	1000.0	1000.0
+OIVD1m	2.2737367544323206e-13	0.018072619468779416	4mop_m + coa_m + nad_m --> co2_m + ivcoa_m + nadh_m	0.0	1000.0	9429	9429	ivcoa_m			-0.0		0.0	-0.0	-0.0
+OIVD2m	-0.0	0.01807261946880933	3mob_m + coa_m + nad_m --> co2_m + ibcoa_m + nadh_m	0.0	1000.0	9430	9430				-0.0		2.991357161974406e-14	0.02239486142389069	0.01783800078897002
+OIVD3m	2.2737367544323206e-13	0.018072619468779416	3mop_m + coa_m + nad_m --> 2mbcoa_m + co2_m + nadh_m	0.0	1000.0	9431	9431	2mbcoa_m			-0.0		0.0	-0.0	-0.0
+2OXOADOXm	-0.0	0.01807261946830162	2oxoadp_m + coa_m + nad_m --> co2_m + glutcoa_m + nadh_m	0.0	1000.0	9331	9331	glutcoa_m			-0.0		-4.77794886988292e-13	-0.0	-0.0

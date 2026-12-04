@@ -1,0 +1,5 @@
+assay	single_negative	tested_pairs	positive_pairs	negative_pairs	group_and_pair_LPs
+sealed_ATPM	104	5356	4	5352	691
+sealed_glucose	127	8001	23	7978	860
+C_free_glucose_export	125	7750	36	7714	766
+masked_inorganic_peroxide	90	4005	2	4003	631

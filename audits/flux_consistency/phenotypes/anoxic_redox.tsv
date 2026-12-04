@@ -1,0 +1,7 @@
+assay	status	ATP_maintenance	blocked_reactions
+aerobic_glucose	optimal	341.507537688	0
+anoxic_glucose	optimal	40.0	0
+anoxic_oxidation_only	optimal	40.0	0
+anoxic_oxidation_no_HMR_3321	optimal	0.0	1
+anoxic_oxidation_no_RE1519X	optimal	-0.0	1
+anoxic_oxidation_excluding_concrete_imbalances	optimal	-0.0	112

@@ -4446,13 +4446,6 @@
 "formula":"C43H66N7O17P3S"
 },
 {
-"id":"CE4855_r",
-"name":"all-cis-12,15,18,21-tetracosatetraenoyl-coa",
-"compartment":"r",
-"charge":-4,
-"formula":"C45H70N7O17P3S"
-},
-{
 "id":"dlnlcgcoa_r",
 "name":"dihomo-gamma-linolenyl coenzyme a",
 "compartment":"r",
@@ -14904,20 +14897,6 @@
 "formula":"C29H49NO4"
 },
 {
-"id":"M00316_c",
-"name":"12z,15z,18z,21z-tetracosatetraenoylcarnitine",
-"compartment":"c",
-"charge":0,
-"formula":"C31H53NO4"
-},
-{
-"id":"M00316_r",
-"name":"12z,15z,18z,21z-tetracosatetraenoylcarnitine",
-"compartment":"r",
-"charge":0,
-"formula":"C31H53NO4"
-},
-{
 "id":"lnlncgcrn_r",
 "name":"gamma-linolenoylcarnitine",
 "compartment":"r",
@@ -22471,13 +22450,6 @@
 "formula":"C43H64N7O17P3S"
 },
 {
-"id":"CE5157_m",
-"name":"3(s)-hydroxy-cis-15-tetracosaenoyl-coa",
-"compartment":"m",
-"charge":-4,
-"formula":"C45H76N7O18P3S"
-},
-{
 "id":"CE4835_x",
 "name":"2e,7z,10z,13z,16z-docosapentaenoyl-coa",
 "compartment":"x",
@@ -22520,25 +22492,11 @@
 "formula":"C43H64N7O18P3S"
 },
 {
-"id":"c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_m",
-"name":"(2E,4Z,7Z,10Z,13Z,16Z,19Z)-docosaheptaenoyl-coenzyme A",
-"compartment":"m",
-"charge":-4,
-"formula":"C43H60N7O17P3S"
-},
-{
 "id":"CE4831_m",
 "name":"3(s)-hydroxy-docosa-7,10,13,16-all-cis-tetraenoyl-coa",
 "compartment":"m",
 "charge":-4,
 "formula":"C43H66N7O18P3S"
-},
-{
-"id":"c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_x",
-"name":"(2E,4Z,7Z,10Z,13Z,16Z,19Z)-docosaheptaenoyl-coenzyme A",
-"compartment":"x",
-"charge":-4,
-"formula":"C43H60N7O17P3S"
 },
 {
 "id":"CE4831_x",
@@ -22569,25 +22527,11 @@
 "formula":"C45H68N7O17P3S"
 },
 {
-"id":"CE4849_m",
-"name":"3(s)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa",
-"compartment":"m",
-"charge":-4,
-"formula":"C45H70N7O18P3S"
-},
-{
 "id":"CE4830_x",
 "name":"2-trans-9,12,15,18-all-cis-tetracosapentaenoyl-coa",
 "compartment":"x",
 "charge":-4,
 "formula":"C45H68N7O17P3S"
-},
-{
-"id":"CE4849_x",
-"name":"3(s)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa",
-"compartment":"x",
-"charge":-4,
-"formula":"C45H70N7O18P3S"
 },
 {
 "id":"c246_2Z_6Z_9Z_12Z_15Z_18Zcoa_m",
@@ -23050,13 +22994,6 @@
 "compartment":"x",
 "charge":-4,
 "formula":"C41H58N7O18P3S"
-},
-{
-"id":"CE5156_m",
-"name":"3-oxo-cis-15-tetracosaenoyl-coa",
-"compartment":"m",
-"charge":-4,
-"formula":"C45H74N7O18P3S"
 },
 {
 "id":"CE4819_m",
@@ -23920,20 +23857,6 @@
 "formula":"C41H62N7O17P3S"
 },
 {
-"id":"c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_m",
-"name":"(2Z,4Z,7Z,10Z,13Z,16Z)-docosahexaenoyl-CoA",
-"compartment":"m",
-"charge":0,
-"formula":"C43H66N7O18P3S"
-},
-{
-"id":"c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_x",
-"name":"(2Z,4Z,7Z,10Z,13Z,16Z)-docosahexaenoyl-CoA",
-"compartment":"x",
-"charge":0,
-"formula":"C43H66N7O18P3S"
-},
-{
 "id":"c226coa_m",
 "name":"cervonyl coenzyme a",
 "compartment":"m",
@@ -24401,20 +24324,6 @@
 "compartment":"x",
 "charge":-4,
 "formula":"C37H54N7O17P3S"
-},
-{
-"id":"c225_3Z_7Z_10Z_13Z_16Zcoa_m",
-"name":"(3Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-CoA",
-"compartment":"m",
-"charge":0,
-"formula":"C43H64N7O18P3S"
-},
-{
-"id":"c225_3Z_7Z_10Z_13Z_16Zcoa_x",
-"name":"(3Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-CoA",
-"compartment":"x",
-"charge":0,
-"formula":"C43H64N7O18P3S"
 },
 {
 "id":"hx2coa_x",
@@ -25012,15 +24921,8 @@
 "formula":"C43H62N7O17P3S"
 },
 {
-"id":"docohepcoa_m",
-"name":"2,4,7,10,13,16,19-docosaheptenoyl coenzyme a",
-"compartment":"m",
-"charge":-4,
-"formula":"C43H60N7O17P3S"
-},
-{
 "id":"docosahexcoa_m",
-"name":"3,7,10,13,16,19-docosahexenoyl coenzyme a",
+"name":"(3E,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl-coenzyme A",
 "compartment":"m",
 "charge":-4,
 "formula":"C43H62N7O17P3S"
@@ -25843,13 +25745,6 @@
 "compartment":"c",
 "charge":-4,
 "formula":"C41H64N7O17P3S"
-},
-{
-"id":"CE4834_c",
-"name":"3-oxo-tetracosa-9,12,15,18-all-cis-tetraenoyl-coa",
-"compartment":"c",
-"charge":-4,
-"formula":"C45H68N7O18P3S"
 },
 {
 "id":"M00860_c",
@@ -27007,20 +26902,6 @@
 "formula":"C43H66N7O18P3S"
 },
 {
-"id":"CE4849_c",
-"name":"3(s)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa",
-"compartment":"c",
-"charge":-4,
-"formula":"C45H70N7O18P3S"
-},
-{
-"id":"CE4849_r",
-"name":"3(s)-hydroxy-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa",
-"compartment":"r",
-"charge":-4,
-"formula":"C45H70N7O18P3S"
-},
-{
 "id":"CE4838_x",
 "name":"trans-2-all-cis-6,9,12,15,18-tetracosahexaenoyl coenzyme a",
 "compartment":"x",
@@ -27145,34 +27026,6 @@
 "compartment":"r",
 "charge":-4,
 "formula":"C43H66N7O18P3S"
-},
-{
-"id":"CE4853_c",
-"name":"trans,cis,cis,cis,cis-2,12,15,18,21-tetracosapentaenoyl-coa",
-"compartment":"c",
-"charge":-4,
-"formula":"C45H68N7O17P3S"
-},
-{
-"id":"CE4853_r",
-"name":"trans,cis,cis,cis,cis-2,12,15,18,21-tetracosapentaenoyl-coa",
-"compartment":"r",
-"charge":-4,
-"formula":"C45H68N7O17P3S"
-},
-{
-"id":"CE4851_c",
-"name":"3-oxo-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa",
-"compartment":"c",
-"charge":-4,
-"formula":"C45H68N7O18P3S"
-},
-{
-"id":"CE4851_r",
-"name":"3-oxo-tetracosa-12,15,18,21-all-cis-tetraenoyl-coa",
-"compartment":"r",
-"charge":-4,
-"formula":"C45H68N7O18P3S"
 },
 {
 "id":"CE4801_m",
@@ -32863,6 +32716,69 @@
 "compartment":"e",
 "charge":0,
 "formula":"C8H11NO5S"
+},
+{
+"id":"3htet244n6coa_r",
+"name":"(9Z,12Z,15Z,18Z)-3-hydroxytetracosa-9,12,15,18-tetraenoyl-CoA",
+"compartment":"r",
+"charge":-4,
+"formula":"C45H70N7O18P3S"
+},
+{
+"id":"3htet244n6coa_x",
+"name":"(9Z,12Z,15Z,18Z)-3-hydroxytetracosa-9,12,15,18-tetraenoyl-CoA",
+"compartment":"x",
+"charge":-4,
+"formula":"C45H70N7O18P3S"
+},
+{
+"id":"3shtet244n6coa_m",
+"name":"(3S,9Z,12Z,15Z,18Z)-3-hydroxytetracosa-9,12,15,18-tetraenoyl-CoA",
+"compartment":"m",
+"charge":-4,
+"formula":"C45H70N7O18P3S"
+},
+{
+"id":"c225_3E_7Z_10Z_13Z_16Zcoa_m",
+"name":"(3E,7Z,10Z,13Z,16Z)-docosapentaenoyl-coenzyme A",
+"compartment":"m",
+"charge":-4,
+"formula":"C43H64N7O17P3S"
+},
+{
+"id":"c225_3E_7Z_10Z_13Z_16Zcoa_x",
+"name":"(3E,7Z,10Z,13Z,16Z)-docosapentaenoyl-coenzyme A",
+"compartment":"x",
+"charge":-4,
+"formula":"C43H64N7O17P3S"
+},
+{
+"id":"c226_2E_4Z_7Z_10Z_13Z_16Zcoa_m",
+"name":"(2E,4Z,7Z,10Z,13Z,16Z)-docosahexaenoyl-coenzyme A",
+"compartment":"m",
+"charge":-4,
+"formula":"C43H62N7O17P3S"
+},
+{
+"id":"c226_2E_4Z_7Z_10Z_13Z_16Zcoa_x",
+"name":"(2E,4Z,7Z,10Z,13Z,16Z)-docosahexaenoyl-coenzyme A",
+"compartment":"x",
+"charge":-4,
+"formula":"C43H62N7O17P3S"
+},
+{
+"id":"c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_m",
+"name":"(2E,4Z,7Z,10Z,13Z,16Z,19Z)-docosaheptaenoyl-coenzyme A",
+"compartment":"m",
+"charge":-4,
+"formula":"C43H60N7O17P3S"
+},
+{
+"id":"c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_x",
+"name":"(2E,4Z,7Z,10Z,13Z,16Z,19Z)-docosaheptaenoyl-coenzyme A",
+"compartment":"x",
+"charge":-4,
+"formula":"C43H60N7O17P3S"
 }
 ],
 "reactions":[
@@ -72664,46 +72580,6 @@
 "metabolites":{
 "CE4854_r":-1,
 "M00261_r":1,
-"coa_r":1,
-"crn_r":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100762198",
-"subsystem":"TRANSPORT, ENDOPLASMIC RETICULAR",
-"annotation":{
-"confidence_score":"3.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"HMR_2878",
-"name":"HMR_2878",
-"metabolites":{
-"M00316_c":-1,
-"M00316_r":1,
-"crn_c":1,
-"crn_r":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100755796",
-"subsystem":"TRANSPORT, ENDOPLASMIC RETICULAR",
-"annotation":{
-"confidence_score":"1.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"HMR_2879",
-"name":"Carnitine O-Acetyltransferase",
-"metabolites":{
-"CE4855_r":-1,
-"M00316_r":1,
 "coa_r":1,
 "crn_r":-1
 },
@@ -116406,8 +116282,8 @@
 "id":"3HAD224n6m",
 "name":"3-hydroxyacyl-CoA dehydratase (n-6,C22:4)",
 "metabolites":{
+"CE4831_m":1,
 "CE4835_m":-1,
-"CE5157_m":1,
 "h2o_m":-1
 },
 "lower_bound":-1000.0,
@@ -116425,8 +116301,8 @@
 "id":"3HAD224n6p",
 "name":"3-hydroxyacyl-CoA dehydratase (n-6,C22:4)",
 "metabolites":{
+"CE4831_x":1,
 "CE4835_x":-1,
-"CE5157_x":1,
 "h2o_x":-1
 },
 "lower_bound":-1000.0,
@@ -116479,44 +116355,6 @@
 }
 },
 {
-"id":"3HAD226n3m",
-"name":"3-hydroxyacyl-CoA dehydratase (n-3,C22:6)",
-"metabolites":{
-"CE4831_m":1,
-"c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_m":-1,
-"h2o_m":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100757947",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"3.0",
-"kcat_b":"nan",
-"kcat_f":"745.0",
-"molwt":"82754.580"
-}
-},
-{
-"id":"3HAD226n3p",
-"name":"3-hydroxyacyl-CoA dehydratase (n-3,C22:6)",
-"metabolites":{
-"CE4831_x":1,
-"c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_x":-1,
-"h2o_x":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"103161104 or 100754698",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"745.0",
-"molwt":"66707.560"
-}
-},
-{
 "id":"3HAD241n9p",
 "name":"3-hydroxyacyl-CoA dehydratase (n-9,C24:1)",
 "metabolites":{
@@ -116539,8 +116377,8 @@
 "id":"3HAD244n6m",
 "name":"3-hydroxyacyl-CoA dehydratase (n-6,C24:4)",
 "metabolites":{
+"3shtet244n6coa_m":1,
 "CE4830_m":-1,
-"CE4849_m":1,
 "h2o_m":-1
 },
 "lower_bound":-1000.0,
@@ -116558,8 +116396,8 @@
 "id":"3HAD244n6p",
 "name":"3-hydroxyacyl-CoA dehydratase (n-6,C24:4)",
 "metabolites":{
+"3htet244n6coa_x":1,
 "CE4830_x":-1,
-"CE4849_x":1,
 "h2o_x":-1
 },
 "lower_bound":-1000.0,
@@ -117505,8 +117343,8 @@
 "id":"3HDH224n6m",
 "name":"3-hydroxyacyl-CoA dehydrogenase (n-6,C22:4)",
 "metabolites":{
-"CE5156_m":1,
-"CE5157_m":-1,
+"CE4831_m":-1,
+"CE4833_m":1,
 "h_m":1,
 "nad_m":-1,
 "nadh_m":1
@@ -117565,29 +117403,8 @@
 }
 },
 {
-"id":"3HDH226n3m",
-"name":"3-hydroxyacyl-CoA dehydrogenase (n-3,C22:6)",
-"metabolites":{
-"CE4831_m":-1,
-"CE4833_m":1,
-"h_m":1,
-"nad_m":-1,
-"nadh_m":1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100757947",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"3.0",
-"kcat_b":"nan",
-"kcat_f":"1420.0",
-"molwt":"82754.580"
-}
-},
-{
-"id":"3HDH226n3p",
-"name":"3-hydroxyacyl-CoA dehydrogenase (n-3,C22:6)",
+"id":"3HDH224n6p",
+"name":"3-hydroxyacyl-CoA dehydrogenase (n-6,C22:4)",
 "metabolites":{
 "CE4831_x":-1,
 "CE4833_x":1,
@@ -117631,8 +117448,8 @@
 "id":"3HDH244n6m",
 "name":"3-hydroxyacyl-CoA dehydrogenase (n-6,C24:4)",
 "metabolites":{
+"3shtet244n6coa_m":-1,
 "CE4834_m":1,
-"CE4849_m":-1,
 "h_m":1,
 "nad_m":-1,
 "nadh_m":1
@@ -117652,8 +117469,8 @@
 "id":"3HDH244n6p",
 "name":"3-hydroxyacyl-CoA dehydrogenase (n-6,C24:4)",
 "metabolites":{
+"3htet244n6coa_x":-1,
 "CE4834_x":1,
-"CE4849_x":-1,
 "h_x":1,
 "nad_x":-1,
 "nadh_x":1
@@ -119013,7 +118830,7 @@
 "id":"ACACT224n6m",
 "name":"acetyl-CoA C-acyltransferase (n-6,C22:4)",
 "metabolites":{
-"CE5156_m":-1,
+"CE4833_m":-1,
 "accoa_m":1,
 "arachdcoa_m":1,
 "coa_m":-1
@@ -119033,7 +118850,7 @@
 "id":"ACACT224n6p",
 "name":"acetyl-CoA C-acyltransferase (n-6,C22:4)",
 "metabolites":{
-"CE5156_x":-1,
+"CE4833_x":-1,
 "accoa_x":1,
 "arachdcoa_x":1,
 "coa_x":-1
@@ -119074,46 +118891,6 @@
 "name":"acetyl-CoA C-acyltransferase (n-3,C22:5)",
 "metabolites":{
 "CE4819_x":-1,
-"accoa_x":1,
-"coa_x":-1,
-"tmndnccoa_x":1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100754813 or 100753943",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"14.8",
-"molwt":"44113.870"
-}
-},
-{
-"id":"ACACT226n3m",
-"name":"acetyl-CoA C-acyltransferase (n-3,C22:6)",
-"metabolites":{
-"CE4833_m":-1,
-"accoa_m":1,
-"coa_m":-1,
-"tmndnccoa_m":1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100765829 or 100758239",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"3.0",
-"kcat_b":"nan",
-"kcat_f":"14.8",
-"molwt":"41939.890"
-}
-},
-{
-"id":"ACACT226n3p",
-"name":"acetyl-CoA C-acyltransferase (n-3,C22:6)",
-"metabolites":{
-"CE4833_x":-1,
 "accoa_x":1,
 "coa_x":-1,
 "tmndnccoa_x":1
@@ -120450,12 +120227,12 @@
 },
 {
 "id":"ACOAD2251n3p",
-"name":"acyl-CoA dehydrogenase (n-3,C22:5)",
+"name":"acyl-CoA oxidase (n-3,C22:5)",
 "metabolites":{
 "CE4821_x":1,
 "clpndcoa_x":-1,
-"fad_x":-1,
-"fadh2_x":1
+"h2o2_x":1,
+"o2_x":-1
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,
@@ -120464,15 +120241,15 @@
 "annotation":{
 "confidence_score":"4.0",
 "kcat_b":"nan",
-"kcat_f":"19.0",
+"kcat_f":"nan",
 "molwt":"74797.450"
 }
 },
 {
-"id":"ACOAD225n3m",
-"name":"acyl-CoA dehydrogenase (n-3,C22:5)",
+"id":"ACOAD225n6m",
+"name":"acyl-CoA dehydrogenase (n-6,C22:5)",
 "metabolites":{
-"c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_m":1,
+"c226_2E_4Z_7Z_10Z_13Z_16Zcoa_m":1,
 "dcsptn1coa_m":-1,
 "fad_m":-1,
 "fadh2_m":1
@@ -120489,10 +120266,10 @@
 }
 },
 {
-"id":"ACOAD225n3p",
-"name":"acyl-CoA oxidase (n-3,C22:5)",
+"id":"ACOAD225n6p",
+"name":"acyl-CoA oxidase (n-6,C22:5)",
 "metabolites":{
-"c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_x":1,
+"c226_2E_4Z_7Z_10Z_13Z_16Zcoa_x":1,
 "dcsptn1coa_x":-1,
 "h2o2_x":1,
 "o2_x":-1
@@ -120513,7 +120290,7 @@
 "name":"acyl-CoA dehydrogenase (n-3,C22:6)",
 "metabolites":{
 "c226coa_m":-1,
-"c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_m":1,
+"c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_m":1,
 "fad_m":-1,
 "fadh2_m":1
 },
@@ -120533,7 +120310,7 @@
 "name":"acyl-CoA oxidase (n-3,C22:6)",
 "metabolites":{
 "c226coa_x":-1,
-"c227_2Z_4Z_7Z_10Z_13Z_16Z_19Zcoa_x":1,
+"c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_x":1,
 "h2o2_x":1,
 "o2_x":-1
 },
@@ -122842,11 +122619,11 @@
 }
 },
 {
-"id":"DDCI225n3m",
-"name":"Dodecenoyl-CoA isomerase (n-3,C22:5)",
+"id":"DDCI225n6m",
+"name":"\u03943,\u03942-enoyl-CoA isomerase (22:5 n-6 intermediate)",
 "metabolites":{
 "CE4835_m":-1,
-"c225_3Z_7Z_10Z_13Z_16Zcoa_m":1
+"c225_3E_7Z_10Z_13Z_16Zcoa_m":1
 },
 "lower_bound":-1000.0,
 "upper_bound":1000.0,
@@ -122860,11 +122637,11 @@
 }
 },
 {
-"id":"DDCI225n3p",
-"name":"Dodecenoyl-CoA isomerase (n-3,C22:5)",
+"id":"DDCI225n6p",
+"name":"\u03943,\u03942-enoyl-CoA isomerase (22:5 n-6 intermediate)",
 "metabolites":{
 "CE4835_x":-1,
-"c225_3Z_7Z_10Z_13Z_16Zcoa_x":1
+"c225_3E_7Z_10Z_13Z_16Zcoa_x":1
 },
 "lower_bound":-1000.0,
 "upper_bound":1000.0,
@@ -122956,11 +122733,11 @@
 }
 },
 {
-"id":"DECR226n3m",
-"name":"2,4 Dienoyl-CoA reductase (n-3,C22:5)",
+"id":"DECR226n6m",
+"name":"2,4-dienoyl-CoA reductase (22:6 n-6 intermediate)",
 "metabolites":{
-"c225_3Z_7Z_10Z_13Z_16Zcoa_m":1,
-"c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_m":-1,
+"c225_3E_7Z_10Z_13Z_16Zcoa_m":1,
+"c226_2E_4Z_7Z_10Z_13Z_16Zcoa_m":-1,
 "h_m":-1,
 "nadp_m":1,
 "nadph_m":-1
@@ -122977,11 +122754,11 @@
 }
 },
 {
-"id":"DECR226n3p",
-"name":"2,4 Dienoyl-CoA reductase (n-3,C22:5)",
+"id":"DECR226n6p",
+"name":"2,4-dienoyl-CoA reductase (22:6 n-6 intermediate)",
 "metabolites":{
-"c225_3Z_7Z_10Z_13Z_16Zcoa_x":1,
-"c226_2Z_4Z_7Z_10Z_13Z_16Zcoa_x":-1,
+"c225_3E_7Z_10Z_13Z_16Zcoa_x":1,
+"c226_2E_4Z_7Z_10Z_13Z_16Zcoa_x":-1,
 "h_x":-1,
 "nadp_x":1,
 "nadph_x":-1
@@ -125604,7 +125381,7 @@
 "id":"FAE224",
 "name":"fatty-acyl-CoA elongase (n-C22:4CoA)",
 "metabolites":{
-"CE5156_r":1,
+"CE4833_r":1,
 "arachdcoa_r":-1,
 "co2_r":1,
 "coa_r":1,
@@ -128506,22 +128283,22 @@
 },
 {
 "id":"FAOXC2252053m",
-"name":"Beta Oxidation of Long Chain Fatty Acid",
+"name":"Mitochondrial beta-oxidation of docosapentaenoyl-CoA (22:5 n-3) to EPA-CoA",
 "metabolites":{
 "accoa_m":1,
+"clpndcoa_m":-1,
 "coa_m":-1,
-"dcsptn1coa_m":-1,
-"h2o2_m":1,
+"fad_m":-1,
+"fadh2_m":1,
 "h2o_m":-1,
 "h_m":1,
 "nad_m":-1,
 "nadh_m":1,
-"o2_m":-1,
 "tmndnccoa_m":1
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,
-"gene_reaction_rule":"100774097 or 100763159",
+"gene_reaction_rule":"100767527 and 100757947 and (100765829 or 100758239)",
 "subsystem":"FATTY ACID METABOLISM",
 "annotation":{
 "confidence_score":"2.0",
@@ -128532,11 +128309,11 @@
 },
 {
 "id":"FAOXC2252053x",
-"name":"Beta Oxidation of Long Chain Fatty Acid",
+"name":"Peroxisomal beta-oxidation of docosapentaenoyl-CoA (22:5 n-3) to EPA-CoA",
 "metabolites":{
 "accoa_x":1,
+"clpndcoa_x":-1,
 "coa_x":-1,
-"dcsptn1coa_x":-1,
 "h2o2_x":1,
 "h2o_x":-1,
 "h_x":1,
@@ -128547,7 +128324,7 @@
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,
-"gene_reaction_rule":"100689199 and (103161104 or 100754698) and (100757558 or 100753943 or 100754813) and 100759323",
+"gene_reaction_rule":"100689199 and (103161104 or 100754698) and (100757558 or 100753943 or 100754813)",
 "subsystem":"FATTY ACID METABOLISM",
 "annotation":{
 "confidence_score":"2.0",
@@ -128661,7 +128438,7 @@
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,
-"gene_reaction_rule":"100689199 and (103161104 or 100754698) and (100757558 or 100753943 or 100754813)",
+"gene_reaction_rule":"100689199 and 100759323 and 100763456 and (103161104 or 100754698) and (100757558 or 100753943 or 100754813)",
 "subsystem":"FATTY ACID METABOLISM",
 "annotation":{
 "confidence_score":"2.0",
@@ -128716,26 +128493,6 @@
 }
 },
 {
-"id":"FAOXC226C227m",
-"name":"Fatty Acid Beta Oxidation (C22:6->C22:7), Mitochondrial",
-"metabolites":{
-"c226coa_m":-1,
-"docohepcoa_m":1,
-"fad_m":-1,
-"fadh2_m":1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100767527",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
 "id":"FAOXC226m",
 "name":"Isomerization (C22:6), Mitochondrial",
 "metabolites":{
@@ -128757,7 +128514,7 @@
 "id":"FAOXC227C226m",
 "name":"Fatty Acid Beta Oxidation (C22:7->C22:6), Mitochondrial",
 "metabolites":{
-"docohepcoa_m":-1,
+"c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_m":-1,
 "docosahexcoa_m":1,
 "h_m":-1,
 "nadp_m":1,
@@ -129928,8 +129685,8 @@
 "id":"HACD224",
 "name":"Hydroxy-Acyl-CoA Dehydrogenase (n-C22:4CoA)",
 "metabolites":{
+"CE4831_r":-1,
 "CE4835_r":1,
-"CE5157_r":-1,
 "h2o_r":1
 },
 "lower_bound":-1000.0,
@@ -133667,28 +133424,6 @@
 }
 },
 {
-"id":"HMR_2395",
-"name":"Very-Long-Chain 3-Oxoacyl Coenzyme A Synthase",
-"metabolites":{
-"CE4834_c":1,
-"adrncoa_c":-1,
-"co2_c":1,
-"coa_c":1,
-"h_c":-1,
-"malcoa_c":-1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100753555 or 100767465 or 100774858 or 100774317 or 100754940 or 100763438 or 100764278",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"3.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
 "id":"HMR_2433",
 "name":"Very-Long-Chain 3-Oxoacyl Coenzyme A Synthase",
 "metabolites":{
@@ -134546,26 +134281,6 @@
 "subsystem":"FATTY ACID METABOLISM",
 "annotation":{
 "confidence_score":"3.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"HMR_2877",
-"name":"Carnitine O-Palmitoyltransferase",
-"metabolites":{
-"CE4855_c":-1,
-"M00316_c":1,
-"coa_c":1,
-"crn_c":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100762166 or 100767138 or 100770034",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"1.0",
 "kcat_b":"nan",
 "kcat_f":"nan",
 "molwt":"nan"
@@ -137225,25 +136940,6 @@
 }
 },
 {
-"id":"HMR_3321",
-"name":"Acyl Coenzyme A Oxidase",
-"metabolites":{
-"dec24dicoa_x":1,
-"dece4coa_x":-1,
-"h_x":2.0
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100767060 or 100689199",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"3.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
 "id":"HMR_3326",
 "name":"Acyl Coenzyme A Oxidase",
 "metabolites":{
@@ -137364,7 +137060,7 @@
 },
 {
 "id":"HMR_3332",
-"name":"3-hydroxyacyl-CoA dehydrogenase (n-6,C22:4)",
+"name":"3-hydroxyacyl-CoA dehydrogenase (n-9,C24:1)",
 "metabolites":{
 "CE5156_x":1,
 "CE5157_x":-1,
@@ -140720,26 +140416,6 @@
 }
 },
 {
-"id":"RE1519X",
-"name":"RE1519X",
-"metabolites":{
-"dec24dicoa_x":1,
-"dece4coa_x":-1,
-"fad_x":-1,
-"fadh2_x":1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100689199 or 100767060",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"1.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
 "id":"RE1520M",
 "name":"3-hydroxyacyl-CoA dehydratase (n-6,C12:2)",
 "metabolites":{
@@ -142391,32 +142067,11 @@
 }
 },
 {
-"id":"RE3154C",
-"name":"RE3154",
-"metabolites":{
-"CE4834_c":-1,
-"CE4849_c":1,
-"h_c":-1,
-"nadp_c":1,
-"nadph_c":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"1.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
 "id":"RE3154R",
-"name":"Hydroxysteroid 17-Beta Dehydrogenase 2 (n-C24:4CoA)",
+"name":"3-oxoacyl-CoA reductase (C24:4 n-6)",
 "metabolites":{
+"3htet244n6coa_r":1,
 "CE4834_r":-1,
-"CE4849_r":1,
 "h_r":-1,
 "nadp_r":1,
 "nadph_r":-1
@@ -142434,10 +142089,10 @@
 },
 {
 "id":"RE3155R",
-"name":"Hydroxy-Acyl-CoA Dehydrogenase (n-C24:4CoA)",
+"name":"3-hydroxyacyl-CoA dehydratase (C24:4 n-6)",
 "metabolites":{
+"3htet244n6coa_r":-1,
 "CE4830_r":1,
-"CE4849_r":-1,
 "h2o_r":1
 },
 "lower_bound":-1000.0,
@@ -143039,172 +142694,6 @@
 "metabolites":{
 "CE4848_r":-1,
 "CE4852_r":1,
-"h2o_r":1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100754698",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"RE3173C",
-"name":"RE3173",
-"metabolites":{
-"CE4853_c":-1,
-"CE4855_c":1,
-"h_c":-1,
-"nadp_c":1,
-"nadph_c":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"1.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"RE3173R",
-"name":"RE3173",
-"metabolites":{
-"CE4853_r":-1,
-"CE4855_r":1,
-"h_r":-1,
-"nadp_r":1,
-"nadph_r":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100761652",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"RE3174C",
-"name":"RE3174",
-"metabolites":{
-"CE4851_c":1,
-"CE4854_c":-1,
-"co2_c":1,
-"coa_c":1,
-"h_c":-1,
-"malcoa_c":-1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100774858 or 100763438 or 100753555 or 100764278",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"1.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"RE3174R",
-"name":"RE3174R",
-"metabolites":{
-"CE4851_r":1,
-"CE4854_r":-1,
-"co2_r":1,
-"coa_r":1,
-"h_r":-1,
-"malcoa_r":-1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100767465 or 100764278 or 100774317 or 100774858 or 100753555 or 100763438 or 100754940",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"RE3175C",
-"name":"RE3175",
-"metabolites":{
-"CE4849_c":1,
-"CE4851_c":-1,
-"h_c":-1,
-"nadp_c":1,
-"nadph_c":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"1.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"RE3175R",
-"name":"RE3175R",
-"metabolites":{
-"CE4849_r":1,
-"CE4851_r":-1,
-"h_r":-1,
-"nadp_r":1,
-"nadph_r":-1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100761652",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"2.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"RE3176C",
-"name":"RE3176",
-"metabolites":{
-"CE4849_c":-1,
-"CE4853_c":1,
-"h2o_c":1
-},
-"lower_bound":-1000.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"1.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
-}
-},
-{
-"id":"RE3176R",
-"name":"RE3176",
-"metabolites":{
-"CE4849_r":-1,
-"CE4853_r":1,
 "h2o_r":1
 },
 "lower_bound":-1000.0,
@@ -145285,7 +144774,7 @@
 "atp_r":-1,
 "coa_r":-1,
 "lnlnca_r":-1,
-"lnlncgcoa_r":1,
+"lnlncacoa_r":1,
 "ppi_r":1
 },
 "lower_bound":0.0,
@@ -164840,7 +164329,7 @@
 "HC02025_r":1,
 "chsterol_r":-1,
 "coa_r":1,
-"lnlncgcoa_r":-1
+"lnlncacoa_r":-1
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,
@@ -189039,6 +188528,27 @@
 "subsystem":"TRANSPORT, MITOCHONDRIAL",
 "annotation":{
 "confidence_score":"1.0",
+"kcat_b":"nan",
+"kcat_f":"nan",
+"molwt":"nan"
+}
+},
+{
+"id":"DECR_ECI226n3p",
+"name":"2,4-Dienoyl-CoA reduction and \u03943,\u03942-enoyl-CoA isomerization (DHA intermediate, peroxisomal)",
+"metabolites":{
+"CE4821_x":1,
+"c227_2E_4Z_7Z_10Z_13Z_16Z_19Zcoa_x":-1,
+"h_x":-1,
+"nadp_x":1,
+"nadph_x":-1
+},
+"lower_bound":0.0,
+"upper_bound":1000.0,
+"gene_reaction_rule":"100759323 and 100763456",
+"subsystem":"FATTY ACID METABOLISM",
+"annotation":{
+"confidence_score":"2.0",
 "kcat_b":"nan",
 "kcat_f":"nan",
 "molwt":"nan"

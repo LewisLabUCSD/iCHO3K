@@ -1,0 +1,97 @@
+variant	cell_line	batch	interval	test	status	growth_h	changed_rate	lower_bound_decrease
+producer	WT	U1	P0 to P2	ATPM_min_0	2			
+producer	WT	U1	P0 to P2	minimal_measured_lower_bound_relaxation	0	1.9183973066804515e-09	EX_glc_e=0.142935409|EX_phe_L_e=0.00893065184|EX_tyr_L_e=0.0147147359	0.16658079688379696
+producer	WT	U1	P2 to P4	ATPM_min_0	0	0.04538224220266521		
+producer	WT	U1	P2 to P4	relax_one_limiting_rate	0	0.019749483128841436	EX_glc_e	0.005618381262076627
+producer	WT	U1	P4 to P6	ATPM_min_0	0	0.023525816394731003		
+producer	WT	U1	P4 to P6	relax_one_limiting_rate	0	0.0018639187948578351	EX_glc_e	0.00277131245856591
+producer	WT	U1	P6 to P8	ATPM_min_0	0	0.006256522080781505		
+producer	WT	U1	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6793428874692837e-09	EX_glc_e=0.00364734197	0.003647341967768447
+producer	WT	U1	P8 to P12	ATPM_min_0	0	0.00013875987373050832		
+producer	WT	U1	P8 to P12	minimal_measured_lower_bound_relaxation	0	2.6241560876713914e-09	EX_glc_e=0.0381096656|EX_val_L_e=0.000731070487	0.038840736077970776
+producer	WT	U1	P12 to P14	ATPM_min_0	2			
+producer	WT	U1	P12 to P14	minimal_measured_lower_bound_relaxation	0	1.1330005508786613e-08	EX_arg_L_e=0.00450624432|EX_glc_e=0.148664966|EX_his_L_e=0.000184085767|EX_4hpro_e=0.00294960703|EX_ile_L_e=0.000195627572|EX_leu_L_e=0.00068713838|EX_lys_L_e=0.00093075701|EX_met_L_e=0.000545367658|EX_phe_L_e=0.000108539825|EX_thr_L_e=0.00143798167|EX_trp_L_e=0.000137097529|EX_val_L_e=0.0107603211	0.17110773386580055
+producer	WT	U2	P0 to P2	ATPM_min_0	2			
+producer	WT	U2	P0 to P2	minimal_measured_lower_bound_relaxation	0	2.034078896342453e-09	EX_glc_e=1.1240222|EX_tyr_L_e=0.0115406922	1.1355628916135072
+producer	WT	U2	P2 to P4	ATPM_min_0	0	0.04352363414853972		
+producer	WT	U2	P2 to P4	relax_one_limiting_rate	0	0.023024447137476433	EX_glc_e	0.00648015125822061
+producer	WT	U2	P4 to P6	ATPM_min_0	0	0.024337969623427776		
+producer	WT	U2	P4 to P6	relax_one_limiting_rate	0	0.015623869366194634	EX_glc_e	0.0037061318837595864
+producer	WT	U2	P6 to P8	ATPM_min_0	2			
+producer	WT	U2	P6 to P8	minimal_measured_lower_bound_relaxation	0	3.8553555715800574e-08	EX_thr_L_e=5.51257769e-05	5.5125776858585414e-05
+producer	WT	U2	P8 to P12	ATPM_min_0	2			
+producer	WT	U2	P8 to P12	minimal_measured_lower_bound_relaxation	0	3.0332717320045083e-09	EX_glc_e=0.0697068556|EX_his_L_e=0.000232908441	0.0699397640618898
+producer	WT	U2	P12 to P14	ATPM_min_0	2			
+producer	WT	U2	P12 to P14	minimal_measured_lower_bound_relaxation	0	1.1312076885537414e-08	EX_arg_L_e=0.00418682861|EX_glc_e=0.167410524|EX_his_L_e=0.00155058378|EX_4hpro_e=0.00439862125|EX_ile_L_e=0.00117695715|EX_leu_L_e=0.00144494759|EX_lys_L_e=0.00127338495|EX_met_L_e=0.000454005626|EX_phe_L_e=0.000484113745|EX_thr_L_e=0.000844576888|EX_trp_L_e=8.18977383e-05|EX_tyr_L_e=0.00071998057|EX_val_L_e=0.0133046025	0.19733102448442047
+producer	WT	U3	P0 to P2	ATPM_min_0	2			
+producer	WT	U3	P0 to P2	minimal_measured_lower_bound_relaxation	0	3.204152044697323e-08	EX_tyr_L_e=0.0044598531	0.004459853102745999
+producer	WT	U3	P2 to P4	ATPM_min_0	0	0.04422790344142951		
+producer	WT	U3	P2 to P4	relax_one_limiting_rate	0	0.034454062342812154	EX_glc_e	0.006174865544193989
+producer	WT	U3	P4 to P6	ATPM_min_0	0	0.02205015603986142		
+producer	WT	U3	P4 to P6	relax_one_limiting_rate	0	0.0032865540218709323	EX_glc_e	0.0027785874570573875
+producer	WT	U3	P6 to P8	ATPM_min_0	0	0.009250610088225192		
+producer	WT	U3	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6792272793673424e-09	EX_glc_e=0.0399208459	0.039920845939416916
+producer	WT	U3	P8 to P12	ATPM_min_0	2			
+producer	WT	U3	P8 to P12	minimal_measured_lower_bound_relaxation	0	7.226277057861379e-09	EX_his_L_e=0.00249199827|EX_lys_L_e=0.000153355188|EX_thr_L_e=0.00346848145	0.0061138349137624375
+producer	WT	U3	P12 to P14	ATPM_min_0	2			
+producer	WT	U3	P12 to P14	minimal_measured_lower_bound_relaxation	0	1.001193042702149e-08	EX_arg_L_e=0.00862808307|EX_glc_e=0.1736767|EX_4hpro_e=0.00510257728|EX_ile_L_e=0.000174962805|EX_leu_L_e=0.000470707063|EX_lys_L_e=0.0037998837|EX_met_L_e=0.000721378388|EX_phe_L_e=0.000252428031|EX_thr_L_e=0.00291751216|EX_trp_L_e=0.000163750504|EX_val_L_e=0.0283186561	0.22422663892012493
+producer	ZeLa	U4	P0 to P2	ATPM_min_0	2			
+producer	ZeLa	U4	P0 to P2	minimal_measured_lower_bound_relaxation	0	3.098583692866261e-09	EX_glc_e=0.173777326|EX_4hpro_e=0.00123190518|EX_phe_L_e=0.00685495655	0.18186418773321555
+producer	ZeLa	U4	P2 to P4	ATPM_min_0	0	0.04603040664198609		
+producer	ZeLa	U4	P2 to P4	relax_one_limiting_rate	0	0.03840649601579775	EX_glc_e	0.002949939023416416
+producer	ZeLa	U4	P4 to P6	ATPM_min_0	0	0.021410772126526686		
+producer	ZeLa	U4	P4 to P6	relax_one_limiting_rate	0	0.010980836718830843	EX_glc_e	0.002564526936416812
+producer	ZeLa	U4	P6 to P8	ATPM_min_0	0	0.009940526333078854		
+producer	ZeLa	U4	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6726198825702245e-09	EX_glc_e=0.0258603868	0.025860386821679654
+producer	ZeLa	U4	P8 to P12	ATPM_min_0	2			
+producer	ZeLa	U4	P8 to P12	minimal_measured_lower_bound_relaxation	0	2.628653611341741e-08	EX_arg_L_e=0.000218996794|EX_his_L_e=0.00726281516|EX_lys_L_e=0.000472679367	0.007954491315928274
+producer	ZeLa	U4	P12 to P14	ATPM_min_0	2			
+producer	ZeLa	U4	P12 to P14	minimal_measured_lower_bound_relaxation	0	8.668110419386992e-09	EX_arg_L_e=0.00289895168|EX_glc_e=0.121650546|EX_4hpro_e=0.00211481941|EX_lys_L_e=0.000950503163|EX_met_L_e=0.000161478468|EX_thr_L_e=0.00102366035|EX_val_L_e=0.0113135191	0.14011347852186914
+producer	ZeLa	U5	P0 to P2	ATPM_min_0	0	0.05691806831437202		
+producer	ZeLa	U5	P0 to P2	relax_one_limiting_rate	0	0.055528231128076956	EX_glc_e	0.002613227552359489
+producer	ZeLa	U5	P2 to P4	ATPM_min_0	0	0.038878574777447564		
+producer	ZeLa	U5	P2 to P4	relax_one_limiting_rate	0	0.002328875865776997	EX_glc_e	0.0012896119099032129
+producer	ZeLa	U5	P4 to P6	ATPM_min_0	0	0.01911044536438097		
+producer	ZeLa	U5	P4 to P6	relax_one_limiting_rate	0	0.014551001805790931	EX_glc_e	0.00286201290041653
+producer	ZeLa	U5	P6 to P8	ATPM_min_0	0	0.010738965102581448		
+producer	ZeLa	U5	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6745180572088816e-09	EX_glc_e=0.0260571164	0.02605711635321664
+producer	ZeLa	U5	P8 to P12	ATPM_min_0	2			
+producer	ZeLa	U5	P8 to P12	minimal_measured_lower_bound_relaxation	0	1.057245793668038e-08	EX_arg_L_e=0.000103678085|EX_his_L_e=0.000167573922|EX_lys_L_e=5.22579757e-05	0.00032350998236112065
+producer	ZeLa	U5	P12 to P14	ATPM_min_0	2			
+producer	ZeLa	U5	P12 to P14	minimal_measured_lower_bound_relaxation	0	8.844106171888656e-09	EX_arg_L_e=0.00338626162|EX_glc_e=0.124644698|EX_4hpro_e=0.000916832223|EX_lys_L_e=0.00176225306|EX_met_L_e=0.000137187654|EX_phe_L_e=2.40474263e-05|EX_thr_L_e=0.00194439951|EX_val_L_e=0.0191987517	0.1520144316384792
+producer	ZeLa	U6	P0 to P2	ATPM_min_0	0	0.023559363867786735		
+producer	ZeLa	U6	P0 to P2	relax_one_limiting_rate	0	0.026763476944356043	EX_phe_L_e	0.001
+producer	ZeLa	U6	P2 to P4	ATPM_min_0	0	0.0441184001473404		
+producer	ZeLa	U6	P2 to P4	relax_one_limiting_rate	0	0.04474592322835328	EX_phe_L_e	0.001
+producer	ZeLa	U6	P4 to P6	ATPM_min_0	0	0.020934467877537936		
+producer	ZeLa	U6	P4 to P6	relax_one_limiting_rate	0	0.0004488317341297029	EX_glc_e	0.0018507156580254967
+producer	ZeLa	U6	P6 to P8	ATPM_min_0	0	0.010899778486093222		
+producer	ZeLa	U6	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6734982375836227e-09	EX_glc_e=0.0197908303	0.01979083026166964
+producer	ZeLa	U6	P8 to P12	ATPM_min_0	2			
+producer	ZeLa	U6	P8 to P12	minimal_measured_lower_bound_relaxation	0	1.0571849600336861e-08	EX_arg_L_e=0.00130709749|EX_his_L_e=0.0064074379|EX_lys_L_e=0.00142475175	0.009139287143808692
+producer	ZeLa	U6	P12 to P14	ATPM_min_0	2			
+producer	ZeLa	U6	P12 to P14	minimal_measured_lower_bound_relaxation	0	7.677217045177417e-09	EX_arg_L_e=0.000314311104|EX_glc_e=0.110758556|EX_his_L_e=0.00028531233|EX_lys_L_e=0.000830886371|EX_phe_L_e=0.000616332182|EX_thr_L_e=0.000882901259|EX_val_L_e=0.0175842915	0.13127259112277712
+producer	ZeLa	U7	P0 to P2	ATPM_min_0	0	0.0018366867734740668		
+producer	ZeLa	U7	P0 to P2	minimal_measured_lower_bound_relaxation	0	1.7618061035374955e-09	EX_glc_e=0.0875140281	0.08751402806838772
+producer	ZeLa	U7	P2 to P4	ATPM_min_0	0	0.04592504224876302		
+producer	ZeLa	U7	P2 to P4	relax_one_limiting_rate	0	0.04705373998201161	EX_cys_L_e	0.001
+producer	ZeLa	U7	P4 to P6	ATPM_min_0	0	0.020302997444544436		
+producer	ZeLa	U7	P4 to P6	relax_one_limiting_rate	0	0.009218212739687225	EX_glc_e	0.002460690224446352
+producer	ZeLa	U7	P6 to P8	ATPM_min_0	0	0.008544887897816508		
+producer	ZeLa	U7	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6709282453565265e-09	EX_glc_e=0.0244257379	0.024425737863296992
+producer	ZeLa	U7	P8 to P12	ATPM_min_0	2			
+producer	ZeLa	U7	P8 to P12	minimal_measured_lower_bound_relaxation	0	7.48836753344465e-09	EX_arg_L_e=0.00116291637|EX_glc_e=0.0102832846|EX_his_L_e=0.00041741655|EX_4hpro_e=0.00115074788|EX_lys_L_e=0.000841741195|EX_val_L_e=0.0227114409	0.0365675474916016
+producer	ZeLa	U7	P12 to P14	ATPM_min_0	2			
+producer	ZeLa	U7	P12 to P14	minimal_measured_lower_bound_relaxation	0	8.837368968193647e-09	EX_arg_L_e=0.000738939183|EX_glc_e=0.111311882|EX_his_L_e=8.89771355e-05|EX_lys_L_e=0.000744262277|EX_met_L_e=0.00024345129|EX_phe_L_e=0.000112209089|EX_thr_L_e=0.00280424059|EX_tyr_L_e=0.000271627595|EX_val_L_e=0.0115015167	0.1278171058595741
+producer	ZeLa	U8	P0 to P2	ATPM_min_0	2			
+producer	ZeLa	U8	P0 to P2	minimal_measured_lower_bound_relaxation	0	5.6790864713400766e-08	EX_phe_L_e=0.00875069165	0.008750691649311991
+producer	ZeLa	U8	P2 to P4	ATPM_min_0	0	0.04371466617172625		
+producer	ZeLa	U8	P2 to P4	relax_one_limiting_rate	0	0.0437884858971334	EX_leu_L_e	0.001
+producer	ZeLa	U8	P4 to P6	ATPM_min_0	0	0.027157697412010833		
+producer	ZeLa	U8	P4 to P6	relax_one_limiting_rate	0	0.016332278754489848	EX_glc_e	0.002897395209608686
+producer	ZeLa	U8	P6 to P8	ATPM_min_0	0	0.009002812998537658		
+producer	ZeLa	U8	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.673603223156112e-09	EX_glc_e=0.0667018182	0.06670181816985085
+producer	ZeLa	U8	P8 to P12	ATPM_min_0	2			
+producer	ZeLa	U8	P8 to P12	minimal_measured_lower_bound_relaxation	0	2.6286515260897808e-08	EX_lys_L_e=0.000603318841	0.0006033188411192871
+producer	ZeLa	U8	P12 to P14	ATPM_min_0	2			
+producer	ZeLa	U8	P12 to P14	minimal_measured_lower_bound_relaxation	0	8.849774430208425e-09	EX_arg_L_e=0.000889142859|EX_glc_e=0.149494787|EX_his_L_e=0.000351899282|EX_4hpro_e=0.00143368032|EX_lys_L_e=0.000529566907|EX_phe_L_e=0.000270042911|EX_thr_L_e=0.00272996434|EX_tyr_L_e=9.96518274e-05|EX_val_L_e=0.0266487792	0.1824475144869095

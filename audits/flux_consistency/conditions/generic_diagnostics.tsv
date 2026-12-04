@@ -1,0 +1,97 @@
+variant	cell_line	batch	interval	test	status	growth_h	changed_rate	lower_bound_decrease
+generic	WT	U1	P0 to P2	ATPM_min_0	2			
+generic	WT	U1	P0 to P2	minimal_measured_lower_bound_relaxation	0	1.8638729529133556e-09	EX_glc_e=0.142935409|EX_phe_L_e=0.00893065184|EX_tyr_L_e=0.0147147359	0.16658079688379696
+generic	WT	U1	P2 to P4	ATPM_min_0	0	0.04609450912798295		
+generic	WT	U1	P2 to P4	relax_one_limiting_rate	0	0.01891823727886332	EX_glc_e	0.005618381262076627
+generic	WT	U1	P4 to P6	ATPM_min_0	0	0.025934933401541023		
+generic	WT	U1	P4 to P6	relax_one_limiting_rate	0	0.0017854673857694598	EX_glc_e	0.00277131245856591
+generic	WT	U1	P6 to P8	ATPM_min_0	0	0.006611618009646732		
+generic	WT	U1	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6332753317723607e-09	EX_glc_e=0.00364734197	0.003647341967768447
+generic	WT	U1	P8 to P12	ATPM_min_0	0	0.00013010852190612968		
+generic	WT	U1	P8 to P12	minimal_measured_lower_bound_relaxation	0	2.5775299348048434e-09	EX_glc_e=0.0381096656|EX_val_L_e=0.000731070487	0.038840736077970776
+generic	WT	U1	P12 to P14	ATPM_min_0	2			
+generic	WT	U1	P12 to P14	minimal_measured_lower_bound_relaxation	0	1.1025648520477259e-08	EX_arg_L_e=0.00450624432|EX_glc_e=0.148664966|EX_his_L_e=0.000184085767|EX_4hpro_e=0.00294960703|EX_ile_L_e=0.000195627572|EX_leu_L_e=0.00068713838|EX_lys_L_e=0.00093075701|EX_met_L_e=0.000545367658|EX_phe_L_e=0.000108539825|EX_thr_L_e=0.00143798167|EX_trp_L_e=0.000137097529|EX_val_L_e=0.0107603211	0.17110773386580055
+generic	WT	U2	P0 to P2	ATPM_min_0	2			
+generic	WT	U2	P0 to P2	minimal_measured_lower_bound_relaxation	0	1.993587872209432e-09	EX_glc_e=1.1240222|EX_tyr_L_e=0.0115406922	1.1355628916135072
+generic	WT	U2	P2 to P4	ATPM_min_0	0	0.044297107835083956		
+generic	WT	U2	P2 to P4	relax_one_limiting_rate	0	0.022055359693441638	EX_glc_e	0.00648015125822061
+generic	WT	U2	P4 to P6	ATPM_min_0	0	0.02683025365438534		
+generic	WT	U2	P4 to P6	relax_one_limiting_rate	0	0.014952196421334378	EX_glc_e	0.0037061318837595864
+generic	WT	U2	P6 to P8	ATPM_min_0	2			
+generic	WT	U2	P6 to P8	minimal_measured_lower_bound_relaxation	0	4.074170601738945e-08	EX_thr_L_e=5.51257769e-05	5.5125776858585414e-05
+generic	WT	U2	P8 to P12	ATPM_min_0	2			
+generic	WT	U2	P8 to P12	minimal_measured_lower_bound_relaxation	0	2.953065156559161e-09	EX_glc_e=0.0697068556|EX_his_L_e=0.000232908441	0.0699397640618898
+generic	WT	U2	P12 to P14	ATPM_min_0	2			
+generic	WT	U2	P12 to P14	minimal_measured_lower_bound_relaxation	0	1.174519997014141e-08	EX_arg_L_e=0.00418682861|EX_glc_e=0.167410524|EX_his_L_e=0.00155058378|EX_4hpro_e=0.00439862125|EX_ile_L_e=0.00117695715|EX_leu_L_e=0.00144494759|EX_lys_L_e=0.00127338495|EX_met_L_e=0.000454005626|EX_phe_L_e=0.000484113745|EX_thr_L_e=0.000844576888|EX_trp_L_e=8.18977383e-05|EX_tyr_L_e=0.00071998057|EX_val_L_e=0.0133046025	0.19733102448442047
+generic	WT	U3	P0 to P2	ATPM_min_0	2			
+generic	WT	U3	P0 to P2	minimal_measured_lower_bound_relaxation	0	3.3562189282870104e-08	EX_tyr_L_e=0.0044598531	0.004459853102745999
+generic	WT	U3	P2 to P4	ATPM_min_0	0	0.04501389294327613		
+generic	WT	U3	P2 to P4	relax_one_limiting_rate	0	0.033003908122482425	EX_glc_e	0.006174865544193989
+generic	WT	U3	P4 to P6	ATPM_min_0	0	0.024308160820672893		
+generic	WT	U3	P4 to P6	relax_one_limiting_rate	0	0.0031482246110848674	EX_glc_e	0.0027785874570573875
+generic	WT	U3	P6 to P8	ATPM_min_0	0	0.008899706040162731		
+generic	WT	U3	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6324190447032473e-09	EX_glc_e=0.0399208459	0.039920845939416916
+generic	WT	U3	P8 to P12	ATPM_min_0	2			
+generic	WT	U3	P8 to P12	minimal_measured_lower_bound_relaxation	0	7.257421781823133e-09	EX_his_L_e=0.00249199827|EX_lys_L_e=0.000153355188|EX_thr_L_e=0.00346848145	0.0061138349137624375
+generic	WT	U3	P12 to P14	ATPM_min_0	2			
+generic	WT	U3	P12 to P14	minimal_measured_lower_bound_relaxation	0	9.760568000604692e-09	EX_arg_L_e=0.00862808307|EX_glc_e=0.1736767|EX_4hpro_e=0.00510257728|EX_ile_L_e=0.000174962805|EX_leu_L_e=0.000470707063|EX_lys_L_e=0.0037998837|EX_met_L_e=0.000721378388|EX_phe_L_e=0.000252428031|EX_thr_L_e=0.00291751216|EX_trp_L_e=0.000163750504|EX_val_L_e=0.0283186561	0.22422663892012493
+generic	ZeLa	U4	P0 to P2	ATPM_min_0	2			
+generic	ZeLa	U4	P0 to P2	minimal_measured_lower_bound_relaxation	0	3.0097421156560167e-09	EX_glc_e=0.173777326|EX_4hpro_e=0.00123190518|EX_phe_L_e=0.00685495655	0.18186418773321555
+generic	ZeLa	U4	P2 to P4	ATPM_min_0	0	0.04719178418728224		
+generic	ZeLa	U4	P2 to P4	relax_one_limiting_rate	0	0.03678998584186401	EX_glc_e	0.002949939023416416
+generic	ZeLa	U4	P4 to P6	ATPM_min_0	0	0.023603301999565455		
+generic	ZeLa	U4	P4 to P6	relax_one_limiting_rate	0	0.010520484858730065	EX_glc_e	0.002564526936416812
+generic	ZeLa	U4	P6 to P8	ATPM_min_0	0	0.010958467246058024		
+generic	ZeLa	U4	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6251110759767278e-09	EX_glc_e=0.0258603868	0.025860386821679654
+generic	ZeLa	U4	P8 to P12	ATPM_min_0	2			
+generic	ZeLa	U4	P8 to P12	minimal_measured_lower_bound_relaxation	0	1.0667919558188492e-08	EX_arg_L_e=0.000218996794|EX_his_L_e=0.00726281516|EX_lys_L_e=0.000472679367	0.007954491315928274
+generic	ZeLa	U4	P12 to P14	ATPM_min_0	2			
+generic	ZeLa	U4	P12 to P14	minimal_measured_lower_bound_relaxation	0	8.460447820512595e-09	EX_arg_L_e=0.00289895168|EX_glc_e=0.121650546|EX_4hpro_e=0.00211481941|EX_lys_L_e=0.000950503163|EX_met_L_e=0.000161478468|EX_thr_L_e=0.00102366035|EX_val_L_e=0.0113135191	0.14011347852186914
+generic	ZeLa	U5	P0 to P2	ATPM_min_0	0	0.05792957916339361		
+generic	ZeLa	U5	P0 to P2	relax_one_limiting_rate	0	0.05422728055451528	EX_glc_e	0.002613227552359489
+generic	ZeLa	U5	P2 to P4	ATPM_min_0	0	0.039225684723891235		
+generic	ZeLa	U5	P2 to P4	relax_one_limiting_rate	0	0.0022308546473121895	EX_glc_e	0.0012896119099032129
+generic	ZeLa	U5	P4 to P6	ATPM_min_0	0	0.021067414598742687		
+generic	ZeLa	U5	P4 to P6	relax_one_limiting_rate	0	0.013938943118396226	EX_glc_e	0.00286201290041653
+generic	ZeLa	U5	P6 to P8	ATPM_min_0	0	0.011838668637502506		
+generic	ZeLa	U5	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6250218278201683e-09	EX_glc_e=0.0260571164	0.02605711635321664
+generic	ZeLa	U5	P8 to P12	ATPM_min_0	2			
+generic	ZeLa	U5	P8 to P12	minimal_measured_lower_bound_relaxation	0	1.0668200360631764e-08	EX_arg_L_e=0.000103678085|EX_his_L_e=0.000167573922|EX_lys_L_e=5.22579757e-05	0.00032350998236112065
+generic	ZeLa	U5	P12 to P14	ATPM_min_0	2			
+generic	ZeLa	U5	P12 to P14	minimal_measured_lower_bound_relaxation	0	8.681841319327529e-09	EX_arg_L_e=0.00338626162|EX_glc_e=0.124644698|EX_4hpro_e=0.000916832223|EX_lys_L_e=0.00176225306|EX_met_L_e=0.000137187654|EX_phe_L_e=2.40474263e-05|EX_thr_L_e=0.00194439951|EX_val_L_e=0.0191987517	0.1520144316384792
+generic	ZeLa	U6	P0 to P2	ATPM_min_0	0	0.024677475303711803		
+generic	ZeLa	U6	P0 to P2	relax_one_limiting_rate	0	0.02803365341381088	EX_phe_L_e	0.001
+generic	ZeLa	U6	P2 to P4	ATPM_min_0	0	0.04490244362794535		
+generic	ZeLa	U6	P2 to P4	relax_one_limiting_rate	0	0.04631975812633604	EX_phe_L_e	0.001
+generic	ZeLa	U6	P4 to P6	ATPM_min_0	0	0.023078222709284786		
+generic	ZeLa	U6	P4 to P6	relax_one_limiting_rate	0	0.0004301413604444214	EX_glc_e	0.0018507156580254967
+generic	ZeLa	U6	P6 to P8	ATPM_min_0	0	0.010220202932776753		
+generic	ZeLa	U6	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.625459675786858e-09	EX_glc_e=0.0197908303	0.01979083026166964
+generic	ZeLa	U6	P8 to P12	ATPM_min_0	2			
+generic	ZeLa	U6	P8 to P12	minimal_measured_lower_bound_relaxation	0	2.8692744775339856e-08	EX_arg_L_e=0.00130709749|EX_his_L_e=0.0064074379|EX_lys_L_e=0.00142475175	0.009139287143808692
+generic	ZeLa	U6	P12 to P14	ATPM_min_0	2			
+generic	ZeLa	U6	P12 to P14	minimal_measured_lower_bound_relaxation	0	7.14804943645254e-09	EX_arg_L_e=0.000314311104|EX_glc_e=0.110758556|EX_his_L_e=0.00028531233|EX_lys_L_e=0.000830886371|EX_phe_L_e=0.000616332182|EX_thr_L_e=0.000882901259|EX_val_L_e=0.0175842915	0.13127259112277712
+generic	ZeLa	U7	P0 to P2	ATPM_min_0	0	0.001971547482070218		
+generic	ZeLa	U7	P0 to P2	minimal_measured_lower_bound_relaxation	0	1.6793911063110225e-09	EX_glc_e=0.0875140281	0.08751402806838772
+generic	ZeLa	U7	P2 to P4	ATPM_min_0	0	0.047540349945793633		
+generic	ZeLa	U7	P2 to P4	relax_one_limiting_rate	0	0.046242332826694765	EX_glc_e	0.0041846078898967526
+generic	ZeLa	U7	P4 to P6	ATPM_min_0	0	0.022382087732993383		
+generic	ZeLa	U7	P4 to P6	relax_one_limiting_rate	0	0.008826627342831092	EX_glc_e	0.002460690224446352
+generic	ZeLa	U7	P6 to P8	ATPM_min_0	0	0.009419911080867371		
+generic	ZeLa	U7	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6241937962519554e-09	EX_glc_e=0.0244257379	0.024425737863296992
+generic	ZeLa	U7	P8 to P12	ATPM_min_0	2			
+generic	ZeLa	U7	P8 to P12	minimal_measured_lower_bound_relaxation	0	7.464611586917627e-09	EX_arg_L_e=0.00116291637|EX_glc_e=0.0102832846|EX_his_L_e=0.00041741655|EX_4hpro_e=0.00115074788|EX_lys_L_e=0.000841741195|EX_val_L_e=0.0227114409	0.0365675474916016
+generic	ZeLa	U7	P12 to P14	ATPM_min_0	2			
+generic	ZeLa	U7	P12 to P14	minimal_measured_lower_bound_relaxation	0	8.641428803748771e-09	EX_arg_L_e=0.000738939183|EX_glc_e=0.111311882|EX_his_L_e=8.89771355e-05|EX_lys_L_e=0.000744262277|EX_met_L_e=0.00024345129|EX_phe_L_e=0.000112209089|EX_thr_L_e=0.00280424059|EX_tyr_L_e=0.000271627595|EX_val_L_e=0.0115015167	0.1278171058595741
+generic	ZeLa	U8	P0 to P2	ATPM_min_0	2			
+generic	ZeLa	U8	P0 to P2	minimal_measured_lower_bound_relaxation	0	6.096079524682034e-08	EX_phe_L_e=0.00875069165	0.008750691649311991
+generic	ZeLa	U8	P2 to P4	ATPM_min_0	0	0.04445584768888249		
+generic	ZeLa	U8	P2 to P4	relax_one_limiting_rate	0	0.04488943074947893	EX_trp_L_e	0.001
+generic	ZeLa	U8	P4 to P6	ATPM_min_0	0	0.02993873036137856		
+generic	ZeLa	U8	P4 to P6	relax_one_limiting_rate	0	0.015645294224360975	EX_glc_e	0.002897395209608686
+generic	ZeLa	U8	P6 to P8	ATPM_min_0	0	0.008661308655039562		
+generic	ZeLa	U8	P6 to P8	minimal_measured_lower_bound_relaxation	0	1.6263918482019693e-09	EX_glc_e=0.0667018182	0.06670181816985085
+generic	ZeLa	U8	P8 to P12	ATPM_min_0	2			
+generic	ZeLa	U8	P8 to P12	minimal_measured_lower_bound_relaxation	0	2.8692767536979974e-08	EX_lys_L_e=0.000603318841	0.0006033188411192871
+generic	ZeLa	U8	P12 to P14	ATPM_min_0	2			
+generic	ZeLa	U8	P12 to P14	minimal_measured_lower_bound_relaxation	0	8.614685318556108e-09	EX_arg_L_e=0.000889142859|EX_glc_e=0.149494787|EX_his_L_e=0.000351899282|EX_4hpro_e=0.00143368032|EX_lys_L_e=0.000529566907|EX_phe_L_e=0.000270042911|EX_thr_L_e=0.00272996434|EX_tyr_L_e=9.96518274e-05|EX_val_L_e=0.0266487792	0.1824475144869095

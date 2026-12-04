@@ -1,0 +1,18 @@
+precursor	output_family	products	all_restored_maximum	tested_singletons	positive_singletons	positive_ids
+glucose_only	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+lnlc	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+lnlncg	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+dlnlcg	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+arachd	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+adrn	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+dcsptn1	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+tettet6	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+tetpent6	n3	lnlnca|strdnc|tmndnc|clpnd|crvnc|tetpent3|tethex3	0.0	127	0	
+glucose_only	n6	lnlc|lnlncg|dlnlcg|arachd|adrn|dcsptn1|tettet6|tetpent6	0.0	127	0	
+lnlnca	n6	lnlc|lnlncg|dlnlcg|arachd|adrn|dcsptn1|tettet6|tetpent6	0.0	127	0	
+strdnc	n6	lnlc|lnlncg|dlnlcg|arachd|adrn|dcsptn1|tettet6|tetpent6	0.0	127	0	
+tmndnc	n6	lnlc|lnlncg|dlnlcg|arachd|adrn|dcsptn1|tettet6|tetpent6	0.0	127	0	
+clpnd	n6	lnlc|lnlncg|dlnlcg|arachd|adrn|dcsptn1|tettet6|tetpent6	0.0	127	0	
+crvnc	n6	lnlc|lnlncg|dlnlcg|arachd|adrn|dcsptn1|tettet6|tetpent6	0.0	127	0	
+tetpent3	n6	lnlc|lnlncg|dlnlcg|arachd|adrn|dcsptn1|tettet6|tetpent6	0.0	127	0	
+tethex3	n6	lnlc|lnlncg|dlnlcg|arachd|adrn|dcsptn1|tettet6|tetpent6	0.0	127	0	

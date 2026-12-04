@@ -1,0 +1,3 @@
+reference	threshold_fraction	tested_in_model	TP	FP	FN	TN
+WT U1 P2 to P4; generic biomass	0.1	1962	114	66	251	1531
+WT U1 P2 to P4; generic biomass	0.9	1962	122	81	243	1516
