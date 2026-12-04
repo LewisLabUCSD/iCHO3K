@@ -1,4 +1,5 @@
 """Compare the rebuilt releases with the historical 48-interval growth benchmark."""
+import argparse
 import csv
 import sys
 from pathlib import Path
@@ -10,13 +11,13 @@ sys.path.insert(0, str(HERE.parent / "conditions"))
 from audit_conditions import ROOT, condition_rows, read_model, scenario_bounds, solve, write_table
 
 
-def main():
+def main(model_dir=ROOT / "iCHO3K/Model", output_dir=HERE):
     with (HERE.parent / "excluded_reactions/culture_growth.tsv").open() as stream:
         previous = {(r["objective"], r["cell_line"], r["batch"], r["interval"]): r
                     for r in csv.DictReader(stream, delimiter="\t") if r["test"] == "baseline"}
     rows, ranges = [], []
     for objective, suffix in (("generic", "cho_generic"), ("producer", "cho_prod_generic")):
-        model = ROOT / "iCHO3K/Model" / f"iCHO3K_{suffix}_unblocked.json"
+        model = model_dir / f"iCHO3K_{suffix}_unblocked.json"
         ids, matrix, base, biomass = read_model(model)
         for line, sample in condition_rows():
             batch, interval = sample["Batch ID"], sample["Interval"]
@@ -47,9 +48,14 @@ def main():
                     ranges.append(dict(reaction_id=rid, minimum_flux=f"{low.x[ids[rid]]:.10g}",
                                        maximum_flux=f"{high.x[ids[rid]]:.10g}"))
     assert len(rows) == 96 and not previous
-    write_table(HERE / "culture_comparison.tsv", rows)
-    write_table(HERE / "wt_u1_flux_ranges.tsv", ranges)
+    write_table(output_dir / "culture_comparison.tsv", rows)
+    write_table(output_dir / "wt_u1_flux_ranges.tsv", ranges)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--model-dir", type=Path, default=ROOT / "iCHO3K/Model")
+    parser.add_argument("--output-dir", type=Path, default=HERE)
+    args = parser.parse_args()
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    main(args.model_dir, args.output_dir)

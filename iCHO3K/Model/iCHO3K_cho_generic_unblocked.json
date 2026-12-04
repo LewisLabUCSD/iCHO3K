@@ -14933,14 +14933,14 @@
 },
 {
 "id":"dcsptn1crn_r",
-"name":"Docosa-4,7,10,13,16-pentaenoyl carnitine",
+"name":"(4Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-L-carnitine",
 "compartment":"r",
 "charge":0,
 "formula":"C29H47NO4"
 },
 {
 "id":"dcsptn1crn_c",
-"name":"Docosa-4,7,10,13,16-pentaenoyl carnitine",
+"name":"(4Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-L-carnitine",
 "compartment":"c",
 "charge":0,
 "formula":"C29H47NO4"
@@ -15948,7 +15948,7 @@
 },
 {
 "id":"dcsptn1crn_m",
-"name":"Docosa-4,7,10,13,16-pentaenoyl carnitine",
+"name":"(4Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-L-carnitine",
 "compartment":"m",
 "charge":0,
 "formula":"C29H47NO4"
@@ -33052,6 +33052,27 @@
 "compartment":"x",
 "charge":-1,
 "formula":"C6H8NO2"
+},
+{
+"id":"adrncrn_c",
+"name":"(7Z,10Z,13Z,16Z)-docosatetraenoyl-L-carnitine",
+"compartment":"c",
+"charge":0,
+"formula":"C29H49NO4"
+},
+{
+"id":"adrncrn_m",
+"name":"(7Z,10Z,13Z,16Z)-docosatetraenoyl-L-carnitine",
+"compartment":"m",
+"charge":0,
+"formula":"C29H49NO4"
+},
+{
+"id":"adrncrn_r",
+"name":"(7Z,10Z,13Z,16Z)-docosatetraenoyl-L-carnitine",
+"compartment":"r",
+"charge":0,
+"formula":"C29H49NO4"
 }
 ],
 "reactions":[
@@ -73318,16 +73339,16 @@
 },
 {
 "id":"HMR_2896",
-"name":"HMR_2896",
+"name":"ER adrenoyl-L-carnitine/carnitine exchange (C22:4 n-6)",
 "metabolites":{
+"adrncrn_c":1,
+"adrncrn_r":-1,
 "crn_c":-1,
-"crn_r":1,
-"dcsptn1crn_c":1,
-"dcsptn1crn_r":-1
+"crn_r":1
 },
 "lower_bound":-1000.0,
 "upper_bound":1000.0,
-"gene_reaction_rule":"100755796",
+"gene_reaction_rule":"",
 "subsystem":"TRANSPORT, ENDOPLASMIC RETICULAR",
 "annotation":{
 "confidence_score":"1.0",
@@ -73338,19 +73359,19 @@
 },
 {
 "id":"HMR_2897",
-"name":"Carnitine O-Acetyltransferase",
+"name":"ER carnitine acyltransferase (C22:4 n-6)",
 "metabolites":{
 "adrncoa_r":-1,
+"adrncrn_r":1,
 "coa_r":1,
-"crn_r":-1,
-"dcsptn1crn_r":1
+"crn_r":-1
 },
 "lower_bound":-1000.0,
 "upper_bound":1000.0,
-"gene_reaction_rule":"100762198",
+"gene_reaction_rule":"",
 "subsystem":"TRANSPORT, ENDOPLASMIC RETICULAR",
 "annotation":{
-"confidence_score":"3.0",
+"confidence_score":"1.0",
 "kcat_b":"nan",
 "kcat_f":"nan",
 "molwt":"nan"
@@ -73358,7 +73379,7 @@
 },
 {
 "id":"HMR_2899",
-"name":"Carnitine O-Acetyltransferase",
+"name":"ER carnitine acyltransferase (C22:5 n-6)",
 "metabolites":{
 "coa_r":1,
 "crn_r":-1,
@@ -73367,10 +73388,10 @@
 },
 "lower_bound":-1000.0,
 "upper_bound":1000.0,
-"gene_reaction_rule":"100762198",
+"gene_reaction_rule":"",
 "subsystem":"TRANSPORT, ENDOPLASMIC RETICULAR",
 "annotation":{
-"confidence_score":"3.0",
+"confidence_score":"1.0",
 "kcat_b":"nan",
 "kcat_f":"nan",
 "molwt":"nan"
@@ -76208,12 +76229,12 @@
 },
 {
 "id":"HMR_2760",
-"name":"HMR_2760",
+"name":"Mitochondrial adrenoyl-L-carnitine/carnitine exchange (C22:4 n-6)",
 "metabolites":{
+"adrncrn_c":1,
+"adrncrn_m":-1,
 "crn_c":-1,
-"crn_m":1,
-"dcsptn1crn_c":1,
-"dcsptn1crn_m":-1
+"crn_m":1
 },
 "lower_bound":-1000.0,
 "upper_bound":1000.0,
@@ -115184,7 +115205,7 @@
 },
 {
 "id":"FTHFCL",
-"name":"5-formethyltetrahydrofolate cyclo-ligase",
+"name":"5-formyltetrahydrofolate cyclo-ligase",
 "metabolites":{
 "5fthf_c":-1,
 "adp_c":1,
@@ -115628,27 +115649,6 @@
 "kcat_b":"nan",
 "kcat_f":"2.13",
 "molwt":"35909.080"
-}
-},
-{
-"id":"HMR_9726",
-"name":"5-Formyltetrahydrofolate:L-Glutamate N-Formiminotransferase",
-"metabolites":{
-"5fthf_c":-1,
-"forglu_c":1,
-"glu_L_c":-1,
-"h_c":-1,
-"thf_c":1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100754097",
-"subsystem":"FOLATE METABOLISM",
-"annotation":{
-"confidence_score":"1.1",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"nan"
 }
 },
 {
@@ -121875,12 +121875,12 @@
 },
 {
 "id":"ADRNCPT1",
-"name":"carnitine O-palmitoyltransferase",
+"name":"Carnitine palmitoyltransferase 1 (C22:4 n-6)",
 "metabolites":{
 "adrncoa_c":-1,
+"adrncrn_c":1,
 "coa_c":1,
-"crn_c":-1,
-"dcsptn1crn_c":1
+"crn_c":-1
 },
 "lower_bound":-1000.0,
 "upper_bound":1000.0,
@@ -121895,12 +121895,12 @@
 },
 {
 "id":"ADRNCPT2",
-"name":"carnitine transferase",
+"name":"Carnitine palmitoyltransferase 2 (C22:4 n-6)",
 "metabolites":{
 "adrncoa_m":1,
+"adrncrn_m":-1,
 "coa_m":-1,
-"crn_m":1,
-"dcsptn1crn_m":-1
+"crn_m":1
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,
@@ -121911,24 +121911,6 @@
 "kcat_b":"nan",
 "kcat_f":"367.0",
 "molwt":"74457.020"
-}
-},
-{
-"id":"ADRNCRNt",
-"name":"transport into the mitochondria (carnitine)",
-"metabolites":{
-"dcsptn1crn_c":-1,
-"dcsptn1crn_m":1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100765000",
-"subsystem":"FATTY ACID METABOLISM",
-"annotation":{
-"confidence_score":"3.0",
-"kcat_b":"nan",
-"kcat_f":"nan",
-"molwt":"32941.530"
 }
 },
 {
@@ -122915,7 +122897,7 @@
 },
 {
 "id":"DCSPTN1CPT1",
-"name":"carnitine O-palmitoyltransferase",
+"name":"Carnitine palmitoyltransferase 1 (C22:5 n-6)",
 "metabolites":{
 "coa_c":1,
 "crn_c":-1,
@@ -122935,7 +122917,7 @@
 },
 {
 "id":"DCSPTN1CPT2",
-"name":"carnitine transferase",
+"name":"Carnitine palmitoyltransferase 2 (C22:5 n-6)",
 "metabolites":{
 "coa_m":-1,
 "crn_m":1,
@@ -163272,29 +163254,6 @@
 }
 },
 {
-"id":"r0283",
-"name":"carnosine synthase",
-"metabolites":{
-"ala_B_c":-1,
-"amp_c":1,
-"atp_c":-1,
-"carn_c":1,
-"h_c":1,
-"his_L_c":-1,
-"ppi_c":1
-},
-"lower_bound":0.0,
-"upper_bound":1000.0,
-"gene_reaction_rule":"100765077",
-"subsystem":"BETA-ALANINE METABOLISM",
-"annotation":{
-"confidence_score":"4.0",
-"kcat_b":"nan",
-"kcat_f":"1152.0",
-"molwt":"89457.960"
-}
-},
-{
 "id":"r0466",
 "name":"alpha-Aminobutyryl histidine hydrolase",
 "metabolites":{
@@ -164596,20 +164555,20 @@
 },
 {
 "id":"r0465",
-"name":"homocarnosine-carnosine synthetase",
+"name":"homocarnosine synthase",
 "metabolites":{
 "4abut_c":-1,
-"amp_c":1,
+"adp_c":1,
 "atp_c":-1,
 "h_c":1,
 "hcarn_c":1,
 "his_L_c":-1,
-"ppi_c":1
+"pi_c":1
 },
 "lower_bound":0.0,
 "upper_bound":1000.0,
 "gene_reaction_rule":"100765077",
-"subsystem":"FATTY ACID METABOLISM",
+"subsystem":"HISTIDINE METABOLISM",
 "annotation":{
 "confidence_score":"1.25",
 "kcat_b":"nan",
@@ -166925,10 +166884,10 @@
 "oaa_m":-1,
 "pyr_m":1
 },
-"lower_bound":-1000.0,
+"lower_bound":0.0,
 "upper_bound":1000.0,
 "gene_reaction_rule":"100766004",
-"subsystem":"EXCHANGE/DEMAND/SINK",
+"subsystem":"PYRUVATE METABOLISM",
 "annotation":{
 "confidence_score":"4.0",
 "kcat_b":"nan",
@@ -189970,6 +189929,46 @@
 "subsystem":"FATTY ACID METABOLISM",
 "annotation":{
 "confidence_score":"2.0",
+"kcat_b":"nan",
+"kcat_f":"nan",
+"molwt":"nan"
+}
+},
+{
+"id":"HMR_2764",
+"name":"Mitochondrial docosapentaenoyl-L-carnitine/carnitine exchange (C22:5 n-6)",
+"metabolites":{
+"crn_c":1,
+"crn_m":-1,
+"dcsptn1crn_c":-1,
+"dcsptn1crn_m":1
+},
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
+"gene_reaction_rule":"100765000",
+"subsystem":"TRANSPORT, MITOCHONDRIAL",
+"annotation":{
+"confidence_score":"3.0",
+"kcat_b":"nan",
+"kcat_f":"nan",
+"molwt":"nan"
+}
+},
+{
+"id":"HMR_2898",
+"name":"ER docosapentaenoyl-L-carnitine/carnitine exchange (C22:5 n-6)",
+"metabolites":{
+"crn_c":1,
+"crn_r":-1,
+"dcsptn1crn_c":-1,
+"dcsptn1crn_r":1
+},
+"lower_bound":-1000.0,
+"upper_bound":1000.0,
+"gene_reaction_rule":"",
+"subsystem":"TRANSPORT, ENDOPLASMIC RETICULAR",
+"annotation":{
+"confidence_score":"1.0",
 "kcat_b":"nan",
 "kcat_f":"nan",
 "molwt":"nan"

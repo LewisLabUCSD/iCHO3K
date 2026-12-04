@@ -189,10 +189,35 @@ def all_samples():
 
 
 def check_retired_reactions(model):
-    retired = [rid for rid in ("ARTFR13", "r1253", "r1254") if rid in model.reactions]
+    """Check release chemistry for reactions retained by a current parent or extraction."""
+    retired = [rid for rid in ("ARTFR13", "r1253", "r1254", "ADRNCRNt", "r0283", "GAUGE-R03189")
+               if rid in model.reactions]
     if retired:
         raise ValueError(f"{model.id} still contains retired reactions {retired}. "
                          "Use the curated release or re-extract its condition-specific model.")
+
+    # Require the curated coupling while allowing extra enzyme-budget terms in an extraction.
+    # Zero coefficients distinguish AMP/PPi and formiminoglutamate from the intended products.
+    markers = {
+        "r0465": {"4abut_c": -1, "atp_c": -1, "his_L_c": -1, "adp_c": 1, "hcarn_c": 1,
+                  "h_c": 1, "pi_c": 1, "amp_c": 0, "ppi_c": 0},
+        "OAADC": {"oaa_m": -1, "h_m": -1, "co2_m": 1, "pyr_m": 1},
+        "HMR_9726": {"5fthf_c": -1, "glu_L_c": -1, "Nforglu_c": 1, "thf_c": 1,
+                     "h_c": 1, "forglu_c": 0},
+    }
+    for rid, expected in markers.items():
+        if rid not in model.reactions:
+            continue
+        reaction = model.reactions.get_by_id(rid)
+        actual = {met.id: coefficient for met, coefficient in reaction.metabolites.items()}
+        substrate = next(met for met, coefficient in expected.items() if coefficient < 0)
+        scale = actual.get(substrate, 0) / expected[substrate]
+        if not scale or any(not math.isclose(actual.get(met, 0), scale * coefficient)
+                            for met, coefficient in expected.items()):
+            raise ValueError(f"{model.id} has an earlier or incompatible {rid} equation. "
+                             "Check the source model used for extraction.")
+        if rid == "OAADC" and min(scale * bound for bound in reaction.bounds) < -1e-9:
+            raise ValueError(f"{model.id} allows ATP-independent pyruvate carboxylation through OAADC.")
 
 
 def run_section5(model_source="current", release="cho_generic", legacy_sensitivity=False, context_directory=None):

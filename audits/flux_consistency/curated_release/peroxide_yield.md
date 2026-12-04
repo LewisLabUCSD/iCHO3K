@@ -1,6 +1,6 @@
 # Peroxide production with one organic substrate
 
-The corrected source and both releases retain methionine salvage and lipid synthesis. Maximum peroxide export falls from 32.151 to 12.000 per glucose and from 193.980 to 72.020 per hexacosanoate. These are theoretical capacities under the specified exchange bounds. Actual CHO production depends on electron partitioning, antioxidant systems and culture conditions.
+Correcting `UNK2` and retiring `ARTFR13` reduced maximum peroxide export from 32.151 to 12.000 per glucose and from 193.980 to 72.020 per hexacosanoate. The current source and both releases yield 12.000 and 70.030, respectively. These values measure theoretical capacity under the exchange bounds below. Actual CHO production depends on electron partitioning, antioxidant systems and culture conditions.
 
 ## Source changes
 
@@ -21,8 +21,10 @@ The assay closes every boundary, then permits water, oxygen and protons in eithe
 | `74ce1d3`, with the two historical donor-free bypasses blocked | 34.151 | 206.980 |
 | `fbe8da8`, immediately before these edits | 32.151 | 193.980 |
 | Same model with only the balanced `UNK2` equation | 12.348 | 73.736 |
-| Current full-workbook build and both unblocked releases | 12.000 | 72.020 |
+| Same model with only `ARTFR13` closed | 32.151 | 185.930 |
+| Both edits in `fbe8da8` and the ensuing release (`aecffb4`) | 12.000 | 72.020 |
+| Current full-workbook build and both unblocked releases | 12.000 | 70.030 |
 
-The source and released networks also satisfy the electron-pair bounds on acetate, myristate, palmitate and stearate, and retain zero donor-free peroxide. The glucose maximum reaches its theoretical ceiling because the assay maximizes peroxide with no growth requirement. Retiring two erroneous stearidonate activation equations also brings seven omega-3 donor yields within their ceilings. [Omega-3 donor stress test](n3_peroxide.md)
+The source and released networks also satisfy the electron-pair bounds on acetate, myristate, palmitate and stearate, and retain zero donor-free peroxide. The glucose maximum reaches its theoretical ceiling in this assay with no growth requirement. The later correction to the direction of `OAADC` lowered the maximum for hexacosanoate. Seven omega-3 donors also support positive peroxide production within their respective ceilings. [Pyruvate carboxylase bypass](pathway_curation.md) · [Omega-3 donor stress test](n3_peroxide.md)
 
-Run `python -B audits/flux_consistency/curated_release/peroxide_yield.py` from a Git checkout containing the two historical revisions. The script recomputes each individual intervention and checks the full-workbook result against both released models. [Numerical results for every donor](peroxide_yield.tsv) · [Fatty-acid pathway controls](fatty_acid_controls.tsv)
+Run `python -B audits/flux_consistency/curated_release/peroxide_yield.py` from a Git checkout containing `74ce1d3`, `fbe8da8` and `aecffb4`. The script recomputes the individual interventions and checks their combined effect against the first release that carried both edits. Rows ending in `_recorded` preserve the workbook and producer results archived at that revision. The current test independently compares the full workbook with both released models for every donor. [Numerical results for every donor](peroxide_yield.tsv) · [Fatty-acid pathway controls](fatty_acid_controls.tsv)

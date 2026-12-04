@@ -28,29 +28,10 @@
 - **Artifacts:** curated datasets, notebooks (Python & MATLAB), figures, and utilities to reproduce key analyses
 
 **Model provided in this repository**
-> **Note:** The model files distributed in `iCHO3K/Model/` correspond to an **unblocked** version of the full iCHO3K network. In this version, blocked reactions have been removed and boundary reactions have been configured to support context-specific model generation with tools such as **mCADRE**.  
-> Each unblocked iCHO3K model contains **8,408 reactions, 4,722 metabolites, and 2,953 genes**, including the curated mitochondrial pyruvate dehydrogenase reaction (`PDHm`).
-> To reproduce the full and unblocked models, run the [build notebook](Python/Model_builder.ipynb) from the `Python/` directory through the unblocked export cell.
 
-The current [source workbook](iCHO3K/Dataset/iCHO3K.xlsx) contains 10,985 reaction records. It retains the oxygen-coupled peroxisomal oxidase `FAOXC101C102x` and removes its two alternative encodings, `HMR_3321` and `RE1519X`.
+The [model directory](iCHO3K/Model/) contains the unblocked generic and producer CHO models in JSON, SBML and MATLAB formats. They share the same network (8,407 reactions, 4,725 metabolites and 2,953 genes) and use different biomass objectives. Their boundary settings support context-specific extraction with mCADRE. See [Model formats & I/O](#model-formats--io) to load a model.
 
-**Restored activities and remaining limits**
-
-The current releases restore leucine and isoleucine oxidation by BCKDH, mitochondrial 2-oxoadipate dehydrogenase, NAD-dependent IDH3 and succinate oxidation coupled to ubiquinone. Valine oxidation uses the three retained BCKDH steps. The reviewed exclusions are shared by the builder and analysis notebooks. [Current exclusions](iCHO3K/Dataset/build_exclusions.tsv) · [Decisions for all 127 historical exclusions and 29 companion reactions](audits/flux_consistency/curated_release/reaction_decisions.tsv)
-
-Correcting alpha-linolenoyl-CoA oxidation and retiring the peroxide-producing isomerase removes donor-free peroxide export in the tested medium. Extracellular alpha-linolenate can feed the mitochondrial shortening pathway. Delivery to the corresponding peroxisomal pathway remains unresolved. Correcting glutamine transaminase `UNK2` and retiring the artificial C14 pool reaction `ARTFR13` brought peroxide yields on glucose and C26:0 within their electron budgets. Section 5 of the computational notebook tests the current parent under measured culture bounds and retries infeasible intervals with the ATP maintenance requirement active. The cytosolic and ER stearidonate ligases preserve all four double bonds. Removing the two erroneous saturation reactions brings all seven tested omega-3 peroxide yields below their electron budgets. Closed cofactor cycles still affect IDH3 flux. [Omega-3 controls](audits/flux_consistency/curated_release/n3_peroxide.md) · [Peroxide yield tests](audits/flux_consistency/curated_release/peroxide_yield.md) · [Culture pFBA notebook](Python/Computational%20Tests.ipynb#pFBA) · [Culture pFBA results](audits/flux_consistency/curated_release/section5_pfba.md) · [Curation and validation](audits/flux_consistency/curated_release/README.md)
-
-**Omega-3 and omega-6 fatty acids**
-
-- At C18, `r1169` and `r1259` now use alpha-linolenoyl-CoA for the alpha-linolenate reactions. Gamma-linolenate belongs to the omega-6 family. Interchanging the two allowed an unmodified mammalian cell model to make omega-3 lipids from linoleate. [Experimental comparison with mice expressing an omega-3 desaturase](https://www.nature.com/articles/427504a)
-- At C22, the two docosapentaenoyl-CoA isomers have distinct shortening products. The omega-3 isomer yields EPA-CoA and the omega-6 isomer yields arachidonoyl-CoA. The corrected DHA-to-EPA pathway uses NADPH. The new peroxisomal reaction `DECR_ECI226n3p` combines the reductase and isomerase steps, with a gene assignment based on mammalian orthology. [Human fibroblast fatty-acid oxidation](https://pubmed.ncbi.nlm.nih.gov/8327852/) · [DHA retroconversion](https://pubmed.ncbi.nlm.nih.gov/1825021/) · [Human peroxisomal isomerase](https://pubmed.ncbi.nlm.nih.gov/10419495/)
-- The C22:4 omega-6 elongation and shortening reactions use the ketoacyl intermediate `CE4833` and hydroxyacyl intermediate `CE4831`. This restores the mitochondrial dehydrogenase `3HDH224n6m`. At C24, four compartment-specific hydroxyacyl-CoA records distinguish the omega-6 intermediate from the omega-3 species `CE4849`. The exact C3 stereochemistry remains unspecified in the cytosolic, ER and peroxisomal records.
-
-For scripts that use reaction IDs, `3HDH226n3p` is now `3HDH224n6p`. The `ACOAD225n3`, `DECR226n3` and `DDCI225n3` reactions now use `n6` in both their mitochondrial (`m`) and peroxisomal (`p`) IDs. The six legacy IDs retired without renaming are `3HAD226n3m/p`, `ACACT226n3m/p`, `3HDH226n3m` and `FAOXC226C227m`.
-
-Separating the C24 isomers leaves 13 source reactions blocked under the standard build conditions. Two lead to cytosolic C24:4 omega-6 acyl-CoA, and eleven belong to C24:4 omega-3 elongation and carnitine transport. Temporary product demands in the full reconstruction restore flux through these reactions. The cytosolic omega-6 product `CE4837_c` and the connected `tettet6coa_c` have the same acyl-chain structure and modeled charge. Their separate records warrant review. The ER route from adrenate to C24:4 omega-6 remains active in both releases. [Experimental evidence for mammalian C22-to-C24 elongation](https://pmc.ncbi.nlm.nih.gov/articles/PMC3023544/)
-
-The [lipid and energy regression tests](Python/Computational%20Tests.ipynb) supply glucose and one fatty-acid precursor at a time. They test 112 directional conversions between seven omega-3 and eight omega-6 fatty acids, check uptake of every precursor, and verify 12 within-family routes, including linoleate to arachidonate and alpha-linolenate to DHA. These assays measure model capacity under the specified medium. Relative pathway use in CHO requires independent flux data.
+To build the full reconstruction from the Excel dataset or regenerate an unblocked model, run the [model builder](Python/Model_builder.ipynb) from the `Python/` directory. The [curation history](audits/README.md) documents changes since the published reconstruction.
 
 If you use this repository or the iCHO3K model, please see **Citing** below.
 
@@ -123,8 +104,8 @@ Python/
 │   └── retrieveTurnoverNumber.ipynb     # Fetch turnover numbers and molecular weights from the BRENDA
 │                 
 ├── Supplementary Notebooks/             # Supplementary Notebooks with extra information of previous reconstructions
-├── Comparison..Reconstructions.ipynb    # Comparison of iCHO3K with previous CHO reconstructions
-├── Computational_Tests.ipynb            # pFBA Simulations & tSNE embeddings
+├── Comparison of Metabolic Reconstructions.ipynb    # Comparison of iCHO3K with previous CHO reconstructions
+├── Computational Tests.ipynb            # pFBA Simulations & tSNE embeddings
 ├── Model_builder.ipynb                  # iCHO3K Model Buider
 ├── Calculate_specific_rates.ipynb       # Preprocess of spent media data into GEM fluxes
 └── ZeLa_fluxomics.ipynb                 # ZeLa fluxomics data
@@ -149,7 +130,7 @@ Python/
 ## Installation & setup
 
 ### Option 1 — Recommended (via environment.yml)
-Create the exact conda environment shipped with the repo:
+Create the conda environment from the repository definition:
 
 ```bash
 conda env create -f environment.yml
@@ -157,7 +138,7 @@ conda activate icho3k
 ```
 
 ### Option 2 — Pip-only (subset)
-If you prefer pip, use the lightweight set (no native solvers or libSBML):
+For a pip installation, use the packages listed in `requirements.txt`.
 ```bash
 python -m venv .venv && source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -175,7 +156,7 @@ conda install -c conda-forge graphviz pygraphviz ndex2
 
 ### MATLAB (optional)
 - MATLAB R2022b+ recommended (earlier versions likely workable).
-- Add `Notebooks/Matlab/` to your MATLAB path.
+- Add the repository’s `Matlab/` directory and the required COBRA Toolbox functions to your MATLAB path.
 
 ---
 
@@ -298,7 +279,8 @@ for rxn in model.boundary:
     if rxn.id.startswith("DM_"):
         rxn.bounds = (0,1000)
 
-model.solver = 'gurobi'
+# Select a solver available in your environment, e.g. 'glpk' or 'gurobi'.
+model.solver = 'glpk'
 blocked_reactions = find_blocked_reactions(model)
 
 ## Step 2: Remove blocked reactions from the model
@@ -388,7 +370,9 @@ Many figures in **Analyses/** and the accompanying publication (https://doi.org/
 - **Growth rate prediction (WT vs ZeLa)** →  
   [Computational Tests, section 5](Python/Computational%20Tests.ipynb#pFBA) · [Published figures](Analyses/growth_rate_pred/)
 
-> Most notebooks begin with a “Paths & Environment” cell—update paths as needed. For strict reproducibility, pin exact package versions via `environment.yml` and use releases/DOI snapshots.
+To regenerate the WT and ZeLa exchange-rate inputs from the culture workbooks, run [Calculate specific rates](Python/Calculate_specific_rates.ipynb). Its default assay selection reproduces the deposited rates, and the notebook writes new files under `Analyses/data_preprocessing/specific_rates/`.
+
+Section 5 uses the distributed parent model by default. Set `model_source = "published"` in that section to run the deposited WT and ZeLa reduced models. Record the repository revision and package versions when comparing results across releases.
 
 ---
 
@@ -400,7 +384,7 @@ Curated inputs and derived artifacts are organized under **Data/**. Key elements
 - **Experimentally validated CHO essential genes** → `Data/Gene_Essentiality/`  
 - **GPR from Recon3D to CHO mapping** → `Data/GPR_Mapping/`   
 - **Metabolite Curation Files** → `Data/Metabolites/`  
-- **Soruce Reconstructions Datasets and Models** → `Data/Metabolites/`  
+- **Source reconstruction datasets and models** → `Data/Reconciliation/`
 - **ZeLa vs WT Fed-batch Process Raw Data** → `Data/ZeLa Data/`
 - **ZeLa vs WT Fed-batch Process pre-processed Data** → `Data/Uptake_Secretion_Rates/`
   
@@ -415,10 +399,10 @@ Curated inputs and derived artifacts are organized under **Data/**. Key elements
   import cobra
 
   # JSON
-  m_json = cobra.io.load_json_model("iCHO3K/Model/<model_name>.json")
+  m_json = cobra.io.load_json_model("iCHO3K/Model/iCHO3K_cho_generic_unblocked.json")
 
   # SBML
-  m_sbml = cobra.io.read_sbml_model("iCHO3K/Model/<model_name>.xml")
+  m_sbml = cobra.io.read_sbml_model("iCHO3K/Model/iCHO3K_cho_generic_unblocked.xml")
   ```
 ---
 

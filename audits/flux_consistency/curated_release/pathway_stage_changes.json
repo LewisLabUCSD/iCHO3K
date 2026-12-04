@@ -1,0 +1,166 @@
+{
+  "baseline": {
+    "sha256": {
+      "cho_generic": "91cbe944313d160aa6cf0f6a137a23b126a420b587b6d99420b10df41d62cb4e",
+      "cho_prod_generic": "de534df556576acbb382aaf5e0df3321cfd0887f52d1f7fd907e001a8d6da38a"
+    }
+  },
+  "carnosine": {
+    "sha256": {
+      "cho_generic": "978044073d89784c2bc55bd564d7ae5bc82f82b0a7be91592cac6364e7210383",
+      "cho_prod_generic": "d8628a13719b98c2dfd954c363c59924f46a3aa40856eca2be3b6a559dd9795b"
+    },
+    "revert": {
+      "reactions": {
+        "changed": {
+          "r0465": {
+            "id": "r0465",
+            "name": "homocarnosine-carnosine synthetase",
+            "metabolites": {
+              "4abut_c": -1,
+              "amp_c": 1,
+              "atp_c": -1,
+              "h_c": 1,
+              "hcarn_c": 1,
+              "his_L_c": -1,
+              "ppi_c": 1
+            },
+            "lower_bound": 0.0,
+            "upper_bound": 1000.0,
+            "gene_reaction_rule": "100765077",
+            "subsystem": "FATTY ACID METABOLISM",
+            "annotation": {
+              "confidence_score": "1.25",
+              "kcat_b": "nan",
+              "kcat_f": "92.0",
+              "molwt": "89457.960"
+            }
+          }
+        },
+        "added_ids": [],
+        "removed": [
+          [
+            6372,
+            {
+              "id": "r0283",
+              "name": "carnosine synthase",
+              "metabolites": {
+                "ala_B_c": -1,
+                "amp_c": 1,
+                "atp_c": -1,
+                "carn_c": 1,
+                "h_c": 1,
+                "his_L_c": -1,
+                "ppi_c": 1
+              },
+              "lower_bound": 0.0,
+              "upper_bound": 1000.0,
+              "gene_reaction_rule": "100765077",
+              "subsystem": "BETA-ALANINE METABOLISM",
+              "annotation": {
+                "confidence_score": "4.0",
+                "kcat_b": "nan",
+                "kcat_f": "1152.0",
+                "molwt": "89457.960"
+              }
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "oaadc": {
+    "sha256": {
+      "cho_generic": "b1de8bf1f8b3997471f8722677958c039b439609cd4235a294d985862c05cde8",
+      "cho_prod_generic": "b0ad41ccc7f34aea4c6295357146a0e26c4011ec9ca082ff982638ee30a37595"
+    },
+    "revert": {
+      "reactions": {
+        "changed": {
+          "OAADC": {
+            "id": "OAADC",
+            "name": "oxaloacetate decarboxylase",
+            "metabolites": {
+              "co2_m": 1,
+              "h_m": -1,
+              "oaa_m": -1,
+              "pyr_m": 1
+            },
+            "lower_bound": -1000.0,
+            "upper_bound": 1000.0,
+            "gene_reaction_rule": "100766004",
+            "subsystem": "EXCHANGE/DEMAND/SINK",
+            "annotation": {
+              "confidence_score": "4.0",
+              "kcat_b": "nan",
+              "kcat_f": "104.0",
+              "molwt": "24352.060"
+            }
+          }
+        },
+        "added_ids": [],
+        "removed": []
+      }
+    }
+  },
+  "folate": {
+    "sha256": {
+      "cho_generic": "645cb233104006e3d45c71b7869945b39c8a0872a15f02ad38bc075c077f0b0d",
+      "cho_prod_generic": "06321510345aa90dc43d6abde6aefce354ec9b045b15b0ea48e4f50682ca9c78"
+    },
+    "revert": {
+      "reactions": {
+        "changed": {
+          "FTHFCL": {
+            "id": "FTHFCL",
+            "name": "5-formethyltetrahydrofolate cyclo-ligase",
+            "metabolites": {
+              "5fthf_c": -1,
+              "adp_c": 1,
+              "atp_c": -1,
+              "methf_c": 1,
+              "pi_c": 1
+            },
+            "lower_bound": 0.0,
+            "upper_bound": 1000.0,
+            "gene_reaction_rule": "100758328",
+            "subsystem": "FOLATE METABOLISM",
+            "annotation": {
+              "confidence_score": "4.0",
+              "kcat_b": "nan",
+              "kcat_f": "16.3",
+              "molwt": "16749.900"
+            }
+          }
+        },
+        "added_ids": [],
+        "removed": [
+          [
+            4089,
+            {
+              "id": "HMR_9726",
+              "name": "5-Formyltetrahydrofolate:L-Glutamate N-Formiminotransferase",
+              "metabolites": {
+                "5fthf_c": -1,
+                "forglu_c": 1,
+                "glu_L_c": -1,
+                "h_c": -1,
+                "thf_c": 1
+              },
+              "lower_bound": 0.0,
+              "upper_bound": 1000.0,
+              "gene_reaction_rule": "100754097",
+              "subsystem": "FOLATE METABOLISM",
+              "annotation": {
+                "confidence_score": "1.1",
+                "kcat_b": "nan",
+                "kcat_f": "nan",
+                "molwt": "nan"
+              }
+            }
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -11,10 +11,10 @@ HERE = Path(__file__).resolve().parent
 for directory in ("conditions", "reconstruction"):
     sys.path.insert(0, str(HERE.parent / directory))
 from audit_conditions import ROOT, read_model, solve, write_table
-from peroxide_yield import previous_release
+from peroxide_yield import AFTER_TRANSAMINATION, archived_results, previous_release
 from workbook import WorkbookNetwork, pruning_groups
 
-BEFORE_LIGASE_CURATION = "aecffb4d48b5e1724ff52eadcf9fe3f26eeacdf2"
+AFTER_LIGASE_CURATION = "85d6711a253a7dd8ba65ea17096535377e6703c3"
 
 # Pairs of electrons available from complete oxidation of one free fatty acid:
 # a chain with n carbons and d double bonds supplies 3*n - 2 - d pairs.
@@ -97,11 +97,27 @@ def donor_panel(ids, matrix, bounds, scenarios, *, enforce_ceiling=False):
 
 def historical_panel():
     with TemporaryDirectory() as folder:
-        ids, matrix, base, _ = previous_release(BEFORE_LIGASE_CURATION, Path(folder) / "previous.json")
-    bounds = strict_medium(ids, matrix, base)
-    scenarios = {"before": (), "before_without_r1253": ("r1253",),
-                 "before_without_r1254": ("r1254",), "before_without_both": ("r1253", "r1254")}
-    return donor_panel(ids, matrix, bounds, scenarios)
+        path = Path(folder) / "generic.json"
+        ids, matrix, base, _ = previous_release(AFTER_TRANSAMINATION, path)
+        scenarios = {"before": (), "before_without_r1253": ("r1253",),
+                     "before_without_r1254": ("r1254",), "before_without_both": ("r1253", "r1254")}
+        rows = donor_panel(ids, matrix, strict_medium(ids, matrix, base), scenarios)
+        ids, matrix, base, _ = previous_release(AFTER_LIGASE_CURATION, path)
+        rows.extend(donor_panel(ids, matrix, strict_medium(ids, matrix, base),
+                                {"85d6711_release": ()}, enforce_ceiling=True))
+    for r in archived_results(AFTER_LIGASE_CURATION, "n3_peroxide.tsv"):
+        if r["scenario"] == "curated_workbook":
+            rows.append({**r, "scenario": "85d6711_workbook_recorded"})
+    return rows
+
+
+def current_panel(ids, matrix, strict, label):
+    rows = donor_panel(ids, matrix, strict, {label: ()}, enforce_ceiling=True)
+    peroxide = maximize(matrix, strict, ids["EX_h2o2_e"])[ids["EX_h2o2_e"]]
+    assert abs(peroxide) < 1e-7, (label, "donor-free", peroxide)
+    rows.append(dict(feed="none", carbon_atoms=0, double_bonds=0, scenario=label,
+                     model_uptake=0, electron_pair_ceiling=0, maximum_H2O2=0))
+    return rows
 
 
 def activation_controls(ids, matrix, strict):
@@ -146,20 +162,22 @@ def main():
         assert reaction["lower_bound"] == 0 and reaction["upper_bound"] > 0
     strict = strict_medium(ids, matrix, base)
     rows = historical_panel()
-    rows.extend(donor_panel(ids, matrix, strict, {"curated": ()}, enforce_ceiling=True))
+    rows.extend(current_panel(ids, matrix, strict, "current_release"))
     source = WorkbookNetwork()
     assert {"r1253", "r1254"}.isdisjoint(source.ri)
     source_bounds = np.column_stack((source.lower, source.upper))
     for rid in pruning_groups():
         source_bounds[source.ri[rid]] = 0
-    rows.extend(donor_panel(source.ri, source.S, strict_medium(source.ri, source.S, source_bounds),
-                            {"curated_workbook": ()}, enforce_ceiling=True))
+    rows.extend(current_panel(source.ri, source.S, strict_medium(source.ri, source.S, source_bounds),
+                              "current_workbook"))
     for feed in FEEDS:
         maxima = {row["scenario"]: float(row["maximum_H2O2"]) for row in rows if row["feed"] == feed}
         for single_block in ("before_without_r1253", "before_without_r1254"):
             assert abs(maxima[single_block] - maxima["before"]) < 1e-6, (feed, single_block)
-        assert abs(maxima["curated"] - maxima["before_without_both"]) < 1e-6, feed
-        assert abs(maxima["curated_workbook"] - maxima["curated"]) < 1e-6, feed
+        assert maxima["before"] > 3 * FEEDS[feed][0] - 2 - FEEDS[feed][1], feed
+        assert abs(maxima["85d6711_release"] - maxima["before_without_both"]) < 1e-6, feed
+        assert abs(maxima["85d6711_workbook_recorded"] - maxima["85d6711_release"]) < 1e-6, feed
+        assert abs(maxima["current_workbook"] - maxima["current_release"]) < 1e-6, feed
     write_table(HERE / "n3_peroxide.tsv", rows)
     write_table(HERE / "stearidonate_activation.tsv", activation_controls(ids, matrix, strict))
     write_table(HERE / "c14_pool_controls.tsv", c14_routing(model, ids, matrix, strict))

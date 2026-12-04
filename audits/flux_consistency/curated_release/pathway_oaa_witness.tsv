@@ -1,0 +1,116 @@
+scenario	reaction	equation	flux_mmol_gDW_h
+pFBA	FUMm	fum_m + h2o_m <=> mal_L_m	10.00556793
+pFBA	MDHm	mal_L_m + nad_m <=> h_m + nadh_m + oaa_m	10.00556793
+pFBA	r0509	q10_m + succ_m --> fum_m + q10h2_m	10.00556793
+pFBA	SUCOAS1m	coa_m + gtp_m + succ_m <=> gdp_m + pi_m + succoa_m	-19.99443207
+pFBA	r0191	f6p_c + utp_c --> fdp_c + h_c + udp_c	9.977728285
+pFBA	ACS	ac_c + atp_c + coa_c --> accoa_c + amp_c + ppi_c	0.03340757238
+pFBA	ALDD2y	acald_c + h2o_c + nadp_c --> ac_c + 2.0 h_c + nadph_c	0.03340757238
+pFBA	ENO	2pg_c <=> h2o_c + pep_c	19.97772829
+pFBA	FBA	fdp_c <=> dhap_c + g3p_c	9.977728285
+pFBA	GAPD	g3p_c + nad_c + pi_c <=> 13dpg_c + h_c + nadh_c	19.97772829
+pFBA	HEX1	atp_c + glc_D_c --> adp_c + g6p_c + h_c	10
+pFBA	PDHm	coa_m + nad_m + pyr_m --> accoa_m + co2_m + nadh_m	19.97772829
+pFBA	PGI	g6p_c <=> f6p_c	10
+pFBA	PGK	3pg_c + atp_c <=> 13dpg_c + adp_c	-19.97772829
+pFBA	PGM	2pg_c <=> 3pg_c	-19.97772829
+pFBA	PYK	adp_c + h_c + pep_c --> atp_c + pyr_c	9.966592428
+pFBA	r0122	gdp_c + h_c + pep_c --> gtp_c + pyr_c	0.03340757238
+pFBA	r0165	h_c + pep_c + udp_c --> pyr_c + utp_c	9.977728285
+pFBA	TPI	dhap_c <=> g3p_c	9.977728285
+pFBA	ATPS4m	adp_m + 4.0 h_im + pi_m --> atp_m + h2o_m + 3.0 h_m	40.10579065
+pFBA	CYOOm3	4.0 focytC_m + 7.92 h_m + o2_m --> 4.0 ficytC_m + 1.96 h2o_m + 4.0 h_im + 0.02 o2s_m	10.02227171
+pFBA	CYOR_u10m	2.0 ficytC_m + 2.0 h_m + q10h2_m --> 2.0 focytC_m + 4.0 h_im + q10_m	20.04454343
+pFBA	NADH2_u10m	5.0 h_m + nadh_m + q10_m --> 4.0 h_im + nad_m + q10h2_m	10.0389755
+pFBA	PPAm	h2o_m + ppi_m --> h_m + 2.0 pi_m	20.02783964
+pFBA	DRPA	2dr5p_c --> acald_c + g3p_c	0.03340757238
+pFBA	PPM	r1p_c <=> r5p_c	-0.03340757238
+pFBA	r0570	2dr1p_c <=> 2dr5p_c	0.03340757238
+pFBA	RPE	ru5p_D_c <=> xu5p_D_c	-0.02227171492
+pFBA	RPI	r5p_c <=> ru5p_D_c	-0.02227171492
+pFBA	TALA	g3p_c + sdhpt7p_c <=> e4p_c + f6p_c	-0.01113585746
+pFBA	TKT1	r5p_c + xu5p_D_c <=> g3p_c + sdhpt7p_c	-0.01113585746
+pFBA	TKT2	e4p_c + xu5p_D_c <=> f6p_c + g3p_c	-0.01113585746
+pFBA	HCO3E	co2_c + h2o_c <=> h_c + hco3_c	20.82962138
+pFBA	HCO3Em	co2_m + h2o_m <=> h_m + hco3_m	19.19265033
+pFBA	ACACT1r	2.0 accoa_c <=> aacoa_c + coa_c	-9.988864143
+pFBA	ACACT1rm	2.0 accoa_m <=> aacoa_m + coa_m	9.988864143
+pFBA	ACACt2m	acac_c + h_c <=> acac_m + h_m	-9.988864143
+pFBA	ATPtm	adp_c + atp_m --> adp_m + atp_c	40.10579065
+pFBA	DDRxns064	xol7a_c <=> xol7a_r	10.00556793
+pFBA	CO2t	co2_e <=> co2_c	-19.97772829
+pFBA	CO2tm	co2_c <=> co2_m	-0.785077951
+pFBA	COAtm	coa_c <=> coa_m	-10.00556793
+pFBA	DHFtm	dhf_c <=> dhf_m	19.94432071
+pFBA	CRNCARtp	acrn_x + crn_c --> acrn_c + crn_x	30.01670379
+pFBA	GALt1r	gal_e <=> gal_c	10.30623608
+pFBA	GALt2_2	gal_e + 2.0 h_e <=> gal_c + 2.0 h_c	-10.30623608
+pFBA	H2Oter	h2o_c <=> h2o_r	-10.00556793
+pFBA	GLCt1r	glc_D_e --> glc_D_c	10
+pFBA	H2Ot	h2o_e <=> h2o_c	-39.68819599
+pFBA	H2Otm	h2o_c <=> h2o_m	-10.5233853
+pFBA	HMR_7757	h_c + succoa_c <=> h_m + succoa_m	10.00556793
+pFBA	Htx	h_c <=> h_x	-30.01670379
+pFBA	O2ter	o2_c <=> o2_r	10.00556793
+pFBA	O2t	o2_e <=> o2_c	34.8357461
+pFBA	O2Stm	o2s_c <=> o2s_m	-0.2004454343
+pFBA	O2tm	o2_c <=> o2_m	10.02227171
+pFBA	NADHtpu	nadh_c <=> nadh_x	-30.01670379
+pFBA	NADtx	nad_x <=> nad_c	-30.01670379
+pFBA	O2tp	o2_c <=> o2_x	15.00835189
+pFBA	PIt2m	h_c + pi_c <=> h_m + pi_m	20.04454343
+pFBA	PPItm	ppi_c <=> ppi_m	20.02783964
+pFBA	PYRtm	pyr_c <=> pyr_m	19.97772829
+pFBA	THFtm	thf_c <=> thf_m	-19.94432071
+pFBA	XOL7AONEtr	xol7aone_c <=> xol7aone_r	-10.00556793
+pFBA	r0801	gdp_m + gtp_c <=> gdp_c + gtp_m	-19.99443207
+pFBA	r0941	hco3_c <=> hco3_m	-19.19265033
+pFBA	DHFRx	dhf_m + h_m + nadh_m <=> nad_m + thf_m	19.94432071
+pFBA	DHFR	dhf_c + h_c + nadph_c <=> nadp_c + thf_c	-19.94432071
+pFBA	ACCOAC	accoa_c + atp_c + hco3_c --> adp_c + h_c + malcoa_c + pi_c	40.02227171
+pFBA	ACOATA	ACP_c + accoa_c <=> acACP_c + coa_c	10.00556793
+pFBA	CSNATp	accoa_x + crn_x <=> acrn_x + coa_x	30.01670379
+pFBA	FA100ACPH	dcaACP_c + h2o_c --> ACP_c + dca_c + h_c	10.00556793
+pFBA	FAOXC10DCC8DCx	coa_x + h2o_x + nad_x + o2_x + sebcoa_x --> accoa_x + h2o2_x + h_x + nadh_x + sbcoa_x	10.00556793
+pFBA	FAOXC4C4DCc	crn_c + succoa_c <=> c4dc_c + coa_c	-10.00556793
+pFBA	FAOXC6DCC4DCx	adpcoa_x + coa_x + h2o_x + nad_x + o2_x --> accoa_x + h2o2_x + h_x + nadh_x + succoa_x	10.00556793
+pFBA	FAOXC8DCC6DCx	coa_x + h2o_x + nad_x + o2_x + sbcoa_x --> accoa_x + adpcoa_x + h2o2_x + h_x + nadh_x	10.00556793
+pFBA	FAS100ACP	3.0 h_c + malcoa_c + 2.0 nadph_c + ocACP_c --> co2_c + coa_c + dcaACP_c + h2o_c + 2.0 nadp_c	10.00556793
+pFBA	FAS80ACP_L	acACP_c + 9.0 h_c + 3.0 malcoa_c + 6.0 nadph_c --> 3.0 co2_c + 3.0 coa_c + 3.0 h2o_c + 6.0 nadp_c + ocACP_c	10.00556793
+pFBA	ADK3	amp_c + gtp_c <=> adp_c + gdp_c	20.02783964
+pFBA	DURIPP	duri_c + pi_c <=> 2dr1p_c + ura_c	0.03340757238
+pFBA	RNDR4	trdrd_c + udp_c --> dudp_c + h2o_c + trdox_c	0.03340757238
+pFBA	TRDR	h_c + nadph_c + trdox_c --> nadp_c + trdrd_c	0.03340757238
+pFBA	UMPK7	dgtp_c + ump_c <=> dgdp_c + udp_c	0.03340757238
+pFBA	URIDK2	atp_c + dump_c <=> adp_c + dudp_c	-0.03340757238
+pFBA	CATp	2.0 h2o2_x --> 2.0 h2o_x + o2_x	15.00835189
+pFBA	CSNATr	accoa_c + crn_c <=> acrn_c + coa_c	-30.01670379
+pFBA	NOX	nadph_c + 2.0 o2_c <=> h_c + nadp_c + 2.0 o2s_c	-0.1002227171
+pFBA	DURAD2	56dthm_c + nadp_c <=> h_c + nadph_c + thym_c	60
+pFBA	PYNP2r	pi_c + uri_c <=> r1p_c + ura_c	-0.03340757238
+pFBA	r0331	h_c + nadh_c + thym_c --> 56dthm_c + nad_c	60
+pFBA	RE1530C	dgtp_c + duri_c <=> dgdp_c + dump_c + h_c	-0.03340757238
+pFBA	URIK1	atp_c + uri_c --> adp_c + h_c + ump_c	0.03340757238
+pFBA	HSD3B7P	nadp_r + xol7a_r --> h_r + nadph_r + xol7aone_r	10.00556793
+pFBA	RE1796C	nad_c + xol7a_c <=> h_c + nadh_c + xol7aone_c	-10.00556793
+pFBA	OCOAT1m	acac_m + succoa_m <=> aacoa_m + succ_m	-9.988864143
+pFBA	AACOAT	acac_c + atp_c + coa_c --> aacoa_c + amp_c + ppi_c	9.988864143
+pFBA	C10DCc	crn_c + sebcoa_c <=> c10dc_c + coa_c	10.00556793
+pFBA	C10DCCACT	c10dc_x <=> c10dc_c	-10.00556793
+pFBA	C4DCCACT	c4dc_x <=> c4dc_c	10.00556793
+pFBA	DCATDr	dca_c <=> dca_r	10.00556793
+pFBA	FAOXMC10OHMC10r	dca_r + h_r + nadph_r + o2_r --> h2o_r + nadp_r + omhdecacid_r	10.00556793
+pFBA	FAOXOHMC10DC10c	h2o_c + 2.0 nad_c + omhdecacid_c --> 3.0 h_c + 2.0 nadh_c + sebacid_c	10.00556793
+pFBA	OMHDEACIDTD	omhdecacid_r <=> omhdecacid_c	10.00556793
+pFBA	SEBACACT	atp_c + coa_c + sebacid_c --> amp_c + ppi_c + sebcoa_c	10.00556793
+pFBA	SEBCOACROT	crn_x + sebcoa_x <=> c10dc_x + coa_x	-10.00556793
+pFBA	SUCCCROT	crn_x + succoa_x <=> c4dc_x + coa_x	10.00556793
+pFBA	EX_co2_e	co2_e --> 	19.97772829
+pFBA	EX_glc_e	glc_D_e <=> 	-10
+pFBA	EX_h_e	h_e <=> 	20.61247216
+pFBA	EX_h2o_e	h2o_e <=> 	39.68819599
+pFBA	EX_o2_e	o2_e <=> 	-34.8357461
+pFBA	test_oaa_m	oaa_m --> 	10.00556793
+block_FAOXC6DCC4DCx	test_oaa_m	oaa_m --> 	1.247087916
+block_HMR_7757	test_oaa_m	oaa_m --> 	9.705703883
+block_reverse_DHFR	test_oaa_m	oaa_m --> 	10.00556793

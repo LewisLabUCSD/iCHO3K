@@ -2155,8 +2155,8 @@
       <species id="M_lnlncgcoa_r" name="gamma-linolenoyl-coa" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C39H60N7O17P3S"/>
       <species id="M_dlnlcgcrn_r" name="O-dihomo-gamma-linolenyl-L-carnitine" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H47NO4"/>
       <species id="M_dlnlcgcrn_c" name="O-dihomo-gamma-linolenyl-L-carnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H47NO4"/>
-      <species id="M_dcsptn1crn_r" name="Docosa-4,7,10,13,16-pentaenoyl carnitine" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H47NO4"/>
-      <species id="M_dcsptn1crn_c" name="Docosa-4,7,10,13,16-pentaenoyl carnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H47NO4"/>
+      <species id="M_dcsptn1crn_r" name="(4Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-L-carnitine" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H47NO4"/>
+      <species id="M_dcsptn1crn_c" name="(4Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-L-carnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H47NO4"/>
       <species id="M_M01770_r" name="11z,14z-eicosadienoylcarnitine" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H49NO4"/>
       <species id="M_M01770_c" name="11z,14z-eicosadienoylcarnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H49NO4"/>
       <species id="M_M00022_c" name="13z,16z-docosadienoylcarnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C29H52NO4"/>
@@ -2300,7 +2300,7 @@
       <species id="M_dlnlcgcrn_m" name="O-dihomo-gamma-linolenyl-L-carnitine" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H47NO4"/>
       <species id="M_arachdcrn_m" name="c20:4 carnitine" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H45NO4"/>
       <species id="M_arachdcrn_c" name="c20:4 carnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H45NO4"/>
-      <species id="M_dcsptn1crn_m" name="Docosa-4,7,10,13,16-pentaenoyl carnitine" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H47NO4"/>
+      <species id="M_dcsptn1crn_m" name="(4Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-L-carnitine" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H47NO4"/>
       <species id="M_M01770_m" name="11z,14z-eicosadienoylcarnitine" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C27H49NO4"/>
       <species id="M_CE4843_m" name="(11z,14z)-icosadienoyl coenzyme a" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-4" fbc:chemicalFormula="C41H66N7O17P3S"/>
       <species id="M_M00022_m" name="13z,16z-docosadienoylcarnitine" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C29H52NO4"/>
@@ -4744,6 +4744,9 @@
       <species id="M_pholys_c" name="5-phosphonooxy-l-lysine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C6H14N2O6P"/>
       <species id="M_thp2c_c" name="2,3,4,5-tetrahydropyridine-2-carboxylate" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C6H8NO2"/>
       <species id="M_thp2c_x" name="2,3,4,5-tetrahydropyridine-2-carboxylate" compartment="x" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="-1" fbc:chemicalFormula="C6H8NO2"/>
+      <species id="M_adrncrn_c" name="(7Z,10Z,13Z,16Z)-docosatetraenoyl-L-carnitine" compartment="c" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H49NO4"/>
+      <species id="M_adrncrn_m" name="(7Z,10Z,13Z,16Z)-docosatetraenoyl-L-carnitine" compartment="m" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H49NO4"/>
+      <species id="M_adrncrn_r" name="(7Z,10Z,13Z,16Z)-docosatetraenoyl-L-carnitine" compartment="r" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" fbc:charge="0" fbc:chemicalFormula="C29H49NO4"/>
     </listOfSpecies>
     <listOfParameters>
       <parameter sboTerm="SBO:0000626" id="cobra_default_lb" value="-1000" constant="true"/>
@@ -63862,7 +63865,7 @@
           <fbc:geneProductRef fbc:geneProduct="G_100762198"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_HMR_2896" id="R_HMR_2896" name="HMR_2896" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_HMR_2896" id="R_HMR_2896" name="ER adrenoyl-L-carnitine/carnitine exchange (C22:4 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_HMR_2896">
@@ -63878,24 +63881,21 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_dcsptn1crn_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_adrncrn_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_crn_c" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_dcsptn1crn_c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_adrncrn_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_crn_r" stoichiometry="1" constant="true"/>
         </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100755796"/>
-        </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_HMR_2897" id="R_HMR_2897" name="Carnitine O-Acetyltransferase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_HMR_2897" id="R_HMR_2897" name="ER carnitine acyltransferase (C22:4 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_HMR_2897">
               <bqbiol:is>
                 <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
+                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
                   <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
                   <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
                   <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
@@ -63909,20 +63909,17 @@
           <speciesReference species="M_crn_r" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_dcsptn1crn_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_adrncrn_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_r" stoichiometry="1" constant="true"/>
         </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100762198"/>
-        </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_HMR_2899" id="R_HMR_2899" name="Carnitine O-Acetyltransferase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_HMR_2899" id="R_HMR_2899" name="ER carnitine acyltransferase (C22:5 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_HMR_2899">
               <bqbiol:is>
                 <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
+                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
                   <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
                   <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
                   <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
@@ -63939,9 +63936,6 @@
           <speciesReference species="M_coa_r" stoichiometry="1" constant="true"/>
           <speciesReference species="M_dcsptn1crn_r" stoichiometry="1" constant="true"/>
         </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100762198"/>
-        </fbc:geneProductAssociation>
       </reaction>
       <reaction metaid="meta_R_HMR_2900" id="R_HMR_2900" name="HMR_2900" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
@@ -68124,7 +68118,7 @@
           <fbc:geneProductRef fbc:geneProduct="G_100765000"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_HMR_2760" id="R_HMR_2760" name="HMR_2760" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_HMR_2760" id="R_HMR_2760" name="Mitochondrial adrenoyl-L-carnitine/carnitine exchange (C22:4 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_HMR_2760">
@@ -68140,11 +68134,11 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_dcsptn1crn_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_adrncrn_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_crn_c" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_dcsptn1crn_c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_adrncrn_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_crn_m" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -121461,7 +121455,7 @@
           <fbc:geneProductRef fbc:geneProduct="G_100689022"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_FTHFCL" id="R_FTHFCL" name="5-formethyltetrahydrofolate cyclo-ligase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_FTHFCL" id="R_FTHFCL" name="5-formyltetrahydrofolate cyclo-ligase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_FTHFCL">
@@ -122061,34 +122055,6 @@
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:geneProductRef fbc:geneProduct="G_100751581"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_HMR_9726" id="R_HMR_9726" name="5-Formyltetrahydrofolate:L-Glutamate N-Formiminotransferase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_HMR_9726">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.1"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_5fthf_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_glu_L_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_forglu_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_thf_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100754097"/>
         </fbc:geneProductAssociation>
       </reaction>
       <reaction metaid="meta_R_MTHFC" id="R_MTHFC" name="methenyltetrahydrofolate cyclohydrolase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
@@ -131087,7 +131053,7 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_ADRNCPT1" id="R_ADRNCPT1" name="carnitine O-palmitoyltransferase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_ADRNCPT1" id="R_ADRNCPT1" name="Carnitine palmitoyltransferase 1 (C22:4 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_ADRNCPT1">
@@ -131107,7 +131073,7 @@
           <speciesReference species="M_crn_c" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_dcsptn1crn_c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_adrncrn_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_c" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
@@ -131118,7 +131084,7 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_ADRNCPT2" id="R_ADRNCPT2" name="carnitine transferase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_ADRNCPT2" id="R_ADRNCPT2" name="Carnitine palmitoyltransferase 2 (C22:4 n-6)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_ADRNCPT2">
@@ -131134,7 +131100,7 @@
           </rdf:RDF>
         </annotation>
         <listOfReactants>
-          <speciesReference species="M_dcsptn1crn_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_adrncrn_m" stoichiometry="1" constant="true"/>
           <speciesReference species="M_coa_m" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
@@ -131143,31 +131109,6 @@
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:geneProductRef fbc:geneProduct="G_100766757"/>
-        </fbc:geneProductAssociation>
-      </reaction>
-      <reaction metaid="meta_R_ADRNCRNt" id="R_ADRNCRNt" name="transport into the mitochondria (carnitine)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_ADRNCRNt">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/32941.530"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_dcsptn1crn_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_dcsptn1crn_m" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100765000"/>
         </fbc:geneProductAssociation>
       </reaction>
       <reaction metaid="meta_R_ALDD21" id="R_ALDD21" name="aldehyde dehydrogenase (pristanal, NAD)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
@@ -132561,7 +132502,7 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_DCSPTN1CPT1" id="R_DCSPTN1CPT1" name="carnitine O-palmitoyltransferase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_DCSPTN1CPT1" id="R_DCSPTN1CPT1" name="Carnitine palmitoyltransferase 1 (C22:5 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_DCSPTN1CPT1">
@@ -132592,7 +132533,7 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_DCSPTN1CPT2" id="R_DCSPTN1CPT2" name="carnitine transferase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_DCSPTN1CPT2" id="R_DCSPTN1CPT2" name="Carnitine palmitoyltransferase 2 (C22:5 n-6)" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_DCSPTN1CPT2">
@@ -192512,36 +192453,6 @@
           <fbc:geneProductRef fbc:geneProduct="G_100756446"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_r0283" id="R_r0283" name="carnosine synthase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
-        <annotation>
-          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
-            <rdf:Description rdf:about="#meta_R_r0283">
-              <bqbiol:is>
-                <rdf:Bag>
-                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/4.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/molwt/89457.960"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/1152.0"/>
-                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
-                </rdf:Bag>
-              </bqbiol:is>
-            </rdf:Description>
-          </rdf:RDF>
-        </annotation>
-        <listOfReactants>
-          <speciesReference species="M_ala_B_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_atp_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_his_L_c" stoichiometry="1" constant="true"/>
-        </listOfReactants>
-        <listOfProducts>
-          <speciesReference species="M_amp_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_carn_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_h_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_ppi_c" stoichiometry="1" constant="true"/>
-        </listOfProducts>
-        <fbc:geneProductAssociation>
-          <fbc:geneProductRef fbc:geneProduct="G_100765077"/>
-        </fbc:geneProductAssociation>
-      </reaction>
       <reaction metaid="meta_R_r0466" id="R_r0466" name="alpha-Aminobutyryl histidine hydrolase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
@@ -194833,7 +194744,7 @@
           </fbc:or>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_r0465" id="R_r0465" name="homocarnosine-carnosine synthetase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_r0465" id="R_r0465" name="homocarnosine synthase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_r0465">
@@ -194854,10 +194765,10 @@
           <speciesReference species="M_his_L_c" stoichiometry="1" constant="true"/>
         </listOfReactants>
         <listOfProducts>
-          <speciesReference species="M_amp_c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_adp_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_h_c" stoichiometry="1" constant="true"/>
           <speciesReference species="M_hcarn_c" stoichiometry="1" constant="true"/>
-          <speciesReference species="M_ppi_c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_pi_c" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <fbc:geneProductAssociation>
           <fbc:geneProductRef fbc:geneProduct="G_100765077"/>
@@ -198110,7 +198021,7 @@
           <fbc:geneProductRef fbc:geneProduct="G_100766343"/>
         </fbc:geneProductAssociation>
       </reaction>
-      <reaction metaid="meta_R_OAADC" id="R_OAADC" name="oxaloacetate decarboxylase" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+      <reaction metaid="meta_R_OAADC" id="R_OAADC" name="oxaloacetate decarboxylase" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>
           <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
             <rdf:Description rdf:about="#meta_R_OAADC">
@@ -229743,6 +229654,57 @@
             <fbc:geneProductRef fbc:geneProduct="G_100763456"/>
           </fbc:and>
         </fbc:geneProductAssociation>
+      </reaction>
+      <reaction metaid="meta_R_HMR_2764" id="R_HMR_2764" name="Mitochondrial docosapentaenoyl-L-carnitine/carnitine exchange (C22:5 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
+            <rdf:Description rdf:about="#meta_R_HMR_2764">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/3.0"/>
+                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
+                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
+                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="M_dcsptn1crn_c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_crn_m" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_dcsptn1crn_m" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_crn_c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <fbc:geneProductAssociation>
+          <fbc:geneProductRef fbc:geneProduct="G_100765000"/>
+        </fbc:geneProductAssociation>
+      </reaction>
+      <reaction metaid="meta_R_HMR_2898" id="R_HMR_2898" name="ER docosapentaenoyl-L-carnitine/carnitine exchange (C22:5 n-6)" reversible="true" fast="false" fbc:lowerFluxBound="cobra_default_lb" fbc:upperFluxBound="cobra_default_ub">
+        <annotation>
+          <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
+            <rdf:Description rdf:about="#meta_R_HMR_2898">
+              <bqbiol:is>
+                <rdf:Bag>
+                  <rdf:li rdf:resource="https://identifiers.org/confidence_score/1.0"/>
+                  <rdf:li rdf:resource="https://identifiers.org/molwt/nan"/>
+                  <rdf:li rdf:resource="https://identifiers.org/kcat_f/nan"/>
+                  <rdf:li rdf:resource="https://identifiers.org/kcat_b/nan"/>
+                </rdf:Bag>
+              </bqbiol:is>
+            </rdf:Description>
+          </rdf:RDF>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="M_dcsptn1crn_c" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_crn_r" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="M_dcsptn1crn_r" stoichiometry="1" constant="true"/>
+          <speciesReference species="M_crn_c" stoichiometry="1" constant="true"/>
+        </listOfProducts>
       </reaction>
       <reaction metaid="meta_R_SK_23camp_l" id="R_SK_23camp_l" name="2&apos;,3&apos;-Cyclic AMP Sink" reversible="false" fast="false" fbc:lowerFluxBound="cobra_0_bound" fbc:upperFluxBound="cobra_default_ub">
         <annotation>

@@ -8,24 +8,24 @@ The rebuilt network can activate extracellular C14:0, elongate myristoyl-CoA wit
 
 ## Peroxide yield on seven omega-3 substrates
 
-Each test supplies one organic substrate at up to 1 mmol gDW⁻¹ h⁻¹. Water, protons and oxygen can enter. CO₂, bicarbonate and peroxide can leave. All other native boundaries are closed, and ATP maintenance has no imposed minimum. For a free fatty acid with *n* carbons and *d* double bonds, complete carbon oxidation supplies 3*n* − 2 − *d* electron pairs. Oxygen reduction to H₂O₂ consumes one pair per molecule. Both releases have the same matrix and bounds in these tests. An independent calculation starts from the full workbook, applies the builder exclusions and checks all seven yields against the releases. [All 42 optimizations](n3_peroxide.tsv)
+Each test supplies one organic substrate at up to 1 mmol gDW⁻¹ h⁻¹. Water, protons and oxygen can enter. CO₂, bicarbonate and peroxide can leave. All other native boundaries are closed, and ATP maintenance has no imposed minimum. For a free fatty acid with *n* carbons and *d* double bonds, complete carbon oxidation supplies 3*n* − 2 − *d* electron pairs. Oxygen reduction to H₂O₂ consumes one pair per molecule. Both current releases have the same stoichiometric matrix and bounds. An independent calculation applies the builder exclusions to the current workbook. Its seven maxima agree with the release, and both calculations give zero with the donor closed. [Historical and current model results](n3_peroxide.tsv)
 
-| Fatty acid | Electron-pair ceiling | Previous maximum H₂O₂ | Curated maximum H₂O₂ |
-| --- | ---: | ---: | ---: |
-| Alpha-linolenate, 18:3 | 49 | 49.084 | 45.943 |
-| Stearidonate, 18:4 | 48 | 49.157 | 46.016 |
-| EPA, 20:5 | 53 | 54.157 | 51.016 |
-| Omega-3 DPA, 22:5 | 59 | 59.873 | 56.732 |
-| DHA, 22:6 | 58 | 58.873 | 55.732 |
-| Omega-3 24:5 | 65 | 65.589 | 62.448 |
-| Omega-3 24:6 | 64 | 64.589 | 61.448 |
+| Fatty acid | Electron-pair ceiling | Before ligase repair (`aecffb4`) | After ligase repair (`85d6711`) | Current maximum H₂O₂ |
+| --- | ---: | ---: | ---: | ---: |
+| Alpha-linolenate, 18:3 | 49 | 49.084 | 45.943 | 44.578 |
+| Stearidonate, 18:4 | 48 | 49.157 | 46.016 | 44.636 |
+| EPA, 20:5 | 53 | 54.157 | 51.016 | 49.414 |
+| Omega-3 DPA, 22:5 | 59 | 59.873 | 56.732 | 54.972 |
+| DHA, 22:6 | 58 | 58.873 | 55.732 | 53.972 |
+| Omega-3 24:5 | 65 | 65.589 | 62.448 | 60.530 |
+| Omega-3 24:6 | 64 | 64.589 | 61.448 | 59.530 |
 
 ## Correcting stearidonate activation
 
-In the previous parent (`aecffb4`), `r1254` (cytosol) and `r1253` (ER) each consumed eight protons and converted stearidonate (C18:4) to saturated stearoyl-CoA (C18:0). Each equation had a charge residual of −8 and lacked the eight electrons required for the reduction. Blocking either equation alone left the seven maxima unchanged. Blocking both reproduced the curated yields above. [Paired single- and double-block simulations](n3_peroxide.tsv)
+In `aecffb4`, `r1254` (cytosol) and `r1253` (ER) each consumed eight protons and converted stearidonate (C18:4) to saturated stearoyl-CoA (C18:0). Each equation had a charge residual of −8 and lacked the eight electrons required for the reduction. Blocking either equation alone preserved all seven maxima. Blocking both reproduced the seven maxima of the subsequent `85d6711` release. The lower values in the current column appeared when the mitochondrial oxaloacetate decarboxylase was restricted to its decarboxylating direction. [Paired single- and double-block simulations](n3_peroxide.tsv) · [Pyruvate carboxylase bypass](pathway_curation.md)
 
 The workbook retires both equations. The existing cytosolic `FACOAL184` and ER `HMR_2982` now operate in the activation direction. In each compartment, stearidonate + CoA + ATP → stearidonoyl-CoA + AMP + pyrophosphate. Both equations balance atoms and charge. The mammalian reconstruction supports this unsaturated product. CHO K2 measurements detected ACSL3 and ACSL4, while substrate-specific contributions, turnover and ER cofactor access in CHO remain uncertain. The source retains the original gene rules with these qualifications. [Mammalian stearidonate activation](https://metabolicatlas.org/explore/Human-GEM/gem-browser/reaction/MAR02982) · [CHO K2 protein measurements](https://pmc.ncbi.nlm.nih.gov/articles/PMC4937419/) · [Mammalian ACSL substrate assays](https://pmc.ncbi.nlm.nih.gov/articles/PMC5408607/) · [ACSL3 membrane topology](https://pubmed.ncbi.nlm.nih.gov/22357706/)
 
 With glucose available for energy and stearidonate uptake capped at one, either retained route supports one unit of EPA export. Closing stearidonate uptake or blocking both retained ligases gives zero. This positive control tests capacity to use the unsaturated substrate. The peroxide maxima measure theoretical yields under the stated boundaries. Determining the actual split between activation routes or peroxide flux in culture requires experimental data. [Routing controls](stearidonate_activation.tsv)
 
-Run `python -B audits/flux_consistency/curated_release/n3_peroxide.py` from a checkout containing revision `aecffb4` to reproduce all three tables.
+Run `python -B audits/flux_consistency/curated_release/n3_peroxide.py` from a checkout containing `aecffb4` and `85d6711`. The script recomputes the historical release comparisons and the current assays. The table identifies the workbook measurements archived in `85d6711` as `85d6711_workbook_recorded`.

@@ -1,4 +1,5 @@
 """Compare peroxide capacity on defined donors before and after the UNK2 / ARTFR13 curation."""
+import csv
 import json
 from pathlib import Path
 import subprocess
@@ -16,6 +17,7 @@ from workbook import WorkbookNetwork, pruning_groups, stoichiometry
 GENERIC = "iCHO3K/Model/iCHO3K_cho_generic_unblocked.json"
 PREVIOUS = "fbe8da8923aefffd0ec7624be08fd08e4607d339"
 ORIGINAL = "74ce1d3d6d711088d108e3184d20cbdcb8bac8a5"
+AFTER_TRANSAMINATION = "aecffb4d48b5e1724ff52eadcf9fe3f26eeacdf2"
 TRANSAMINATION = stoichiometry("2kmb_c + gln_L_c --> HC00591_c + met_L_c")
 TOL = 1e-6
 # Electron pairs released on complete oxidation. A saturated fatty acid with n carbons yields 3n−2.
@@ -63,6 +65,12 @@ def previous_release(revision, path):
     return ids, matrix, bounds, np.asarray(matrix.getnnz(axis=0) == 1)
 
 
+def archived_results(revision, filename):
+    table = (HERE / filename).relative_to(ROOT)
+    saved = subprocess.check_output(["git", "show", f"{revision}:{table}"], cwd=ROOT, text=True)
+    return list(csv.DictReader(saved.splitlines(), delimiter="\t"))
+
+
 def main():
     with TemporaryDirectory() as folder:
         path = Path(folder) / "generic.json"
@@ -82,6 +90,19 @@ def main():
                                                  ("both_edits", candidate, ("ARTFR13",))):
             rows.extend(measure("fbe8da8_generic", intervention, ids, chemistry, bounds, boundary,
                                 ORIGINAL_DONORS, blocked))
+        ids, matrix, bounds, boundary = previous_release(AFTER_TRANSAMINATION, path)
+        post_edit = measure("aecffb4_generic", "baseline", ids, matrix, bounds, boundary,
+                            DONORS, check_ceiling=True)
+    historical_maxima = {r["donor"]: float(r["maximum_H2O2"]) for r in post_edit}
+    for r in rows:
+        if r["intervention"] == "both_edits":
+            assert abs(float(r["maximum_H2O2"]) - historical_maxima[r["donor"]]) < TOL, r
+    rows.extend(post_edit)
+    for r in archived_results(AFTER_TRANSAMINATION, "peroxide_yield.tsv"):
+        if r["network"] in {"curated_workbook", "cho_generic", "cho_prod_generic"}:
+            assert abs(float(r["maximum_H2O2"]) - historical_maxima[r["donor"]]) < TOL, r
+            if r["network"] != "cho_generic":
+                rows.append({**r, "network": f"aecffb4_{r['network']}_recorded"})
 
     net = WorkbookNetwork()
     assert net.reactions["UNK2"]["metabolites"] == TRANSAMINATION and "ARTFR13" not in net.ri

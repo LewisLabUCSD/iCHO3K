@@ -1,0 +1,193 @@
+stage	sample	cell_line	batch	interval	observed_h	measured_status	last_attempt	growth_h	ATPM	EX_o2_e	status
+baseline	WT_P2_Bio141	WT	U1	P0 to P2	0.03467039042	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+baseline	WT_P4_Bio141	WT	U1	P2 to P4	0.03278062119	optimal	measured	0.03511243945	8.5	-1.735992178	optimal
+baseline	WT_P6_Bio141	WT	U1	P4 to P6	0.0163587167	optimal	measured	0.007836222959	8.5	-1.659044958	optimal
+baseline	WT_P8_Bio141	WT	U1	P6 to P8	-0.001165214573	optimal	measured	0.0001498814803	8.5	-1.557093729	optimal
+baseline	WT_P12_Bio141	WT	U1	P8 to P12	-0.007567619235	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+baseline	WT_P14_Bio141	WT	U1	P12 to P14	-0.008399429944	infeasible	interval_medium				infeasible
+baseline	WT_P2_Bio142	WT	U2	P0 to P2	0.03650816079	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+baseline	WT_P4_Bio142	WT	U2	P2 to P4	0.03399004659	optimal	measured	0.03746864001	8.5	-1.710677021	optimal
+baseline	WT_P6_Bio142	WT	U2	P4 to P6	0.01817695047	optimal	measured	0.02305435281	8.5	-1.695641809	optimal
+baseline	WT_P8_Bio142	WT	U2	P6 to P8	-0.002883176801	infeasible	interval_medium	0.01284016379	8.5	-1.684624359	optimal
+baseline	WT_P12_Bio142	WT	U2	P8 to P12	-0.005124027072	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+baseline	WT_P14_Bio142	WT	U2	P12 to P14	0.001043962239	infeasible	interval_medium				infeasible
+baseline	WT_P2_Bio143	WT	U3	P0 to P2	0.03601395792	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+baseline	WT_P4_Bio143	WT	U3	P2 to P4	0.03597873984	optimal	measured	0.04419618076	8.5	-1.781105409	optimal
+baseline	WT_P6_Bio143	WT	U3	P4 to P6	0.01611849093	optimal	measured	0.008747406924	8.5	-1.660809129	optimal
+baseline	WT_P8_Bio143	WT	U3	P6 to P8	-0.00142905944	infeasible	interval_medium	0.01284016379	8.5	-1.684624359	optimal
+baseline	WT_P12_Bio143	WT	U3	P8 to P12	-0.01279283223	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+baseline	WT_P14_Bio143	WT	U3	P12 to P14	0.001417927949	infeasible	interval_medium				infeasible
+baseline	ZeLa_P2_Bio144	ZeLa	U4	P0 to P2	0.03194602306	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+baseline	ZeLa_P4_Bio144	ZeLa	U4	P2 to P4	0.03615147471	optimal	measured	0.04639646901	8.5	-1.930388226	optimal
+baseline	ZeLa_P6_Bio144	ZeLa	U4	P4 to P6	0.01261778092	optimal	measured	0.01772870525	8.5	-1.709825115	optimal
+baseline	ZeLa_P8_Bio144	ZeLa	U4	P6 to P8	0.004391621551	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+baseline	ZeLa_P12_Bio144	ZeLa	U4	P8 to P12	-0.005448551614	infeasible	interval_medium				infeasible
+baseline	ZeLa_P14_Bio144	ZeLa	U4	P12 to P14	0.001896122163	infeasible	interval_medium				infeasible
+baseline	ZeLa_P2_Bio145	ZeLa	U5	P0 to P2	0.03465754637	optimal	measured	0.06024229563	8.5	-2.355975464	optimal
+baseline	ZeLa_P4_Bio145	ZeLa	U5	P2 to P4	0.0363405969	optimal	measured	0.01196406543	8.5	-1.77609365	optimal
+baseline	ZeLa_P6_Bio145	ZeLa	U5	P4 to P6	0.01469909177	optimal	measured	0.02155717835	8.5	-1.712886268	optimal
+baseline	ZeLa_P8_Bio145	ZeLa	U5	P6 to P8	0.007192980154	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+baseline	ZeLa_P12_Bio145	ZeLa	U5	P8 to P12	-0.001350657415	infeasible	interval_medium				infeasible
+baseline	ZeLa_P14_Bio145	ZeLa	U5	P12 to P14	0.00180492168	infeasible	interval_medium				infeasible
+baseline	ZeLa_P2_Bio146	ZeLa	U6	P0 to P2	0.03857293419	optimal	measured	0.02879223691	8.5	-1.971767775	optimal
+baseline	ZeLa_P4_Bio146	ZeLa	U6	P2 to P4	0.03159048653	optimal	measured	0.04669507914	8.5	-1.970957821	optimal
+baseline	ZeLa_P6_Bio146	ZeLa	U6	P4 to P6	0.01471358105	optimal	measured	0.00656774809	8.5	-1.684030146	optimal
+baseline	ZeLa_P8_Bio146	ZeLa	U6	P6 to P8	0.003155581802	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+baseline	ZeLa_P12_Bio146	ZeLa	U6	P8 to P12	-0.009144529539	infeasible	interval_medium				infeasible
+baseline	ZeLa_P14_Bio146	ZeLa	U6	P12 to P14	0.001490630537	infeasible	interval_medium				infeasible
+baseline	ZeLa_P2_Bio147	ZeLa	U7	P0 to P2	0.03635021007	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+baseline	ZeLa_P4_Bio147	ZeLa	U7	P2 to P4	0.03514420418	optimal	measured	0.05000271005	8.5	-2.002060738	optimal
+baseline	ZeLa_P6_Bio147	ZeLa	U7	P4 to P6	0.0135774135	optimal	measured	0.01543232079	8.5	-1.695492709	optimal
+baseline	ZeLa_P8_Bio147	ZeLa	U7	P6 to P8	0.005471437305	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+baseline	ZeLa_P12_Bio147	ZeLa	U7	P8 to P12	-0.007275411608	infeasible	interval_medium				infeasible
+baseline	ZeLa_P14_Bio147	ZeLa	U7	P12 to P14	0.001914043913	infeasible	interval_medium				infeasible
+baseline	ZeLa_P2_Bio148	ZeLa	U8	P0 to P2	0.03509821566	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+baseline	ZeLa_P4_Bio148	ZeLa	U8	P2 to P4	0.03665450181	optimal	measured	0.04572307553	8.5	-1.950719027	optimal
+baseline	ZeLa_P6_Bio148	ZeLa	U8	P4 to P6	0.02092109167	optimal	measured	0.02529944184	8.5	-1.741836589	optimal
+baseline	ZeLa_P8_Bio148	ZeLa	U8	P6 to P8	0.00736762336	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+baseline	ZeLa_P12_Bio148	ZeLa	U8	P8 to P12	-0.005893943651	infeasible	interval_medium				infeasible
+baseline	ZeLa_P14_Bio148	ZeLa	U8	P12 to P14	-0.01651251765	infeasible	interval_medium				infeasible
+carnosine	WT_P2_Bio141	WT	U1	P0 to P2	0.03467039042	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+carnosine	WT_P4_Bio141	WT	U1	P2 to P4	0.03278062119	optimal	measured	0.03511243945	8.5	-1.735992178	optimal
+carnosine	WT_P6_Bio141	WT	U1	P4 to P6	0.0163587167	optimal	measured	0.007836222959	8.5	-1.659044958	optimal
+carnosine	WT_P8_Bio141	WT	U1	P6 to P8	-0.001165214573	optimal	measured	0.0001498814803	8.5	-1.557093729	optimal
+carnosine	WT_P12_Bio141	WT	U1	P8 to P12	-0.007567619235	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+carnosine	WT_P14_Bio141	WT	U1	P12 to P14	-0.008399429944	infeasible	interval_medium				infeasible
+carnosine	WT_P2_Bio142	WT	U2	P0 to P2	0.03650816079	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+carnosine	WT_P4_Bio142	WT	U2	P2 to P4	0.03399004659	optimal	measured	0.03746864001	8.5	-1.710677021	optimal
+carnosine	WT_P6_Bio142	WT	U2	P4 to P6	0.01817695047	optimal	measured	0.02305435281	8.5	-1.695641809	optimal
+carnosine	WT_P8_Bio142	WT	U2	P6 to P8	-0.002883176801	infeasible	interval_medium	0.01284016379	8.5	-1.684624359	optimal
+carnosine	WT_P12_Bio142	WT	U2	P8 to P12	-0.005124027072	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+carnosine	WT_P14_Bio142	WT	U2	P12 to P14	0.001043962239	infeasible	interval_medium				infeasible
+carnosine	WT_P2_Bio143	WT	U3	P0 to P2	0.03601395792	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+carnosine	WT_P4_Bio143	WT	U3	P2 to P4	0.03597873984	optimal	measured	0.04419618076	8.5	-1.781105409	optimal
+carnosine	WT_P6_Bio143	WT	U3	P4 to P6	0.01611849093	optimal	measured	0.008747406924	8.5	-1.660809129	optimal
+carnosine	WT_P8_Bio143	WT	U3	P6 to P8	-0.00142905944	infeasible	interval_medium	0.01284016379	8.5	-1.684624359	optimal
+carnosine	WT_P12_Bio143	WT	U3	P8 to P12	-0.01279283223	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+carnosine	WT_P14_Bio143	WT	U3	P12 to P14	0.001417927949	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P2_Bio144	ZeLa	U4	P0 to P2	0.03194602306	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+carnosine	ZeLa_P4_Bio144	ZeLa	U4	P2 to P4	0.03615147471	optimal	measured	0.04639646901	8.5	-1.930388226	optimal
+carnosine	ZeLa_P6_Bio144	ZeLa	U4	P4 to P6	0.01261778092	optimal	measured	0.01772870525	8.5	-1.709825115	optimal
+carnosine	ZeLa_P8_Bio144	ZeLa	U4	P6 to P8	0.004391621551	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+carnosine	ZeLa_P12_Bio144	ZeLa	U4	P8 to P12	-0.005448551614	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P14_Bio144	ZeLa	U4	P12 to P14	0.001896122163	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P2_Bio145	ZeLa	U5	P0 to P2	0.03465754637	optimal	measured	0.06024229563	8.5	-2.355975464	optimal
+carnosine	ZeLa_P4_Bio145	ZeLa	U5	P2 to P4	0.0363405969	optimal	measured	0.01196406543	8.5	-1.77609365	optimal
+carnosine	ZeLa_P6_Bio145	ZeLa	U5	P4 to P6	0.01469909177	optimal	measured	0.02155717835	8.5	-1.712886268	optimal
+carnosine	ZeLa_P8_Bio145	ZeLa	U5	P6 to P8	0.007192980154	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+carnosine	ZeLa_P12_Bio145	ZeLa	U5	P8 to P12	-0.001350657415	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P14_Bio145	ZeLa	U5	P12 to P14	0.00180492168	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P2_Bio146	ZeLa	U6	P0 to P2	0.03857293419	optimal	measured	0.02879223691	8.5	-1.971767775	optimal
+carnosine	ZeLa_P4_Bio146	ZeLa	U6	P2 to P4	0.03159048653	optimal	measured	0.04669507914	8.5	-1.970957821	optimal
+carnosine	ZeLa_P6_Bio146	ZeLa	U6	P4 to P6	0.01471358105	optimal	measured	0.00656774809	8.5	-1.684030146	optimal
+carnosine	ZeLa_P8_Bio146	ZeLa	U6	P6 to P8	0.003155581802	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+carnosine	ZeLa_P12_Bio146	ZeLa	U6	P8 to P12	-0.009144529539	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P14_Bio146	ZeLa	U6	P12 to P14	0.001490630537	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P2_Bio147	ZeLa	U7	P0 to P2	0.03635021007	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+carnosine	ZeLa_P4_Bio147	ZeLa	U7	P2 to P4	0.03514420418	optimal	measured	0.05000271005	8.5	-2.002060738	optimal
+carnosine	ZeLa_P6_Bio147	ZeLa	U7	P4 to P6	0.0135774135	optimal	measured	0.01543232079	8.5	-1.695492709	optimal
+carnosine	ZeLa_P8_Bio147	ZeLa	U7	P6 to P8	0.005471437305	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+carnosine	ZeLa_P12_Bio147	ZeLa	U7	P8 to P12	-0.007275411608	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P14_Bio147	ZeLa	U7	P12 to P14	0.001914043913	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P2_Bio148	ZeLa	U8	P0 to P2	0.03509821566	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+carnosine	ZeLa_P4_Bio148	ZeLa	U8	P2 to P4	0.03665450181	optimal	measured	0.04572307553	8.5	-1.950719027	optimal
+carnosine	ZeLa_P6_Bio148	ZeLa	U8	P4 to P6	0.02092109167	optimal	measured	0.02529944184	8.5	-1.741836589	optimal
+carnosine	ZeLa_P8_Bio148	ZeLa	U8	P6 to P8	0.00736762336	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+carnosine	ZeLa_P12_Bio148	ZeLa	U8	P8 to P12	-0.005893943651	infeasible	interval_medium				infeasible
+carnosine	ZeLa_P14_Bio148	ZeLa	U8	P12 to P14	-0.01651251765	infeasible	interval_medium				infeasible
+oaadc	WT_P2_Bio141	WT	U1	P0 to P2	0.03467039042	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+oaadc	WT_P4_Bio141	WT	U1	P2 to P4	0.03278062119	optimal	measured	0.03511243945	8.5	-1.735992178	optimal
+oaadc	WT_P6_Bio141	WT	U1	P4 to P6	0.0163587167	optimal	measured	0.007836222959	8.5	-1.659044958	optimal
+oaadc	WT_P8_Bio141	WT	U1	P6 to P8	-0.001165214573	optimal	measured	0.0001498814803	8.5	-1.557093729	optimal
+oaadc	WT_P12_Bio141	WT	U1	P8 to P12	-0.007567619235	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+oaadc	WT_P14_Bio141	WT	U1	P12 to P14	-0.008399429944	infeasible	interval_medium				infeasible
+oaadc	WT_P2_Bio142	WT	U2	P0 to P2	0.03650816079	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+oaadc	WT_P4_Bio142	WT	U2	P2 to P4	0.03399004659	optimal	measured	0.03746864001	8.5	-1.710677021	optimal
+oaadc	WT_P6_Bio142	WT	U2	P4 to P6	0.01817695047	optimal	measured	0.02305435281	8.5	-1.695641809	optimal
+oaadc	WT_P8_Bio142	WT	U2	P6 to P8	-0.002883176801	infeasible	interval_medium	0.01284016379	8.5	-1.684624359	optimal
+oaadc	WT_P12_Bio142	WT	U2	P8 to P12	-0.005124027072	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+oaadc	WT_P14_Bio142	WT	U2	P12 to P14	0.001043962239	infeasible	interval_medium				infeasible
+oaadc	WT_P2_Bio143	WT	U3	P0 to P2	0.03601395792	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+oaadc	WT_P4_Bio143	WT	U3	P2 to P4	0.03597873984	optimal	measured	0.04419618076	8.5	-1.781105409	optimal
+oaadc	WT_P6_Bio143	WT	U3	P4 to P6	0.01611849093	optimal	measured	0.008747406924	8.5	-1.660809129	optimal
+oaadc	WT_P8_Bio143	WT	U3	P6 to P8	-0.00142905944	infeasible	interval_medium	0.01284016379	8.5	-1.684624359	optimal
+oaadc	WT_P12_Bio143	WT	U3	P8 to P12	-0.01279283223	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+oaadc	WT_P14_Bio143	WT	U3	P12 to P14	0.001417927949	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P2_Bio144	ZeLa	U4	P0 to P2	0.03194602306	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+oaadc	ZeLa_P4_Bio144	ZeLa	U4	P2 to P4	0.03615147471	optimal	measured	0.04639646901	8.5	-1.930388226	optimal
+oaadc	ZeLa_P6_Bio144	ZeLa	U4	P4 to P6	0.01261778092	optimal	measured	0.01772870525	8.5	-1.709825115	optimal
+oaadc	ZeLa_P8_Bio144	ZeLa	U4	P6 to P8	0.004391621551	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+oaadc	ZeLa_P12_Bio144	ZeLa	U4	P8 to P12	-0.005448551614	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P14_Bio144	ZeLa	U4	P12 to P14	0.001896122163	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P2_Bio145	ZeLa	U5	P0 to P2	0.03465754637	optimal	measured	0.06024229563	8.5	-2.355975464	optimal
+oaadc	ZeLa_P4_Bio145	ZeLa	U5	P2 to P4	0.0363405969	optimal	measured	0.01196406543	8.5	-1.77609365	optimal
+oaadc	ZeLa_P6_Bio145	ZeLa	U5	P4 to P6	0.01469909177	optimal	measured	0.02155717835	8.5	-1.712886268	optimal
+oaadc	ZeLa_P8_Bio145	ZeLa	U5	P6 to P8	0.007192980154	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+oaadc	ZeLa_P12_Bio145	ZeLa	U5	P8 to P12	-0.001350657415	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P14_Bio145	ZeLa	U5	P12 to P14	0.00180492168	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P2_Bio146	ZeLa	U6	P0 to P2	0.03857293419	optimal	measured	0.02879223691	8.5	-1.971767775	optimal
+oaadc	ZeLa_P4_Bio146	ZeLa	U6	P2 to P4	0.03159048653	optimal	measured	0.04669507914	8.5	-1.970957821	optimal
+oaadc	ZeLa_P6_Bio146	ZeLa	U6	P4 to P6	0.01471358105	optimal	measured	0.00656774809	8.5	-1.684030146	optimal
+oaadc	ZeLa_P8_Bio146	ZeLa	U6	P6 to P8	0.003155581802	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+oaadc	ZeLa_P12_Bio146	ZeLa	U6	P8 to P12	-0.009144529539	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P14_Bio146	ZeLa	U6	P12 to P14	0.001490630537	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P2_Bio147	ZeLa	U7	P0 to P2	0.03635021007	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+oaadc	ZeLa_P4_Bio147	ZeLa	U7	P2 to P4	0.03514420418	optimal	measured	0.05000271005	8.5	-2.002060738	optimal
+oaadc	ZeLa_P6_Bio147	ZeLa	U7	P4 to P6	0.0135774135	optimal	measured	0.01543232079	8.5	-1.695492709	optimal
+oaadc	ZeLa_P8_Bio147	ZeLa	U7	P6 to P8	0.005471437305	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+oaadc	ZeLa_P12_Bio147	ZeLa	U7	P8 to P12	-0.007275411608	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P14_Bio147	ZeLa	U7	P12 to P14	0.001914043913	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P2_Bio148	ZeLa	U8	P0 to P2	0.03509821566	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+oaadc	ZeLa_P4_Bio148	ZeLa	U8	P2 to P4	0.03665450181	optimal	measured	0.04572307553	8.5	-1.950719027	optimal
+oaadc	ZeLa_P6_Bio148	ZeLa	U8	P4 to P6	0.02092109167	optimal	measured	0.02529944184	8.5	-1.741836589	optimal
+oaadc	ZeLa_P8_Bio148	ZeLa	U8	P6 to P8	0.00736762336	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+oaadc	ZeLa_P12_Bio148	ZeLa	U8	P8 to P12	-0.005893943651	infeasible	interval_medium				infeasible
+oaadc	ZeLa_P14_Bio148	ZeLa	U8	P12 to P14	-0.01651251765	infeasible	interval_medium				infeasible
+folate	WT_P2_Bio141	WT	U1	P0 to P2	0.03467039042	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+folate	WT_P4_Bio141	WT	U1	P2 to P4	0.03278062119	optimal	measured	0.03511243945	8.5	-1.735992178	optimal
+folate	WT_P6_Bio141	WT	U1	P4 to P6	0.0163587167	optimal	measured	0.007836222959	8.5	-1.659044958	optimal
+folate	WT_P8_Bio141	WT	U1	P6 to P8	-0.001165214573	optimal	measured	0.0001498814803	8.5	-1.557093729	optimal
+folate	WT_P12_Bio141	WT	U1	P8 to P12	-0.007567619235	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+folate	WT_P14_Bio141	WT	U1	P12 to P14	-0.008399429944	infeasible	interval_medium				infeasible
+folate	WT_P2_Bio142	WT	U2	P0 to P2	0.03650816079	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+folate	WT_P4_Bio142	WT	U2	P2 to P4	0.03399004659	optimal	measured	0.03746864001	8.5	-1.710677021	optimal
+folate	WT_P6_Bio142	WT	U2	P4 to P6	0.01817695047	optimal	measured	0.02305435281	8.5	-1.695641809	optimal
+folate	WT_P8_Bio142	WT	U2	P6 to P8	-0.002883176801	infeasible	interval_medium	0.01284016379	8.5	-1.684624359	optimal
+folate	WT_P12_Bio142	WT	U2	P8 to P12	-0.005124027072	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+folate	WT_P14_Bio142	WT	U2	P12 to P14	0.001043962239	infeasible	interval_medium				infeasible
+folate	WT_P2_Bio143	WT	U3	P0 to P2	0.03601395792	infeasible	interval_medium	0.06656847425	8.5	-2.214941678	optimal
+folate	WT_P4_Bio143	WT	U3	P2 to P4	0.03597873984	optimal	measured	0.04419618076	8.5	-1.781105409	optimal
+folate	WT_P6_Bio143	WT	U3	P4 to P6	0.01611849093	optimal	measured	0.008747406924	8.5	-1.660809129	optimal
+folate	WT_P8_Bio143	WT	U3	P6 to P8	-0.00142905944	infeasible	interval_medium	0.01284016379	8.5	-1.684624359	optimal
+folate	WT_P12_Bio143	WT	U3	P8 to P12	-0.01279283223	infeasible	interval_medium	0.003956720866	8.5	-1.545840268	optimal
+folate	WT_P14_Bio143	WT	U3	P12 to P14	0.001417927949	infeasible	interval_medium				infeasible
+folate	ZeLa_P2_Bio144	ZeLa	U4	P0 to P2	0.03194602306	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+folate	ZeLa_P4_Bio144	ZeLa	U4	P2 to P4	0.03615147471	optimal	measured	0.04639646901	8.5	-1.930388226	optimal
+folate	ZeLa_P6_Bio144	ZeLa	U4	P4 to P6	0.01261778092	optimal	measured	0.01772870525	8.5	-1.709825115	optimal
+folate	ZeLa_P8_Bio144	ZeLa	U4	P6 to P8	0.004391621551	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+folate	ZeLa_P12_Bio144	ZeLa	U4	P8 to P12	-0.005448551614	infeasible	interval_medium				infeasible
+folate	ZeLa_P14_Bio144	ZeLa	U4	P12 to P14	0.001896122163	infeasible	interval_medium				infeasible
+folate	ZeLa_P2_Bio145	ZeLa	U5	P0 to P2	0.03465754637	optimal	measured	0.06024229563	8.5	-2.355975464	optimal
+folate	ZeLa_P4_Bio145	ZeLa	U5	P2 to P4	0.0363405969	optimal	measured	0.01196406543	8.5	-1.77609365	optimal
+folate	ZeLa_P6_Bio145	ZeLa	U5	P4 to P6	0.01469909177	optimal	measured	0.02155717835	8.5	-1.712886268	optimal
+folate	ZeLa_P8_Bio145	ZeLa	U5	P6 to P8	0.007192980154	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+folate	ZeLa_P12_Bio145	ZeLa	U5	P8 to P12	-0.001350657415	infeasible	interval_medium				infeasible
+folate	ZeLa_P14_Bio145	ZeLa	U5	P12 to P14	0.00180492168	infeasible	interval_medium				infeasible
+folate	ZeLa_P2_Bio146	ZeLa	U6	P0 to P2	0.03857293419	optimal	measured	0.02879223691	8.5	-1.971767775	optimal
+folate	ZeLa_P4_Bio146	ZeLa	U6	P2 to P4	0.03159048653	optimal	measured	0.04669507914	8.5	-1.970957821	optimal
+folate	ZeLa_P6_Bio146	ZeLa	U6	P4 to P6	0.01471358105	optimal	measured	0.00656774809	8.5	-1.684030146	optimal
+folate	ZeLa_P8_Bio146	ZeLa	U6	P6 to P8	0.003155581802	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+folate	ZeLa_P12_Bio146	ZeLa	U6	P8 to P12	-0.009144529539	infeasible	interval_medium				infeasible
+folate	ZeLa_P14_Bio146	ZeLa	U6	P12 to P14	0.001490630537	infeasible	interval_medium				infeasible
+folate	ZeLa_P2_Bio147	ZeLa	U7	P0 to P2	0.03635021007	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+folate	ZeLa_P4_Bio147	ZeLa	U7	P2 to P4	0.03514420418	optimal	measured	0.05000271005	8.5	-2.002060738	optimal
+folate	ZeLa_P6_Bio147	ZeLa	U7	P4 to P6	0.0135774135	optimal	measured	0.01543232079	8.5	-1.695492709	optimal
+folate	ZeLa_P8_Bio147	ZeLa	U7	P6 to P8	0.005471437305	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+folate	ZeLa_P12_Bio147	ZeLa	U7	P8 to P12	-0.007275411608	infeasible	interval_medium				infeasible
+folate	ZeLa_P14_Bio147	ZeLa	U7	P12 to P14	0.001914043913	infeasible	interval_medium				infeasible
+folate	ZeLa_P2_Bio148	ZeLa	U8	P0 to P2	0.03509821566	infeasible	interval_medium	0.1004946096	8.5	-2.619054867	optimal
+folate	ZeLa_P4_Bio148	ZeLa	U8	P2 to P4	0.03665450181	optimal	measured	0.04572307553	8.5	-1.950719027	optimal
+folate	ZeLa_P6_Bio148	ZeLa	U8	P4 to P6	0.02092109167	optimal	measured	0.02529944184	8.5	-1.741836589	optimal
+folate	ZeLa_P8_Bio148	ZeLa	U8	P6 to P8	0.00736762336	infeasible	interval_medium	0.009928774678	8.5	-1.718580727	optimal
+folate	ZeLa_P12_Bio148	ZeLa	U8	P8 to P12	-0.005893943651	infeasible	interval_medium				infeasible
+folate	ZeLa_P14_Bio148	ZeLa	U8	P12 to P14	-0.01651251765	infeasible	interval_medium				infeasible

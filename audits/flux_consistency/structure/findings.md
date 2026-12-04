@@ -2,6 +2,8 @@
 
 The two released JSONs at commit `65b6e10` encode the same 8,369 reaction columns, GPRs, bounds and metabolite annotations. Of 6,398 internal reactions with explicit elemental formulae, 112 fail element or charge balance. Six of the failures connect C22 polyunsaturated acyl-CoAs to C24 monounsaturated intermediates. Disabling these six reactions together eliminates three spurious glucose-to-omega-3 predictions in the accompanying phenotype tests. [Per-reaction results](reaction_chemistry.tsv) · [Phenotype controls](../phenotypes/tasks.tsv)
 
+The dipeptide and folate findings below describe that historical revision. The [pathway curation and controls](../curated_release/pathway_curation.md) give the corrected equations and results for the current parents.
+
 ## Coverage
 
 | Category | Reactions | Balanced as encoded | Interpretation |

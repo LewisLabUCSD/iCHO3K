@@ -10,9 +10,35 @@ The assay maximizes `biomass_cho_s` and then minimizes total absolute reaction f
 | Curated parent, 48 intervals | 19 | 0 | 16 | 35 | 0 |
 | Published reduced models, 27 intervals | 20 | 0 | 4 | 24 | 3 |
 
-The curated parent supports 15 of 18 WT intervals and 20 of 30 ZeLa intervals under the ATP-constrained protocol. All 35 feasible pFBA solutions carry 8.5 ATP maintenance. The 16 cases rescued by the interval medium all remain feasible when ethanol uptake is closed. Closing it reduces the growth ceiling in five of those cases, by up to 0.00750 h⁻¹. The same 35 intervals were feasible before curation. The largest growth change relative to `fbe8da8` was 0.000033 h⁻¹. Isolating the stearidonate edit by comparing with the immediately preceding parent (`aecffb4`) gave the same feasibility classification and biomass flux to the ten significant digits reported for all 35 intervals.
+The curated parent supports 15 of 18 WT intervals and 20 of 30 ZeLa intervals under the ATP-constrained protocol. All 35 feasible pFBA solutions carry 8.5 ATP maintenance. The 16 cases rescued by the interval medium all remain feasible when ethanol uptake is closed. Closing it reduces the growth ceiling in five of those cases, by up to 0.00750 h⁻¹. The same 35 intervals were feasible before curation. The largest growth change relative to `fbe8da8` was 0.000033 h⁻¹. Both the stearidonate correction and the subsequent C22 carnitine shuttle correction preserved the feasibility classification and the reported ten significant digits of biomass flux in all 35 feasible intervals relative to their respective preceding parents (`aecffb4` and `85d6711`).
 
 In WT U1 days 2–4, CHO-S growth is 0.03511 h⁻¹ after curation, 0.03514 h⁻¹ before and 0.03278 h⁻¹ observed. Mean absolute error across the 19 measured-rate solutions is 0.00903 h⁻¹. For the 16 different intervals recovered by the alternative medium it is 0.02375 h⁻¹. Several late intervals exhibit measured net cell loss, whereas the biomass reaction has a minimum of zero. The notebook plots show infeasible intervals and mark net cell loss. Their error metric is restricted to solutions under measured bounds with nonnegative observed growth: 0.00580 h⁻¹ across six WT intervals and 0.01128 h⁻¹ across twelve ZeLa intervals.
+
+## Growth after each pathway correction
+
+Each row uses the same 48 experimental intervals, the same three medium attempts and an ATP-maintenance floor of 8.5 mmol gDW⁻¹ h⁻¹. The measured-bound column counts intervals feasible on the first attempt. The other feasibility columns include intervals recovered with the wider medium. Errors compare the biomass optimum to observed net growth using the six WT and twelve ZeLa samples with nonnegative observed growth and a feasible first attempt.
+
+| Cumulative reconstruction | Measured-bound WT + ZeLa | WT feasible | ZeLa feasible | WT mean absolute error (h⁻¹) | ZeLa mean absolute error (h⁻¹) |
+|---|---|---:|---:|---:|---:|
+| C22 shuttle baseline | 7 + 12 | 15/18 | 20/30 | 0.00580 | 0.01128 |
+| Carnosine and homocarnosine | 7 + 12 | 15/18 | 20/30 | 0.00580 | 0.01128 |
+| Forward-only oxaloacetate decarboxylase | 7 + 12 | 15/18 | 20/30 | 0.00580 | 0.01128 |
+| Formyl and formimino correction | 7 + 12 | 15/18 | 20/30 | 0.00580 | 0.01128 |
+
+The same 13 intervals remained infeasible and every feasible solution carried ATP maintenance of 8.5. All successive differences in maximum biomass flux were below 10⁻¹² h⁻¹. Other fluxes can change at the same biomass optimum. This benchmark supports preservation of the measured growth phenotype under these bounds. The pathway-specific assays and isotope-tracing literature address the chemistry separately. [192 stage-by-interval results](pathway_growth.tsv) · [Pathway assays and primary literature](pathway_curation.md)
+
+A second benchmark used the native generic and producer biomass objectives at each step. Under the original 33 measured exchange bounds and ATP maintenance of 8.5, each objective supported the same seven WT and twelve ZeLa intervals at every step. Growth ceilings differed by less than 10⁻⁹ h⁻¹. Intracellular requirements did change. In WT U1 days 2–4, closing reverse `OAADC` raised the minimum mitochondrial PDH flux at near-maximal generic biomass from 0 to 0.17674 mmol gDW⁻¹ h⁻¹. The minimum succinate-to-ubiquinone flux (`r0509`) rose from 0.21468 to 0.39142. Both upper limits were preserved. These ranges refer to that specific medium and biomass objective. [Final WT U1 flux ranges](wt_u1_flux_ranges.tsv) · [Native growth results](culture_comparison.tsv)
+
+To rerun the four growth comparisons, reconstruct the audited JSONs with the following commands from the repository root. The replay verifies each parent against its recorded fingerprint, including the biomass objective.
+
+```sh
+audit=audits/flux_consistency/curated_release
+python "$audit/replay_pathway_stages.py" --output /tmp/icho-pathway-stages
+for stage in baseline carnosine oaadc folate; do
+  python "$audit/pathway_growth.py" --stage "$stage" --model-dir "/tmp/icho-pathway-stages/$stage" --output "/tmp/icho-growth-$stage.tsv"
+  python "$audit/culture_comparison.py" --model-dir "/tmp/icho-pathway-stages/$stage" --output-dir "/tmp/icho-native-$stage"
+done
+```
 
 ## Media and ATP maintenance
 
